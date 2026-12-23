@@ -602,6 +602,10 @@ footer ol li{margin:5px 0}
 .vz-step a:hover{background:var(--panel)}
 #study{right:auto!important;left:16px}
 #study .gb.toc{text-decoration:none;color:var(--text);font-weight:700}
+.vz-stage .pic{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:8px;margin:0 0 12px}
+.vz-stage:not(:last-child)::after{top:calc(50% - 4px)}
+.vz-scene{max-width:820px;margin:22px auto}.vz-scene img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:12px}
+.vz-scene figcaption{font-size:14px;color:var(--muted);line-height:1.6;margin-top:8px;text-align:center;word-break:keep-all}
 /* 한눈에 */
 .vz-glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
 .vz-glance>div{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--rule);border-radius:11px;padding:14px;background:#fff}
@@ -634,7 +638,7 @@ footer ol li{margin:5px 0}
 details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;font-size:15px}
 .vz-row.na>.vz-box::after{display:none}
 @media(max-width:860px){
-  .vz-flow{grid-template-columns:1fr;gap:20px}.vz-stage .qs{min-height:0}
+  .vz-flow{grid-template-columns:1fr;gap:20px}.vz-stage .pic{aspect-ratio:16/9}.vz-stage .qs{min-height:0}
   .vz-stage:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-13px;transform:rotate(135deg)}
   .vz-two{grid-template-columns:1fr}.vz-two .vz-two{grid-template-columns:1fr 1fr;gap:12px}.vz-grid4{grid-template-columns:1fr 1fr}
   .vz-row{grid-auto-flow:row;grid-template-columns:1fr}
@@ -838,15 +842,15 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
   <div class="cuts">
     <div class="cut" data-i="1"><div class="art"></div><span class="no">1</span>
       <div class="ph"><div><img data-who="robo" data-mood="coin" alt=""><div class="d">アバボットが候補物質がぎっしり入った箱ごと持ち上げて見せる</div></div></div>
-      <div class="bub robo tl"><b>アバボット</b>候補が千個だ! この中のどれかが薬になるぞ。</div>
+      <div class="bub robo bl"><b>アバボット</b>候補が千個だ! この中のどれかが薬になるぞ。</div>
     </div>
     <div class="cut" data-i="2"><div class="art"></div><span class="no">2</span>
       <div class="ph"><div><img data-who="fly" data-mood="clip" alt=""><div class="d">ショウジョウバエが狭くなる門が五つ並んだ通路を指さす</div></div></div>
-      <div class="bub fly tr"><b>ショウジョウバエ研究員</b>門を五回通るんだよ。一つずつ数えた?</div>
+      <div class="bub fly tl"><b>ショウジョウバエ研究員</b>門を五回通るんだよ。一つずつ数えた?</div>
     </div>
     <div class="cut" data-i="3"><div class="art"></div><span class="no">3</span>
       <div class="ph"><div><img data-who="doc" data-mood="board" alt=""><div class="d">博士が五つの門を通るごとに候補の山が小さくなる図の前に立つ</div></div></div>
-      <div class="bub doc bl"><b>博士</b>各門の通過率を掛けます。一番狭い門が全体を決めます。</div>
+      <div class="bub doc br"><b>博士</b>各門の通過率を掛けます。一番狭い門が全体を決めます。</div>
     </div>
     <div class="cut" data-i="4"><div class="art"></div><span class="no">4</span>
       <div class="ph"><div><img data-who="asst" data-mood="report" alt=""><div class="d">ハルが前の方の門だけ広くなり、最後の門はそのままの図を持つ</div></div></div>
@@ -927,6 +931,7 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv1.webp" width="1200" height="675" loading="lazy" alt="ビー玉は関門ごとにふるわれ、たくさん入れても最後の皿には数個しか残らない。"><figcaption>ビー玉は関門ごとにふるわれ、たくさん入れても最後の皿には数個しか残らない。</figcaption></figure>
     <section class="panel">
       <h3>関門通過モデル — 候補はどこで減るのか</h3>
       <div class="cwrap"><canvas id="c1" height="260" aria-label="段階ごとの候補数が減っていく漏斗の図。棒の高さが各段階に残っている候補数を表す。"></canvas></div>
@@ -1072,6 +1077,7 @@ print(1000 * math.prod(rates))</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv2a.webp" width="1200" height="675" loading="lazy" alt="ハルは二つの群を測り、ショウジョウバエ研究員はもともとの差ではないかと疑う。"><figcaption>ハルは二つの群を測り、ショウジョウバエ研究員はもともとの差ではないかと疑う。</figcaption></figure>
     <section class="panel">
       <h3>判定モデル — 「差がない世界」でこの結果はどれほど珍しいか</h3>
       <div class="cwrap"><canvas id="c8" height="250" aria-label="差がないと仮定したとき出うる値の分布曲線。観測値より外側の裾が塗られており、その面積がp値です。"></canvas></div>
@@ -1148,6 +1154,7 @@ print(1000 * math.prod(rates))</pre>
   <p><b>モア</b> — お茶でも飲みますか？ ここが一番長く見ることになるところです。一度止まって戻ってきても大丈夫ですよ。</p></div>
 <div class="calm full">ここで一度止まっても構いません。最初は皆「帰無仮説」という言葉で長く止まります。覚えることは一つだけです — <b>差がないという側が初期値</b>で、それを捨てるだけの証拠があるかを問うのです。</div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv2b.webp" width="1200" height="675" loading="lazy" alt="左の小さな懐中電灯では見えない瓶が、右の大きなライトでは見える。"><figcaption>左の小さな懐中電灯では見えない瓶が、右の大きなライトでは見える。</figcaption></figure>
     <section class="panel">
       <h3>判定モデル — 効果量と標本数を変えてみる</h3>
       <p class="note" style="font-size:13px;color:var(--muted);margin:0 0 10px">最初は<b>実線ひとつ</b>だけが見えます — 差がない世界です。慣れてきたら下のボタンで点線（効果がある世界）を出し、二つの世界を重ねて見てください。</p>
@@ -1364,6 +1371,7 @@ print(t, p)</pre>
     <p class="lede" style="font-size:14px">一番下の行が、tを使う理由を示しています。σが分かっていると仮定すると区間は8.79に狭まりますが、分からないものを分かっていると置いた結果なので、<b>実際より自信があるように報告する</b>ことになります。1.96と2.262の差がその代償です。</p>
 
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv3a.webp" width="1200" height="675" loading="lazy" alt="定規がたわむので、両側のクリップを少し広めにとる。試料は十個。"><figcaption>定規がたわむので、両側のクリップを少し広めにとる。試料は十個。</figcaption></figure>
     <section class="panel">
       <h3>揺れる物差しモデル — 標本が小さいほど基準値が大きくなる</h3>
       <div class="cwrap"><canvas id="c9" height="250" aria-label="t 分布と正規分布を重ねて描いた図。標本が小さいほど t 分布の裾が厚くなり、基準値が外側へ押し出される。"></canvas></div>
@@ -1434,6 +1442,7 @@ print(t, p)</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv3b.webp" width="1200" height="675" loading="lazy" alt="輪のほとんどは杭にかかり、ときどき一つ外れる。"><figcaption>輪のほとんどは杭にかかり、ときどき一つ外れる。</figcaption></figure>
     <section class="panel">
       <h3>輪投げモデル — 同じ方法で100回推定してみる</h3>
       <div class="cwrap"><canvas id="c3" height="300" aria-label="同じ方法で作った信頼区間100本を縦の棒で描いた図。真の平均の線を含まなかった区間は赤で示される。"></canvas></div>
@@ -1590,6 +1599,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4a.webp" width="1200" height="675" loading="lazy" alt="刺さったダーツのまわりに的を描くアバボットと、先に的を描いておいたショウジョウバエ研究員。"><figcaption>刺さったダーツのまわりに的を描くアバボットと、先に的を描いておいたショウジョウバエ研究員。</figcaption></figure>
     <section class="panel">
       <h3>ダーツモデル — 効果がないのに生まれる「発見」</h3>
       <div class="cwrap"><canvas id="c4" height="250" aria-label="下位集団ごとに出たp値を点で打った図。基準線の下に落ちた点が有意判定である。"></canvas></div>
@@ -1671,6 +1681,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </div>
 
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4b.webp" width="1200" height="675" loading="lazy" alt="陽性として集めた皿には、本当の患者（赤）より偽陽性（紫）がずっと多い。"><figcaption>陽性として集めた皿には、本当の患者（赤）より偽陽性（紫）がずっと多い。</figcaption></figure>
     <section class="panel">
       <h3>1,000人モデル — 陽性のうち実際の患者は何人か</h3>
       <div class="cwrap"><canvas id="c10" height="270" aria-label="1,000人を点1,000個で並べた図。実際の患者で陽性、患者でないのに陽性、陰性が異なる色で塗られている。"></canvas></div>
@@ -1743,6 +1754,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </tbody>
     </table></div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4c.webp" width="1200" height="675" loading="lazy" alt="ラベルがなくても、遠く離れた新しい群は目につく。そこに旗を立てる。"><figcaption>ラベルがなくても、遠く離れた新しい群は目につく。そこに旗を立てる。</figcaption></figure>
     <section class="panel">
       <h3>配列の地図モデル — 正解表なしで新しい群れが見える</h3>
       <div class="cwrap"><canvas id="c5" height="300" aria-label="配列を二軸に広げた地図。既存の群れと、変異が積もって離れていく新しい群れが見える。"></canvas></div>
@@ -1873,6 +1885,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </details>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv5a.webp" width="1200" height="675" loading="lazy" alt="答えは金庫にしまい、アバボットは答えを見ないままカードを並べる。"><figcaption>答えは金庫にしまい、アバボットは答えを見ないままカードを並べる。</figcaption></figure>
     <section class="panel">
       <h3>封印採点モデル — 何を掛け合わせると的中率が上がるか</h3>
       <div class="cwrap"><canvas id="c6" height="280" aria-label="変異1,200個の点数分布と、上位何パーセントの中に実際の問題変異が何個入ったかを示す図。"></canvas></div>
@@ -2025,6 +2038,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 <div class="rest"><img data-who="moa" data-mood="cheer" alt="">
   <p><b>モア</b> — 十の段階をすべて過ぎました。お疲れさまでした！</p></div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv5b.webp" width="1200" height="675" loading="lazy" alt="前の区間は速くなっても、人での結果を待つ長い区間は変わらない。"><figcaption>前の区間は速くなっても、人での結果を待つ長い区間は変わらない。</figcaption></figure>
     <section class="panel">
       <h3>期間モデル — どこを減らせば全体が減るか</h3>
       <div class="cwrap"><canvas id="c11" height="270" aria-label="段階ごとの所要期間を横棒で描いた図。AIを適用した段階は、減った分が別に示される。"></canvas></div>

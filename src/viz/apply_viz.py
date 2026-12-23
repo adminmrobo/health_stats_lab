@@ -5,7 +5,7 @@
 한국어판에는 도식 전체, 번역판에는 본문 목차·이동 단추·그림 보강까지 들어간다."""
 import os, re, sys
 H=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(os.path.dirname(H)); sys.path.insert(0,H)
-import content as C
+import content as C, scenes as SC
 MARK='<!-- viz:v1 -->'
 rd=lambda p: open(p,encoding='utf-8').read()
 def one(s,a,b,what):
@@ -89,6 +89,11 @@ def run(path,lang):
         s,n=re.subn(r'(<div class="explain[^"]*">\s*)<h4>(.*?)</h4>\s*(<ol>.*?</ol>)',fold,s,flags=re.S); print('  접은 풀이',n)
         a=s.index('id="lv5b"'); b=s.index('<div class="tw">',a); e=s.index('</table></div>',b)+len('</table></div>')
         s=s[:b]+'<details class="more"><summary>표로 자세히 — 단계마다 무엇이 줄고 무엇이 남나</summary><div class="min">'+s[b:e]+'</div></details>'+s[e:]
+    for k,cap in zip(SC.K,SC.T[lang]):  # 개념 장면 — 첫 모형 바로 앞
+        p=s.index('<section class="panel">',s.index(f'<section class="level" id="{k}"'))
+        s=s[:p]+f'<figure class="vz-scene"><img src="assets/img/scene_{k}.webp" width="1200" height="675" loading="lazy" alt="{cap}"><figcaption>{cap}</figcaption></figure>\n    '+s[p:]
+    a=s.index('<div class="comic" data-src="assets/img/comic_lv1.webp">'); e=s.index('<div class="cap">',a)  # ① 말풍선을 받은 그림에 맞춤
+    s=s[:a]+s[a:e].replace('bub robo tl','bub robo bl').replace('bub fly tr','bub fly tl').replace('bub doc bl','bub doc br')+s[e:]
     s=one(s,*FIX[lang],'fix'); s=one(s,*HELP[lang],'help')
     a=s.index('function initComics(){'); e=s.index('\n}\n',a)+2; s=s[:a]+COMIC+s[e:]
     s=one(s,'''    parts.forEach(function(q){

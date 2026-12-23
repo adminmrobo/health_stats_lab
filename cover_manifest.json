@@ -155,7 +155,7 @@
    "robot": "jupanbot-v2",
    "text_in_image": false,
    "bubbles": "HTML 오버레이 (.bub)",
-   "status": "임시 그림 반영 — GPT 정식판 요청 중"
+   "status": "반영 완료 — GPT 정식판"
   },
   {
    "id": "comic_lv2a",
@@ -372,6 +372,201 @@
    "text_in_image": false,
    "bubbles": "HTML 오버레이 (.bub)",
    "status": "ok"
+  },
+  {
+   "id": "stage_1",
+   "role": "toc_card",
+   "title": "점점 좁아지는 다섯 문과 작은 약병",
+   "path": "assets/img/stage_1.webp",
+   "embedded_in": "01_clinical_stats_ai.html",
+   "anchor": "#toc",
+   "size": [
+    560,
+    560
+   ],
+   "status": "반영 완료 — GPT"
+  },
+  {
+   "id": "stage_2",
+   "role": "toc_card",
+   "title": "돌과 구슬을 올린 저울",
+   "path": "assets/img/stage_2.webp",
+   "embedded_in": "01_clinical_stats_ai.html",
+   "anchor": "#toc",
+   "size": [
+    560,
+    560
+   ],
+   "status": "반영 완료 — GPT"
+  },
+  {
+   "id": "stage_3",
+   "role": "toc_card",
+   "title": "말뚝에 걸린 고리와 벗어난 고리",
+   "path": "assets/img/stage_3.webp",
+   "embedded_in": "01_clinical_stats_ai.html",
+   "anchor": "#toc",
+   "size": [
+    560,
+    560
+   ],
+   "status": "반영 완료 — GPT"
+  },
+  {
+   "id": "stage_4",
+   "role": "toc_card",
+   "title": "다트가 흩어진 과녁, 가운데 하나",
+   "path": "assets/img/stage_4.webp",
+   "embedded_in": "01_clinical_stats_ai.html",
+   "anchor": "#toc",
+   "size": [
+    560,
+    560
+   ],
+   "status": "반영 완료 — GPT"
+  },
+  {
+   "id": "stage_5",
+   "role": "toc_card",
+   "title": "봉인된 봉투와 컴퓨터, 모래시계",
+   "path": "assets/img/stage_5.webp",
+   "embedded_in": "01_clinical_stats_ai.html",
+   "anchor": "#toc",
+   "size": [
+    560,
+    560
+   ],
+   "status": "반영 완료 — GPT"
+  },
+  {
+   "id": "scene_lv1",
+   "role": "scene",
+   "title": "구슬이 관문마다 걸러져, 가득 부어도 끝의 접시에는 몇 개만 남는다.",
+   "path": "assets/img/scene_lv1.webp",
+   "embedded_in": "01_clinical_stats_ai.html",
+   "anchor": "#lv1",
+   "size": [
+    1200,
+    675
+   ],
+   "status": "반영 완료 — GPT"
+  },
+  {
+   "id": "scene_lv2a",
+   "role": "scene",
+   "title": "하루는 두 무리를 재고, 초파리 연구원은 원래 있던 차이가 아닌지 의심한다.",
+   "path": "assets/img/scene_lv2a.webp",
+   "embedded_in": "01_clinical_stats_ai.html",
+   "anchor": "#lv2a",
+   "size": [
+    1200,
+    675
+   ],
+   "status": "반영 완료 — GPT"
+  },
+  {
+   "id": "scene_lv2b",
+   "role": "scene",
+   "title": "왼쪽의 작은 손전등으로는 안 보이던 병이, 오른쪽의 큰 등에는 보인다.",
+   "path": "assets/img/scene_lv2b.webp",
+   "embedded_in": "01_clinical_stats_ai.html",
+   "anchor": "#lv2b",
+   "size": [
+    1200,
+    675
+   ],
+   "status": "반영 완료 — GPT"
+  },
+  {
+   "id": "scene_lv3a",
+   "role": "scene",
+   "title": "자가 휘어지니, 양쪽 집게를 조금 넉넉하게 벌려 둔다. 재는 시료는 열 개다.",
+   "path": "assets/img/scene_lv3a.webp",
+   "embedded_in": "01_clinical_stats_ai.html",
+   "anchor": "#lv3a",
+   "size": [
+    1200,
+    675
+   ],
+   "status": "반영 완료 — GPT"
+  },
+  {
+   "id": "scene_lv3b",
+   "role": "scene",
+   "title": "고리는 대부분 말뚝에 걸리고, 가끔 하나가 벗어난다.",
+   "path": "assets/img/scene_lv3b.webp",
+   "embedded_in": "01_clinical_stats_ai.html",
+   "anchor": "#lv3b",
+   "size": [
+    1200,
+    675
+   ],
+   "status": "반영 완료 — GPT"
+  },
+  {
+   "id": "scene_lv4a",
+   "role": "scene",
+   "title": "꽂힌 다트 둘레에 과녁을 그리는 주판봇, 과녁을 먼저 그려 둔 초파리 연구원.",
+   "path": "assets/img/scene_lv4a.webp",
+   "embedded_in": "01_clinical_stats_ai.html",
+   "anchor": "#lv4a",
+   "size": [
+    1200,
+    675
+   ],
+   "status": "반영 완료 — GPT"
+  },
+  {
+   "id": "scene_lv4b",
+   "role": "scene",
+   "title": "양성으로 골라낸 접시에는 진짜 환자(빨강)보다 거짓 양성(보라)이 훨씬 많다.",
+   "path": "assets/img/scene_lv4b.webp",
+   "embedded_in": "01_clinical_stats_ai.html",
+   "anchor": "#lv4b",
+   "size": [
+    1200,
+    675
+   ],
+   "status": "반영 완료 — GPT"
+  },
+  {
+   "id": "scene_lv4c",
+   "role": "scene",
+   "title": "이름표가 없어도 멀리 떨어진 새 무리는 눈에 띈다. 거기에 깃발을 꽂는다.",
+   "path": "assets/img/scene_lv4c.webp",
+   "embedded_in": "01_clinical_stats_ai.html",
+   "anchor": "#lv4c",
+   "size": [
+    1200,
+    675
+   ],
+   "status": "반영 완료 — GPT"
+  },
+  {
+   "id": "scene_lv5a",
+   "role": "scene",
+   "title": "답은 금고에 잠그고, 주판봇은 답을 못 본 채 카드를 줄 세운다.",
+   "path": "assets/img/scene_lv5a.webp",
+   "embedded_in": "01_clinical_stats_ai.html",
+   "anchor": "#lv5a",
+   "size": [
+    1200,
+    675
+   ],
+   "status": "반영 완료 — GPT"
+  },
+  {
+   "id": "scene_lv5b",
+   "role": "scene",
+   "title": "앞 구간은 빨라져도, 사람에게서 결과를 기다리는 긴 구간은 그대로다.",
+   "path": "assets/img/scene_lv5b.webp",
+   "embedded_in": "01_clinical_stats_ai.html",
+   "anchor": "#lv5b",
+   "size": [
+    1200,
+    675
+   ],
+   "status": "반영 완료 — GPT"
   }
  ],
  "reused_expressions": [

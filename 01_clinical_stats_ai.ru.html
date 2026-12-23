@@ -602,6 +602,10 @@ footer ol li{margin:5px 0}
 .vz-step a:hover{background:var(--panel)}
 #study{right:auto!important;left:16px}
 #study .gb.toc{text-decoration:none;color:var(--text);font-weight:700}
+.vz-stage .pic{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:8px;margin:0 0 12px}
+.vz-stage:not(:last-child)::after{top:calc(50% - 4px)}
+.vz-scene{max-width:820px;margin:22px auto}.vz-scene img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:12px}
+.vz-scene figcaption{font-size:14px;color:var(--muted);line-height:1.6;margin-top:8px;text-align:center;word-break:keep-all}
 /* 한눈에 */
 .vz-glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
 .vz-glance>div{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--rule);border-radius:11px;padding:14px;background:#fff}
@@ -634,7 +638,7 @@ footer ol li{margin:5px 0}
 details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;font-size:15px}
 .vz-row.na>.vz-box::after{display:none}
 @media(max-width:860px){
-  .vz-flow{grid-template-columns:1fr;gap:20px}.vz-stage .qs{min-height:0}
+  .vz-flow{grid-template-columns:1fr;gap:20px}.vz-stage .pic{aspect-ratio:16/9}.vz-stage .qs{min-height:0}
   .vz-stage:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-13px;transform:rotate(135deg)}
   .vz-two{grid-template-columns:1fr}.vz-two .vz-two{grid-template-columns:1fr 1fr;gap:12px}.vz-grid4{grid-template-columns:1fr 1fr}
   .vz-row{grid-auto-flow:row;grid-template-columns:1fr}
@@ -838,15 +842,15 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
   <div class="cuts">
     <div class="cut" data-i="1"><div class="art"></div><span class="no">1</span>
       <div class="ph"><div><img data-who="robo" data-mood="coin" alt=""><div class="d">АбаБот поднимает коробку, полную кандидатов в препарат</div></div></div>
-      <div class="bub robo tl"><b>АбаБот</b>Кандидатов тысяча! Один из них точно станет лекарством.</div>
+      <div class="bub robo bl"><b>АбаБот</b>Кандидатов тысяча! Один из них точно станет лекарством.</div>
     </div>
     <div class="cut" data-i="2"><div class="art"></div><span class="no">2</span>
       <div class="ph"><div><img data-who="fly" data-mood="clip" alt=""><div class="d">Дрозофила указывает на коридор с пятью сужающимися проходами</div></div></div>
-      <div class="bub fly tr"><b>Исследователь-дрозофила</b>Через пять проходов надо пройти. Ты их пересчитал?</div>
+      <div class="bub fly tl"><b>Исследователь-дрозофила</b>Через пять проходов надо пройти. Ты их пересчитал?</div>
     </div>
     <div class="cut" data-i="3"><div class="art"></div><span class="no">3</span>
       <div class="ph"><div><img data-who="doc" data-mood="board" alt=""><div class="d">Доктор стоит у кучи кандидатов, которая уменьшается при прохождении через пять дверей</div></div></div>
-      <div class="bub doc bl"><b>Доктор</b>Умножаем доли прохождения каждой двери. Самая узкая дверь определяет всё.</div>
+      <div class="bub doc br"><b>Доктор</b>Умножаем доли прохождения каждой двери. Самая узкая дверь определяет всё.</div>
     </div>
     <div class="cut" data-i="4"><div class="art"></div><span class="no">4</span>
       <div class="ph"><div><img data-who="asst" data-mood="report" alt=""><div class="d">Хару держит схему, где расширены только первые двери, а последняя осталась прежней</div></div></div>
@@ -927,6 +931,7 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv1.webp" width="1200" height="675" loading="lazy" alt="Шарики отсеиваются на каждом этапе: сколько ни насыпь, до лотка доходят единицы."><figcaption>Шарики отсеиваются на каждом этапе: сколько ни насыпь, до лотка доходят единицы.</figcaption></figure>
     <section class="panel">
       <h3>Модель прохождения барьеров — где отсеиваются кандидаты</h3>
       <div class="cwrap"><canvas id="c1" height="260" aria-label="Схема воронки, где число кандидатов уменьшается по этапам. Высота столбца — число кандидатов, оставшихся на каждом этапе."></canvas></div>
@@ -1072,6 +1077,7 @@ print(1000 * math.prod(rates))</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv2a.webp" width="1200" height="675" loading="lazy" alt="Хару измеряет две группы, а исследователь-дрозофила сомневается: не различались ли они изначально."><figcaption>Хару измеряет две группы, а исследователь-дрозофила сомневается: не различались ли они изначально.</figcaption></figure>
     <section class="panel">
       <h3>Модель решения — насколько редок этот результат в «мире без разницы»</h3>
       <div class="cwrap"><canvas id="c8" height="250" aria-label="Кривая распределения значений, которые можно ожидать при допущении, что разницы нет. Хвост за пределами наблюдаемого значения закрашен, его площадь и есть p-значение."></canvas></div>
@@ -1148,6 +1154,7 @@ print(1000 * math.prod(rates))</pre>
   <p><b>Моа</b> — выпьете чаю? Здесь обычно задерживаются дольше всего. Можно остановиться и вернуться — это нормально.</p></div>
 <div class="calm full">Здесь тоже можно остановиться. Почти все сначала подолгу застревают на «нулевой гипотезе». Запомнить нужно одно: <b>по умолчанию считается, что различия нет</b>, и дальше спрашивают, есть ли достаточно доказательств, чтобы от этого отказаться.</div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv2b.webp" width="1200" height="675" loading="lazy" alt="Колбу, которую слева не видно с маленьким фонариком, справа показывает большая лампа."><figcaption>Колбу, которую слева не видно с маленьким фонариком, справа показывает большая лампа.</figcaption></figure>
     <section class="panel">
       <h3>Модель решения — меняйте размер эффекта и объём выборки</h3>
       <p class="note" style="font-size:13px;color:var(--muted);margin:0 0 10px">Сначала видна только <b>одна сплошная линия</b> — мир без различий. Когда привыкнете, включите пунктир кнопкой внизу (мир с эффектом) и сравните два мира.</p>
@@ -1364,6 +1371,7 @@ print(t, p)</pre>
     <p class="lede" style="font-size:14px">Нижняя строка показывает, зачем нужно t. Если считать σ известной, интервал сужается до 8.79, но это значит, что мы сделали вид, будто знаем то, чего не знаем, и <b>отчитываемся увереннее, чем следовало бы</b>. Разница между 1.96 и 2.262 — цена этой честности.</p>
 
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv3a.webp" width="1200" height="675" loading="lazy" alt="Линейка гнётся, поэтому зажимы ставят чуть шире. Образцов десять."><figcaption>Линейка гнётся, поэтому зажимы ставят чуть шире. Образцов десять.</figcaption></figure>
     <section class="panel">
       <h3>Модель дрожащей линейки — при меньшей выборке критическое значение больше</h3>
       <div class="cwrap"><canvas id="c9" height="250" aria-label="График нормального распределения и t-распределения, наложенных друг на друга. При меньшей выборке хвосты t-распределения тяжелее, и критическое значение сдвигается наружу."></canvas></div>
@@ -1434,6 +1442,7 @@ print(t, p)</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv3b.webp" width="1200" height="675" loading="lazy" alt="Большинство колец попадает на колышек, но иногда одно ложится мимо."><figcaption>Большинство колец попадает на колышек, но иногда одно ложится мимо.</figcaption></figure>
     <section class="panel">
       <h3>Модель бросков колец — оценка 100 раз тем же способом</h3>
       <div class="cwrap"><canvas id="c3" height="300" aria-label="Столбцы: 100 доверительных интервалов, построенных одним способом. Интервалы, не накрывшие линию истинного среднего, отмечены красным."></canvas></div>
@@ -1590,6 +1599,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4a.webp" width="1200" height="675" loading="lazy" alt="АбаБот рисует мишень вокруг уже воткнутого дротика, а исследователь-дрозофила нарисовал мишень заранее."><figcaption>АбаБот рисует мишень вокруг уже воткнутого дротика, а исследователь-дрозофила нарисовал мишень заранее.</figcaption></figure>
     <section class="panel">
       <h3>Модель дротиков — «открытия», которые появляются даже без эффекта</h3>
       <div class="cwrap"><canvas id="c4" height="250" aria-label="Точки — p-значения по каждой подгруппе. Точка ниже линии порога — значимый результат."></canvas></div>
@@ -1671,6 +1681,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </div>
 
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4b.webp" width="1200" height="675" loading="lazy" alt="На подносе с положительными ложноположительных (фиолетовые) намного больше, чем настоящих больных (красные)."><figcaption>На подносе с положительными ложноположительных (фиолетовые) намного больше, чем настоящих больных (красные).</figcaption></figure>
     <section class="panel">
       <h3>Модель 1000 человек — сколько настоящих больных среди положительных</h3>
       <div class="cwrap"><canvas id="c10" height="270" aria-label="1000 человек как 1000 точек. Настоящие больные с положительным результатом, здоровые с ложноположительным и отрицательные окрашены разными цветами."></canvas></div>
@@ -1743,6 +1754,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </tbody>
     </table></div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4c.webp" width="1200" height="675" loading="lazy" alt="Даже без меток далёкая новая группа заметна. Там и ставят флажок."><figcaption>Даже без меток далёкая новая группа заметна. Там и ставят флажок.</figcaption></figure>
     <section class="panel">
       <h3>Карта последовательностей — новые группы видны без таблицы ответов</h3>
       <div class="cwrap"><canvas id="c5" height="300" aria-label="Последовательности развёрнуты по двум осям. Видны прежние группы и новые, которые отделяются по мере накопления мутаций."></canvas></div>
@@ -1873,6 +1885,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </details>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv5a.webp" width="1200" height="675" loading="lazy" alt="Ответ заперт в сейфе, и АбаБот раскладывает карточки, не видя его."><figcaption>Ответ заперт в сейфе, и АбаБот раскладывает карточки, не видя его.</figcaption></figure>
     <section class="panel">
       <h3>Модель запечатанной проверки — что умножать, чтобы вырос процент попаданий</h3>
       <div class="cwrap"><canvas id="c6" height="280" aria-label="Распределение оценок 1200 мутаций и то, сколько реальных проблемных мутаций попало в верхние несколько процентов."></canvas></div>
@@ -2025,6 +2038,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 <div class="rest"><img data-who="moa" data-mood="cheer" alt="">
   <p><b>Моа</b> — вы прошли все десять шагов. Спасибо за работу!</p></div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv5b.webp" width="1200" height="675" loading="lazy" alt="Начальные участки ускоряются, но долгое ожидание результатов у людей остаётся прежним."><figcaption>Начальные участки ускоряются, но долгое ожидание результатов у людей остаётся прежним.</figcaption></figure>
     <section class="panel">
       <h3>Модель сроков — что сокращать, чтобы сократилось целое</h3>
       <div class="cwrap"><canvas id="c11" height="270" aria-label="Горизонтальные полосы длительности этапов. Для этапов с ИИ показано, сколько сокращено."></canvas></div>

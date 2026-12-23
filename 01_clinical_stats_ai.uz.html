@@ -602,6 +602,10 @@ footer ol li{margin:5px 0}
 .vz-step a:hover{background:var(--panel)}
 #study{right:auto!important;left:16px}
 #study .gb.toc{text-decoration:none;color:var(--text);font-weight:700}
+.vz-stage .pic{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:8px;margin:0 0 12px}
+.vz-stage:not(:last-child)::after{top:calc(50% - 4px)}
+.vz-scene{max-width:820px;margin:22px auto}.vz-scene img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:12px}
+.vz-scene figcaption{font-size:14px;color:var(--muted);line-height:1.6;margin-top:8px;text-align:center;word-break:keep-all}
 /* 한눈에 */
 .vz-glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
 .vz-glance>div{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--rule);border-radius:11px;padding:14px;background:#fff}
@@ -634,7 +638,7 @@ footer ol li{margin:5px 0}
 details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;font-size:15px}
 .vz-row.na>.vz-box::after{display:none}
 @media(max-width:860px){
-  .vz-flow{grid-template-columns:1fr;gap:20px}.vz-stage .qs{min-height:0}
+  .vz-flow{grid-template-columns:1fr;gap:20px}.vz-stage .pic{aspect-ratio:16/9}.vz-stage .qs{min-height:0}
   .vz-stage:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-13px;transform:rotate(135deg)}
   .vz-two{grid-template-columns:1fr}.vz-two .vz-two{grid-template-columns:1fr 1fr;gap:12px}.vz-grid4{grid-template-columns:1fr 1fr}
   .vz-row{grid-auto-flow:row;grid-template-columns:1fr}
@@ -838,15 +842,15 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
   <div class="cuts">
     <div class="cut" data-i="1"><div class="art"></div><span class="no">1</span>
       <div class="ph"><div><img data-who="robo" data-mood="coin" alt=""><div class="d">AbaBot nomzod moddalar solingan katta qutini butunicha koʻtarib koʻrsatadi</div></div></div>
-      <div class="bub robo tl"><b>AbaBot</b>Nomzod ming ta! Ulardan biri albatta dori boʻladi.</div>
+      <div class="bub robo bl"><b>AbaBot</b>Nomzod ming ta! Ulardan biri albatta dori boʻladi.</div>
     </div>
     <div class="cut" data-i="2"><div class="art"></div><span class="no">2</span>
       <div class="ph"><div><img data-who="fly" data-mood="clip" alt=""><div class="d">Meva pashshasi torayib borayotgan beshta eshikli koridorni koʻrsatadi</div></div></div>
-      <div class="bub fly tr"><b>Meva pashshasi tadqiqotchisi</b>Beshta eshikdan oʻtish kerak. Birma-birma sanab koʻrdingizmi?</div>
+      <div class="bub fly tl"><b>Meva pashshasi tadqiqotchisi</b>Beshta eshikdan oʻtish kerak. Birma-birma sanab koʻrdingizmi?</div>
     </div>
     <div class="cut" data-i="3"><div class="art"></div><span class="no">3</span>
       <div class="ph"><div><img data-who="doc" data-mood="board" alt=""><div class="d">Doktor beshta eshikdan oʻtgan sari nomzodlar uyumi kichrayib borayotgan rasm yonida turibdi</div></div></div>
-      <div class="bub doc bl"><b>Doktor</b>Har eshikning oʻtish nisbatini koʻpaytiramiz. Eng tor eshik butun natijani belgilaydi.</div>
+      <div class="bub doc br"><b>Doktor</b>Har eshikning oʻtish nisbatini koʻpaytiramiz. Eng tor eshik butun natijani belgilaydi.</div>
     </div>
     <div class="cut" data-i="4"><div class="art"></div><span class="no">4</span>
       <div class="ph"><div><img data-who="asst" data-mood="report" alt=""><div class="d">Haru faqat oldingi eshiklar kengayib, oxirgisi oʻzgarmagan rasmni koʻtaradi</div></div></div>
@@ -927,6 +931,7 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv1.webp" width="1200" height="675" loading="lazy" alt="Sharchalar har bir darvozada saralanadi: koʻp quyilsa ham, oxirgi idishga bir nechtasi yetadi."><figcaption>Sharchalar har bir darvozada saralanadi: koʻp quyilsa ham, oxirgi idishga bir nechtasi yetadi.</figcaption></figure>
     <section class="panel">
       <h3>Toʻsiqdan oʻtish modeli — nomzodlar qayerda kamayadi</h3>
       <div class="cwrap"><canvas id="c1" height="260" aria-label="Bosqichma-bosqich nomzodlar kamayadigan voronka rasmi. Ustun balandligi har bosqichda qolgan nomzodlar sonini bildiradi."></canvas></div>
@@ -1072,6 +1077,7 @@ print(1000 * math.prod(rates))</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv2a.webp" width="1200" height="675" loading="lazy" alt="Haru ikki guruhni oʻlchaydi, meva pashshasi tadqiqotchisi esa ular avvaldan farqli emasmikan deb shubhalanadi."><figcaption>Haru ikki guruhni oʻlchaydi, meva pashshasi tadqiqotchisi esa ular avvaldan farqli emasmikan deb shubhalanadi.</figcaption></figure>
     <section class="panel">
       <h3>Model — “farq yoʻq dunyo”da bu natija qanchalik kam uchraydi</h3>
       <div class="cwrap"><canvas id="c8" height="250" aria-label="Farq yoʻq deb olinganda kutiladigan qiymatlar taqsimoti egri chizigʻi. Kuzatilgan qiymatdan tashqaridagi dum boʻyalgan, uning yuzasi p-qiymat."></canvas></div>
@@ -1148,6 +1154,7 @@ print(1000 * math.prod(rates))</pre>
   <p><b>Moa</b> — choy ichasizmi? Bu joy eng uzoq ushlab turiladigan joy. Bir marta toʻxtab qaytsangiz ham boʻladi.</p></div>
 <div class="calm full">Bu yerda toʻxtasangiz ham boʻladi. Koʻpchilik avval «nol gipoteza» degan soʻzda uzoq turib qoladi. Bitta narsani yodlash yetarli — <b>farq yoʻq, degan tomon standart qiymat</b>dir va uni rad etadigan dalil bormi, shuni soʻraymiz.</div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv2b.webp" width="1200" height="675" loading="lazy" alt="Chapdagi kichik fonar koʻrsatmagan idish oʻngdagi katta chiroqda koʻrinadi."><figcaption>Chapdagi kichik fonar koʻrsatmagan idish oʻngdagi katta chiroqda koʻrinadi.</figcaption></figure>
     <section class="panel">
       <h3>Hukm modeli — taʼsir kattaligi va namuna sonini oʻzgartirib koʻring</h3>
       <p class="note" style="font-size:13px;color:var(--muted);margin:0 0 10px">Dastlab <b>bitta yaxlit chiziq</b> koʻrinadi — farq yoʻq dunyo. Odatlanganingizdan keyin quyidagi tugma bilan nuqtali chiziqni (taʼsir bor dunyo) yoqib, ikki dunyoni ustma-ust koʻring.</p>
@@ -1364,6 +1371,7 @@ print(t, p)</pre>
     <p class="lede" style="font-size:14px">Eng pastki qator t ishlatish sababini koʻrsatadi. σ maʼlum deb olsak, oraliq 8.79 gacha torayadi, lekin bu nomaʼlumni maʼlum deb olganimiz natijasi, shuning uchun <b>haqiqatdagidan koʻra ishonchliroq</b> aytgan boʻlamiz. 1.96 va 2.262 orasidagi farq shu narx.</p>
 
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv3a.webp" width="1200" height="675" loading="lazy" alt="Chizgʻich egiladi, shuning uchun qisqichlar biroz kengroq qoʻyiladi. Namunalar oʻnta."><figcaption>Chizgʻich egiladi, shuning uchun qisqichlar biroz kengroq qoʻyiladi. Namunalar oʻnta.</figcaption></figure>
     <section class="panel">
       <h3>Tebranuvchi chizgʻich modeli — namuna kichik boʻlsa, standart qiymat katta boʻladi</h3>
       <div class="cwrap"><canvas id="c9" height="250" aria-label="t va normal taqsimotlarni ustma-ust chizgan rasm. Namuna kichik boʻlsa, t taqsimot dumi qalinlashadi va standart qiymat tashqariga suriladi."></canvas></div>
@@ -1434,6 +1442,7 @@ print(t, p)</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv3b.webp" width="1200" height="675" loading="lazy" alt="Halqalarning koʻpi qoziqqa tushadi, baʼzan bittasi chetga tushadi."><figcaption>Halqalarning koʻpi qoziqqa tushadi, baʼzan bittasi chetga tushadi.</figcaption></figure>
     <section class="panel">
       <h3>Halqa otish modeli — bir xil usul bilan 100 marta baholab koʻrish</h3>
       <div class="cwrap"><canvas id="c3" height="300" aria-label="Bir xil usul bilan tuzilgan 100 ta ishonch oraligʻi vertikal chiziqlar koʻrinishida. Haqiqiy oʻrtacha chizigʻini oʻz ichiga olmagan oraliqlar qizil bilan belgilanadi."></canvas></div>
@@ -1590,6 +1599,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4a.webp" width="1200" height="675" loading="lazy" alt="AbaBot sanchilgan dart atrofiga nishon chizadi, meva pashshasi tadqiqotchisi esa nishonni oldindan chizgan."><figcaption>AbaBot sanchilgan dart atrofiga nishon chizadi, meva pashshasi tadqiqotchisi esa nishonni oldindan chizgan.</figcaption></figure>
     <section class="panel">
       <h3>Nishon modeli — taʼsir boʻlmasa ham paydo boʻladigan «kashfiyot»</h3>
       <div class="cwrap"><canvas id="c4" height="250" aria-label="Har bir kichik guruh uchun chiqqan p-qiymatlarni nuqta sifatida chizgan rasm. Chegara chizigʻidan pastga tushgan nuqtalar ahamiyatli hukmdir."></canvas></div>
@@ -1671,6 +1681,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </div>
 
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4b.webp" width="1200" height="675" loading="lazy" alt="Musbat deb yigʻilgan idishda soxta musbatlar (binafsha) haqiqiy bemorlardan (qizil) ancha koʻp."><figcaption>Musbat deb yigʻilgan idishda soxta musbatlar (binafsha) haqiqiy bemorlardan (qizil) ancha koʻp.</figcaption></figure>
     <section class="panel">
       <h3>1 000 kishilik model — musbat natijalar orasida haqiqiy bemorlar necha kishi?</h3>
       <div class="cwrap"><canvas id="c10" height="270" aria-label="1 000 kishi 1 000 nuqta sifatida chizilgan rasm. Haqiqiy bemor va musbat, kasal bo‘lmagan lekin musbat, hamda manfiy natijalar turli rang bilan bo‘yalgan."></canvas></div>
@@ -1743,6 +1754,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </tbody>
     </table></div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4c.webp" width="1200" height="675" loading="lazy" alt="Yorliqsiz ham uzoqdagi yangi guruh koʻzga tashlanadi. Bayroq oʻsha yerga qoʻyiladi."><figcaption>Yorliqsiz ham uzoqdagi yangi guruh koʻzga tashlanadi. Bayroq oʻsha yerga qoʻyiladi.</figcaption></figure>
     <section class="panel">
       <h3>Ketma-ketlik xaritasi — javob kaliti bo'lmasa ham yangi guruh ko'rinadi</h3>
       <div class="cwrap"><canvas id="c5" height="300" aria-label="Ketma-ketliklar ikki o'q bo'yicha yoyilgan xarita. Mavjud guruhlar va variantlar to'planib ajralib ketadigan yangi guruh ko'rinadi."></canvas></div>
@@ -1873,6 +1885,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </details>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv5a.webp" width="1200" height="675" loading="lazy" alt="Javob seyfga qulflanadi, AbaBot esa uni koʻrmasdan kartalarni tartiblaydi."><figcaption>Javob seyfga qulflanadi, AbaBot esa uni koʻrmasdan kartalarni tartiblaydi.</figcaption></figure>
     <section class="panel">
       <h3>Muhrlangan baholash modeli — nimani ko'paytirsa to'g'ri topish oshadi</h3>
       <div class="cwrap"><canvas id="c6" height="280" aria-label="1 200 ta mutatsiyaning ball taqsimoti va yuqori bir necha foiz ichida haqiqiy muammoli mutatsiyalar qanchasi tushganini ko‘rsatuvchi rasm."></canvas></div>
@@ -2025,6 +2038,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 <div class="rest"><img data-who="moa" data-mood="cheer" alt="">
   <p><b>Moa</b> — o'n bosqichning hammasidan o'tdingiz. Rahmat!</p></div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv5b.webp" width="1200" height="675" loading="lazy" alt="Boshlangʻich qismlar tezlashadi, lekin odamlardagi natijani kutish qismi oʻzgarmaydi."><figcaption>Boshlangʻich qismlar tezlashadi, lekin odamlardagi natijani kutish qismi oʻzgarmaydi.</figcaption></figure>
     <section class="panel">
       <h3>Muddat modeli — qayerni qisqartirsak umumiy vaqt qisqaradi</h3>
       <div class="cwrap"><canvas id="c11" height="270" aria-label="Bosqichlar davomiyligi gorizontal ustunlarda. AI qo'llangan bosqichlar qisqargan qismi alohida ko'rsatiladi."></canvas></div>

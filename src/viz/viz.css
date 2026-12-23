@@ -22,6 +22,10 @@
 .vz-step a:hover{background:var(--panel)}
 #study{right:auto!important;left:16px}
 #study .gb.toc{text-decoration:none;color:var(--text);font-weight:700}
+.vz-stage .pic{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:8px;margin:0 0 12px}
+.vz-stage:not(:last-child)::after{top:calc(50% - 4px)}
+.vz-scene{max-width:820px;margin:22px auto}.vz-scene img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:12px}
+.vz-scene figcaption{font-size:14px;color:var(--muted);line-height:1.6;margin-top:8px;text-align:center;word-break:keep-all}
 /* 한눈에 */
 .vz-glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
 .vz-glance>div{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--rule);border-radius:11px;padding:14px;background:#fff}
@@ -54,7 +58,7 @@
 details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;font-size:15px}
 .vz-row.na>.vz-box::after{display:none}
 @media(max-width:860px){
-  .vz-flow{grid-template-columns:1fr;gap:20px}.vz-stage .qs{min-height:0}
+  .vz-flow{grid-template-columns:1fr;gap:20px}.vz-stage .pic{aspect-ratio:16/9}.vz-stage .qs{min-height:0}
   .vz-stage:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-13px;transform:rotate(135deg)}
   .vz-two{grid-template-columns:1fr}.vz-two .vz-two{grid-template-columns:1fr 1fr;gap:12px}.vz-grid4{grid-template-columns:1fr 1fr}
   .vz-row{grid-auto-flow:row;grid-template-columns:1fr}

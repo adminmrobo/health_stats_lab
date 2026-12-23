@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """본문 목차 대시보드와 단계별 도식(한국어). 숫자는 페이지 모형·분포표와 같은 값."""
 import math
+import scenes as SC
 IC={
 'gate':'<path d="M4 21V5l8-3 8 3v16M9 21v-9h6v9M2 21h20"/>','scale':'<path d="M12 3v18M7 21h10M4 7h16M4 7l-2.5 7h5zM20 7l-2.5 7h5z"/>',
 'ruler':'<path d="M2 16 16 2l6 6L8 22zM6 12l2 2M9 9l3 3M12 6l2 2"/>','dart':'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
@@ -54,7 +55,7 @@ STEPS=[('lv1','① 관문','다섯 문을 지나는 후보'),('lv2a','②-1 가�
 STG=[(1,'gate','① 과정','약은 몇 개의 문을 지나야 하나?',['lv1']),(2,'scale','② 판정','차이가 진짜인지 어떻게 가르나?',['lv2a','lv2b']),(3,'ruler','③ 추정','그래서 얼마인가? 범위로 답하기',['lv3a','lv3b']),(4,'dart','④ 탐색','여러 번 들여다보면 무엇이 틀어지나?',['lv4a','lv4b','lv4c']),(5,'seal','⑤ AI 분석','AI는 어디를 줄이고 어디를 못 줄이나?',['lv5a','lv5b'])]
 def toc(modebar):
     d={a:(b,c) for a,b,c in STEPS}
-    s=''.join(f'<div class="vz-stage s{k}"><div class="hd">{ic(i)}{n}</div><p class="qs">{q}</p>'+''.join(f'<a href="#{l}"><b>{d[l][0]}</b><span>{d[l][1]}</span></a>' for l in ls)+'</div>' for k,i,n,q,ls in STG)
+    s=''.join(f'<div class="vz-stage s{k}"><img class="pic" src="assets/img/stage_{k}.webp" width="560" height="560" loading="lazy" alt="{SC.STAGE[k-1]}"><div class="hd">{ic(i)}{n}</div><p class="qs">{q}</p>'+''.join(f'<a href="#{l}"><b>{d[l][0]}</b><span>{d[l][1]}</span></a>' for l in ls)+'</div>' for k,i,n,q,ls in STG)
     m=''.join(f'<a href="#{h}">{ic(i)}{n}</a>' for h,i,n in (('first','book','처음 오신 분께'),('why','q','왜 이 주제'),('map','map','큰 그림'),('duel','scale','대결'),('sum','ok','정리'),('kg','link','지식 색인'),('export','box','꾸러미')))
     return f'<section class="level" id="toc" aria-label="페이지 목차"><div class="wrap"><h2>한눈에 보는 목차</h2><p class="lede">화살표를 따라 다섯 단계가 이어집니다. 궁금한 상자를 누르면 그 자리로 갑니다. 다 읽은 단계에는 ✓가 붙습니다.</p><nav class="vz-flow" aria-label="다섯 단계">{s}</nav><nav class="vz-more" aria-label="그 밖의 자리">{m}</nav>{modebar}</div></section>\n'
 def stepnav(i,names,toc_label):

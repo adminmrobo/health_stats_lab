@@ -602,6 +602,10 @@ footer ol li{margin:5px 0}
 .vz-step a:hover{background:var(--panel)}
 #study{right:auto!important;left:16px}
 #study .gb.toc{text-decoration:none;color:var(--text);font-weight:700}
+.vz-stage .pic{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:8px;margin:0 0 12px}
+.vz-stage:not(:last-child)::after{top:calc(50% - 4px)}
+.vz-scene{max-width:820px;margin:22px auto}.vz-scene img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:12px}
+.vz-scene figcaption{font-size:14px;color:var(--muted);line-height:1.6;margin-top:8px;text-align:center;word-break:keep-all}
 /* 한눈에 */
 .vz-glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
 .vz-glance>div{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--rule);border-radius:11px;padding:14px;background:#fff}
@@ -634,7 +638,7 @@ footer ol li{margin:5px 0}
 details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;font-size:15px}
 .vz-row.na>.vz-box::after{display:none}
 @media(max-width:860px){
-  .vz-flow{grid-template-columns:1fr;gap:20px}.vz-stage .qs{min-height:0}
+  .vz-flow{grid-template-columns:1fr;gap:20px}.vz-stage .pic{aspect-ratio:16/9}.vz-stage .qs{min-height:0}
   .vz-stage:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-13px;transform:rotate(135deg)}
   .vz-two{grid-template-columns:1fr}.vz-two .vz-two{grid-template-columns:1fr 1fr;gap:12px}.vz-grid4{grid-template-columns:1fr 1fr}
   .vz-row{grid-auto-flow:row;grid-template-columns:1fr}
@@ -838,15 +842,15 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
   <div class="cuts">
     <div class="cut" data-i="1"><div class="art"></div><span class="no">1</span>
       <div class="ph"><div><img data-who="robo" data-mood="coin" alt=""><div class="d">算盘宝举起一个装满候选物质的箱子给大家看</div></div></div>
-      <div class="bub robo tl"><b>算盘宝</b>候选有一千个！其中总会有一个成为药吧。</div>
+      <div class="bub robo bl"><b>算盘宝</b>候选有一千个！其中总会有一个成为药吧。</div>
     </div>
     <div class="cut" data-i="2"><div class="art"></div><span class="no">2</span>
       <div class="ph"><div><img data-who="fly" data-mood="clip" alt=""><div class="d">果蝇指着一条排列着五扇越来越窄的门的走廊</div></div></div>
-      <div class="bub fly tr"><b>果蝇研究员</b>要穿过五道门。你数过每扇门前剩多少吗？</div>
+      <div class="bub fly tl"><b>果蝇研究员</b>要穿过五道门。你数过每扇门前剩多少吗？</div>
     </div>
     <div class="cut" data-i="3"><div class="art"></div><span class="no">3</span>
       <div class="ph"><div><img data-who="doc" data-mood="board" alt=""><div class="d">博士站在五道门前，随着穿过每扇门，候选堆越来越小</div></div></div>
-      <div class="bub doc bl"><b>博士</b>把每道门的通过率相乘。最窄的那道门决定整体。</div>
+      <div class="bub doc br"><b>博士</b>把每道门的通过率相乘。最窄的那道门决定整体。</div>
     </div>
     <div class="cut" data-i="4"><div class="art"></div><span class="no">4</span>
       <div class="ph"><div><img data-who="asst" data-mood="report" alt=""><div class="d">Haru 拿着只放宽前面门、最后一扇门不变的图</div></div></div>
@@ -927,6 +931,7 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv1.webp" width="1200" height="675" loading="lazy" alt="弹珠在每道关口被筛掉，倒入再多，最后托盘里也只剩几颗。"><figcaption>弹珠在每道关口被筛掉，倒入再多，最后托盘里也只剩几颗。</figcaption></figure>
     <section class="panel">
       <h3>关卡通过模型 — 候选在哪里减少</h3>
       <div class="cwrap"><canvas id="c1" height="260" aria-label="按阶段逐步减少候选数的漏斗图。柱子的高度表示各阶段剩余的候选数。"></canvas></div>
@@ -1072,6 +1077,7 @@ print(1000 * math.prod(rates))</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv2a.webp" width="1200" height="675" loading="lazy" alt="Haru 测量两组，果蝇研究员怀疑它们是不是本来就不同。"><figcaption>Haru 测量两组，果蝇研究员怀疑它们是不是本来就不同。</figcaption></figure>
     <section class="panel">
       <h3>判定模型——在“没有差异的世界”里，这个结果有多罕见</h3>
       <div class="cwrap"><canvas id="c8" height="250" aria-label="假设没有差异时可能出现的值的分布曲线。观测值外侧的尾部被涂色，其面积即为 p 值。"></canvas></div>
@@ -1148,6 +1154,7 @@ print(1000 * math.prod(rates))</pre>
   <p><b>茉雅</b>——要喝杯茶吗？这里是大家最容易停下来慢慢看的地方。中途休息一下也没关系。</p></div>
 <div class="calm full">在这里停一下也没关系。刚开始大家都会在“零假设”这个词上耗很久。只需记住一点——<b>“没有差异”是默认值</b>，我们问的是有没有足够证据推翻它。</div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv2b.webp" width="1200" height="675" loading="lazy" alt="左边小手电照不到的瓶子，在右边的大灯下就看得见。"><figcaption>左边小手电照不到的瓶子，在右边的大灯下就看得见。</figcaption></figure>
     <section class="panel">
       <h3>判定模型——改变效应大小和样本数来看看</h3>
       <p class="note" style="font-size:13px;color:var(--muted);margin:0 0 10px">一开始只会看到<b>一条实线</b>——这是“没有差异”的世界。熟悉后，可以用下面的按钮打开虚线（有效果的世界），把两个世界叠在一起看。</p>
@@ -1364,6 +1371,7 @@ print(t, p)</pre>
     <p class="lede" style="font-size:14px">最后一行说明了为什么要用 t。若假设已知 σ，区间会缩窄到 8.79，但这是把未知量当作已知，结果会<b>比实际更自信</b>。1.96 与 2.262 之间的差距，就是这份代价。</p>
 
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv3a.webp" width="1200" height="675" loading="lazy" alt="尺子会弯，所以两侧夹子留得宽一些。样本共十个。"><figcaption>尺子会弯，所以两侧夹子留得宽一些。样本共十个。</figcaption></figure>
     <section class="panel">
       <h3>晃动的尺模型——样本越小，临界值越大</h3>
       <div class="cwrap"><canvas id="c9" height="250" aria-label="同时绘制 t 分布与正态分布的图。样本越小，t 分布的尾部越厚，临界值越向外推。"></canvas></div>
@@ -1434,6 +1442,7 @@ print(t, p)</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv3b.webp" width="1200" height="675" loading="lazy" alt="大多数圈套在木桩上，偶尔有一个落在外面。"><figcaption>大多数圈套在木桩上，偶尔有一个落在外面。</figcaption></figure>
     <section class="panel">
       <h3>圆环投掷模型——用同一方法估计 100 次</h3>
       <div class="cwrap"><canvas id="c3" height="300" aria-label="以竖条表示用同一方法构造的 100 个置信区间。未能包含真实均值线的区间用红色标示。"></canvas></div>
@@ -1590,6 +1599,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4a.webp" width="1200" height="675" loading="lazy" alt="算盘宝围着已扎中的飞镖画靶，果蝇研究员则先画好了靶。"><figcaption>算盘宝围着已扎中的飞镖画靶，果蝇研究员则先画好了靶。</figcaption></figure>
     <section class="panel">
       <h3>飞镖模型——没有效果却出现的“发现”</h3>
       <div class="cwrap"><canvas id="c4" height="250" aria-label="把每个亚组得到的 p 值画成点的图。落到基准线以下的点即为显著判定。"></canvas></div>
@@ -1671,6 +1681,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </div>
 
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4b.webp" width="1200" height="675" loading="lazy" alt="挑出的阳性托盘里，假阳性（紫）远多于真正的患者（红）。"><figcaption>挑出的阳性托盘里，假阳性（紫）远多于真正的患者（红）。</figcaption></figure>
     <section class="panel">
       <h3>1,000人模型——阳性中实际患者有多少</h3>
       <div class="cwrap"><canvas id="c10" height="270" aria-label="用1,000个点排列的图。实际患者且阳性、非患者却阳性、阴性，分别用不同颜色标出。"></canvas></div>
@@ -1743,6 +1754,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </tbody>
     </table></div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4c.webp" width="1200" height="675" loading="lazy" alt="没有标签，远处的新群体也很显眼，旗子就插在那里。"><figcaption>没有标签，远处的新群体也很显眼，旗子就插在那里。</figcaption></figure>
     <section class="panel">
       <h3>序列图谱模型 — 无答案表也能看到新的群</h3>
       <div class="cwrap"><canvas id="c5" height="300" aria-label="把序列展开成两个轴的图。可以看到既有的群，以及变异不断累积、分离出去形成的新群。"></canvas></div>
@@ -1873,6 +1885,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </details>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv5a.webp" width="1200" height="675" loading="lazy" alt="答案锁进保险柜，算盘宝在看不到答案的情况下给卡片排序。"><figcaption>答案锁进保险柜，算盘宝在看不到答案的情况下给卡片排序。</figcaption></figure>
     <section class="panel">
       <h3>封存评分模型 — 乘上什么，命中率才会提高</h3>
       <div class="cwrap"><canvas id="c6" height="280" aria-label="1,200个变异的得分分布图，以及前百分之几之内包含了多少个真正的问题变异。"></canvas></div>
@@ -2025,6 +2038,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 <div class="rest"><img data-who="moa" data-mood="cheer" alt="">
   <p><b>茉雅</b> — 十个环节都走完了。辛苦了！</p></div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv5b.webp" width="1200" height="675" loading="lazy" alt="前面的路段变快了，但等待人体结果的漫长路段没有变。"><figcaption>前面的路段变快了，但等待人体结果的漫长路段没有变。</figcaption></figure>
     <section class="panel">
       <h3>周期模型 — 要缩短哪里，整体才会缩短</h3>
       <div class="cwrap"><canvas id="c11" height="270" aria-label="用横条图画出各环节所需时间。应用了 AI 的环节会另外标出缩短的部分。"></canvas></div>

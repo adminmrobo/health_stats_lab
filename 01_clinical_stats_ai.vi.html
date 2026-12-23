@@ -602,6 +602,10 @@ footer ol li{margin:5px 0}
 .vz-step a:hover{background:var(--panel)}
 #study{right:auto!important;left:16px}
 #study .gb.toc{text-decoration:none;color:var(--text);font-weight:700}
+.vz-stage .pic{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:8px;margin:0 0 12px}
+.vz-stage:not(:last-child)::after{top:calc(50% - 4px)}
+.vz-scene{max-width:820px;margin:22px auto}.vz-scene img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:12px}
+.vz-scene figcaption{font-size:14px;color:var(--muted);line-height:1.6;margin-top:8px;text-align:center;word-break:keep-all}
 /* 한눈에 */
 .vz-glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
 .vz-glance>div{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--rule);border-radius:11px;padding:14px;background:#fff}
@@ -634,7 +638,7 @@ footer ol li{margin:5px 0}
 details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;font-size:15px}
 .vz-row.na>.vz-box::after{display:none}
 @media(max-width:860px){
-  .vz-flow{grid-template-columns:1fr;gap:20px}.vz-stage .qs{min-height:0}
+  .vz-flow{grid-template-columns:1fr;gap:20px}.vz-stage .pic{aspect-ratio:16/9}.vz-stage .qs{min-height:0}
   .vz-stage:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-13px;transform:rotate(135deg)}
   .vz-two{grid-template-columns:1fr}.vz-two .vz-two{grid-template-columns:1fr 1fr;gap:12px}.vz-grid4{grid-template-columns:1fr 1fr}
   .vz-row{grid-auto-flow:row;grid-template-columns:1fr}
@@ -838,15 +842,15 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
   <div class="cuts">
     <div class="cut" data-i="1"><div class="art"></div><span class="no">1</span>
       <div class="ph"><div><img data-who="robo" data-mood="coin" alt=""><div class="d">AbaBot nâng lên một thùng đầy hợp chất ứng viên</div></div></div>
-      <div class="bub robo tl"><b>AbaBot</b>Có cả nghìn ứng viên! Trong số này sẽ có một cái thành thuốc chứ.</div>
+      <div class="bub robo bl"><b>AbaBot</b>Có cả nghìn ứng viên! Trong số này sẽ có một cái thành thuốc chứ.</div>
     </div>
     <div class="cut" data-i="2"><div class="art"></div><span class="no">2</span>
       <div class="ph"><div><img data-who="fly" data-mood="clip" alt=""><div class="d">Con ruồi giấm chỉ vào hành lang có năm cánh cửa thu hẹp</div></div></div>
-      <div class="bub fly tr"><b>Nhà nghiên cứu Ruồi giấm</b>Phải qua năm cửa đấy. Đã đếm từng cái chưa?</div>
+      <div class="bub fly tl"><b>Nhà nghiên cứu Ruồi giấm</b>Phải qua năm cửa đấy. Đã đếm từng cái chưa?</div>
     </div>
     <div class="cut" data-i="3"><div class="art"></div><span class="no">3</span>
       <div class="ph"><div><img data-who="doc" data-mood="board" alt=""><div class="d">Tiến sĩ đứng trước hình ảnh năm cửa khi đống ứng viên dần nhỏ lại</div></div></div>
-      <div class="bub doc bl"><b>Tiến sĩ</b>Nhân tỷ lệ qua của từng cửa. Cửa hẹp nhất quyết định toàn bộ.</div>
+      <div class="bub doc br"><b>Tiến sĩ</b>Nhân tỷ lệ qua của từng cửa. Cửa hẹp nhất quyết định toàn bộ.</div>
     </div>
     <div class="cut" data-i="4"><div class="art"></div><span class="no">4</span>
       <div class="ph"><div><img data-who="asst" data-mood="report" alt=""><div class="d">Haru cầm bản vẽ chỉ có các cửa đầu mở rộng còn cửa cuối giữ nguyên</div></div></div>
@@ -927,6 +931,7 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv1.webp" width="1200" height="675" loading="lazy" alt="Bi bị lọc ở mỗi cửa: đổ vào thật nhiều, cuối cùng chỉ còn vài viên trong khay."><figcaption>Bi bị lọc ở mỗi cửa: đổ vào thật nhiều, cuối cùng chỉ còn vài viên trong khay.</figcaption></figure>
     <section class="panel">
       <h3>Mô hình qua cửa — ứng viên giảm ở đâu</h3>
       <div class="cwrap"><canvas id="c1" height="260" aria-label="Biểu đồ phễu cho thấy số ứng viên giảm ở từng giai đoạn. Chiều cao thanh là số ứng viên còn lại ở mỗi giai đoạn."></canvas></div>
@@ -1072,6 +1077,7 @@ print(1000 * math.prod(rates))</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv2a.webp" width="1200" height="675" loading="lazy" alt="Haru đo hai nhóm, còn nhà nghiên cứu Ruồi giấm nghi ngờ chúng vốn đã khác nhau."><figcaption>Haru đo hai nhóm, còn nhà nghiên cứu Ruồi giấm nghi ngờ chúng vốn đã khác nhau.</figcaption></figure>
     <section class="panel">
       <h3>Mô hình phán quyết — trong ‘thế giới không có khác biệt’, kết quả này hiếm đến mức nào</h3>
       <div class="cwrap"><canvas id="c8" height="250" aria-label="Đường cong phân bố các giá trị có thể có khi giả định không có khác biệt. Đuôi ngoài của giá trị quan sát được tô màu, và diện tích đó là giá trị p."></canvas></div>
@@ -1148,6 +1154,7 @@ print(1000 * math.prod(rates))</pre>
   <p><b>Moa</b> — Uống một tách trà nhé? Đây là chỗ bạn sẽ phải xem lâu nhất. Dừng lại một lúc rồi quay lại cũng được.</p></div>
 <div class="calm full">Dừng lại ở đây cũng không sao. Lúc đầu ai cũng mất thời gian ở từ “giả thuyết không”. Chỉ cần nhớ một điều — <b>mặc định là không có khác biệt</b>, và câu hỏi là có đủ bằng chứng để bác bỏ điều đó hay không.</div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv2b.webp" width="1200" height="675" loading="lazy" alt="Chiếc bình mà đèn pin nhỏ bên trái không soi thấy lại hiện ra dưới đèn lớn bên phải."><figcaption>Chiếc bình mà đèn pin nhỏ bên trái không soi thấy lại hiện ra dưới đèn lớn bên phải.</figcaption></figure>
     <section class="panel">
       <h3>Mô hình phán định — thử thay đổi kích thước hiệu ứng và cỡ mẫu</h3>
       <p class="note" style="font-size:13px;color:var(--muted);margin:0 0 10px">Ban đầu chỉ có <b>một đường liền</b> — đó là thế giới không có khác biệt. Khi đã quen, hãy bật đường chấm (thế giới có hiệu ứng) bằng nút bên dưới để xem hai thế giới chồng lên nhau.</p>
@@ -1364,6 +1371,7 @@ print(t, p)</pre>
     <p class="lede" style="font-size:14px">Dòng cuối cùng cho thấy lý do dùng t. Nếu giả định biết σ thì khoảng thu hẹp còn 8.79, nhưng đó là kết quả của việc giả định biết điều chưa biết, nên là báo cáo <b>tự tin hơn mức thực tế</b>. Khác biệt giữa 1.96 và 2.262 chính là cái giá đó.</p>
 
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv3a.webp" width="1200" height="675" loading="lazy" alt="Thước bị cong nên hai kẹp được đặt rộng hơn một chút. Có mười mẫu."><figcaption>Thước bị cong nên hai kẹp được đặt rộng hơn một chút. Có mười mẫu.</figcaption></figure>
     <section class="panel">
       <h3>Mô hình thước rung — mẫu càng nhỏ, giá trị tới hạn càng lớn</h3>
       <div class="cwrap"><canvas id="c9" height="250" aria-label="Biểu đồ vẽ chồng phân phối t và phân phối chuẩn. Mẫu càng nhỏ thì đuôi phân phối t càng dày và giá trị tới hạn bị đẩy ra xa hơn."></canvas></div>
@@ -1434,6 +1442,7 @@ print(t, p)</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv3b.webp" width="1200" height="675" loading="lazy" alt="Phần lớn vòng rơi trúng cọc, thỉnh thoảng một vòng trượt ra ngoài."><figcaption>Phần lớn vòng rơi trúng cọc, thỉnh thoảng một vòng trượt ra ngoài.</figcaption></figure>
     <section class="panel">
       <h3>Mô hình ném vòng — ước lượng 100 lần bằng cùng một phương pháp</h3>
       <div class="cwrap"><canvas id="c3" height="300" aria-label="Biểu đồ vẽ 100 khoảng tin cậy được tạo bằng cùng một phương pháp dưới dạng thanh dọc. Khoảng không chứa đường trung bình thật được tô đỏ."></canvas></div>
@@ -1590,6 +1599,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4a.webp" width="1200" height="675" loading="lazy" alt="AbaBot vẽ bia quanh mũi phi tiêu đã cắm, còn nhà nghiên cứu Ruồi giấm vẽ bia từ trước."><figcaption>AbaBot vẽ bia quanh mũi phi tiêu đã cắm, còn nhà nghiên cứu Ruồi giấm vẽ bia từ trước.</figcaption></figure>
     <section class="panel">
       <h3>Mô hình phi tiêu — “phát hiện” xuất hiện dù không có hiệu ứng</h3>
       <div class="cwrap"><canvas id="c4" height="250" aria-label="Biểu đồ đánh dấu các điểm p của từng nhóm con. Điểm nằm dưới đường ngưỡng là kết quả có ý nghĩa."></canvas></div>
@@ -1671,6 +1681,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </div>
 
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4b.webp" width="1200" height="675" loading="lazy" alt="Trong khay dương tính, dương tính giả (tím) nhiều hơn hẳn bệnh nhân thật (đỏ)."><figcaption>Trong khay dương tính, dương tính giả (tím) nhiều hơn hẳn bệnh nhân thật (đỏ).</figcaption></figure>
     <section class="panel">
       <h3>Mô hình 1.000 người — trong số dương tính, có bao nhiêu người thật sự bị bệnh?</h3>
       <div class="cwrap"><canvas id="c10" height="270" aria-label="Hình 1.000 người như 1.000 chấm. Người bệnh và dương tính, người không bệnh nhưng dương tính, và âm tính được tô bằng các màu khác nhau."></canvas></div>
@@ -1743,6 +1754,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </tbody>
     </table></div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4c.webp" width="1200" height="675" loading="lazy" alt="Không có nhãn, cụm mới ở xa vẫn nổi bật. Lá cờ được cắm ở đó."><figcaption>Không có nhãn, cụm mới ở xa vẫn nổi bật. Lá cờ được cắm ở đó.</figcaption></figure>
     <section class="panel">
       <h3>Bản đồ chuỗi — thấy nhóm mới mà không cần bảng đáp án</h3>
       <div class="cwrap"><canvas id="c5" height="300" aria-label="Bản đồ trình tự trải trên hai trục. Có các nhóm cũ, và nhóm mới tách ra khi biến thể tích tụ."></canvas></div>
@@ -1873,6 +1885,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </details>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv5a.webp" width="1200" height="675" loading="lazy" alt="Đáp án khóa trong két, AbaBot xếp hạng các thẻ mà không nhìn thấy nó."><figcaption>Đáp án khóa trong két, AbaBot xếp hạng các thẻ mà không nhìn thấy nó.</figcaption></figure>
     <section class="panel">
       <h3>Mô hình chấm niêm phong — nhân yếu tố nào thì tỷ lệ trúng tăng</h3>
       <div class="cwrap"><canvas id="c6" height="280" aria-label="Biểu đồ phân bố điểm của 1.200 biến thể và cho thấy bao nhiêu biến thể gây vấn đề thực tế nằm trong top bao nhiêu phần trăm."></canvas></div>
@@ -2025,6 +2038,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 <div class="rest"><img data-who="moa" data-mood="cheer" alt="">
   <p><b>Mo-a</b> — bạn đã đi qua đủ mười khâu. Cảm ơn bạn đã theo đến cùng!</p></div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv5b.webp" width="1200" height="675" loading="lazy" alt="Các đoạn đầu nhanh hơn, nhưng đoạn dài chờ kết quả trên người vẫn như cũ."><figcaption>Các đoạn đầu nhanh hơn, nhưng đoạn dài chờ kết quả trên người vẫn như cũ.</figcaption></figure>
     <section class="panel">
       <h3>Mô hình thời gian — rút ngắn chỗ nào thì tổng thể mới ngắn lại</h3>
       <div class="cwrap"><canvas id="c11" height="270" aria-label="Biểu đồ thanh ngang vẽ thời gian từng khâu. Phần đã rút ngắn của khâu áp dụng AI được hiển thị riêng."></canvas></div>

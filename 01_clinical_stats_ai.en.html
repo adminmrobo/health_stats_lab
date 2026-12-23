@@ -602,6 +602,10 @@ footer ol li{margin:5px 0}
 .vz-step a:hover{background:var(--panel)}
 #study{right:auto!important;left:16px}
 #study .gb.toc{text-decoration:none;color:var(--text);font-weight:700}
+.vz-stage .pic{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:8px;margin:0 0 12px}
+.vz-stage:not(:last-child)::after{top:calc(50% - 4px)}
+.vz-scene{max-width:820px;margin:22px auto}.vz-scene img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:12px}
+.vz-scene figcaption{font-size:14px;color:var(--muted);line-height:1.6;margin-top:8px;text-align:center;word-break:keep-all}
 /* 한눈에 */
 .vz-glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
 .vz-glance>div{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--rule);border-radius:11px;padding:14px;background:#fff}
@@ -634,7 +638,7 @@ footer ol li{margin:5px 0}
 details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;font-size:15px}
 .vz-row.na>.vz-box::after{display:none}
 @media(max-width:860px){
-  .vz-flow{grid-template-columns:1fr;gap:20px}.vz-stage .qs{min-height:0}
+  .vz-flow{grid-template-columns:1fr;gap:20px}.vz-stage .pic{aspect-ratio:16/9}.vz-stage .qs{min-height:0}
   .vz-stage:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-13px;transform:rotate(135deg)}
   .vz-two{grid-template-columns:1fr}.vz-two .vz-two{grid-template-columns:1fr 1fr;gap:12px}.vz-grid4{grid-template-columns:1fr 1fr}
   .vz-row{grid-auto-flow:row;grid-template-columns:1fr}
@@ -838,15 +842,15 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
   <div class="cuts">
     <div class="cut" data-i="1"><div class="art"></div><span class="no">1</span>
       <div class="ph"><div><img data-who="robo" data-mood="coin" alt=""><div class="d">AbaBot lifts a box stuffed with candidate substances and shows it off</div></div></div>
-      <div class="bub robo tl"><b>AbaBot</b>There are a thousand candidates! One of them is bound to become a drug.</div>
+      <div class="bub robo bl"><b>AbaBot</b>There are a thousand candidates! One of them is bound to become a drug.</div>
     </div>
     <div class="cut" data-i="2"><div class="art"></div><span class="no">2</span>
       <div class="ph"><div><img data-who="fly" data-mood="clip" alt=""><div class="d">A fruit fly points at a corridor with five narrowing doors lined up</div></div></div>
-      <div class="bub fly tr"><b>Fruit Fly Researcher</b>You have to pass five doors. Did you count them one by one?</div>
+      <div class="bub fly tl"><b>Fruit Fly Researcher</b>You have to pass five doors. Did you count them one by one?</div>
     </div>
     <div class="cut" data-i="3"><div class="art"></div><span class="no">3</span>
       <div class="ph"><div><img data-who="doc" data-mood="board" alt=""><div class="d">The Doctor stands in front of a picture where the pile of candidates shrinks as it passes through five doors</div></div></div>
-      <div class="bub doc bl"><b>The Doctor</b>Multiply each door's pass rate. The narrowest door decides the whole.</div>
+      <div class="bub doc br"><b>The Doctor</b>Multiply each door's pass rate. The narrowest door decides the whole.</div>
     </div>
     <div class="cut" data-i="4"><div class="art"></div><span class="no">4</span>
       <div class="ph"><div><img data-who="asst" data-mood="report" alt=""><div class="d">Haru holds up a picture where only the front doors are widened and the last door is unchanged</div></div></div>
@@ -927,6 +931,7 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv1.webp" width="1200" height="675" loading="lazy" alt="Marbles are filtered at every gate; pour in plenty and only a few reach the tray."><figcaption>Marbles are filtered at every gate; pour in plenty and only a few reach the tray.</figcaption></figure>
     <section class="panel">
       <h3>Gate-passing model — where do candidates get reduced?</h3>
       <div class="cwrap"><canvas id="c1" height="260" aria-label="A funnel picture where the number of candidates shrinks at each stage. The bar height shows how many candidates remain at each stage."></canvas></div>
@@ -1072,6 +1077,7 @@ print(1000 * math.prod(rates))</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv2a.webp" width="1200" height="675" loading="lazy" alt="Haru measures two groups while the Fruit Fly Researcher wonders if they differed to begin with."><figcaption>Haru measures two groups while the Fruit Fly Researcher wonders if they differed to begin with.</figcaption></figure>
     <section class="panel">
       <h3>Judgment model — how rare is this result in a 'world with no difference'?</h3>
       <div class="cwrap"><canvas id="c8" height="250" aria-label="A curve of the values expected if there is no difference. The tail beyond the observed value is shaded, and its area is the p-value."></canvas></div>
@@ -1148,6 +1154,7 @@ print(1000 * math.prod(rates))</pre>
   <p><b>Moa</b> — Shall we take a tea break? This is where people spend the longest. It's fine to pause here and come back.</p></div>
 <div class="calm full">It's fine to pause here. Most people linger on the phrase 'null hypothesis' at first. There's only one thing to memorize — <b>'no difference' is the default</b>, and the question is whether there's enough evidence to reject it.</div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv2b.webp" width="1200" height="675" loading="lazy" alt="The flask the small flashlight misses on the left shows up under the large lamp on the right."><figcaption>The flask the small flashlight misses on the left shows up under the large lamp on the right.</figcaption></figure>
     <section class="panel">
       <h3>Decision model — change the effect size and sample size</h3>
       <p class="note" style="font-size:13px;color:var(--muted);margin:0 0 10px">At first you see <b>only one solid line</b> — a world with no difference. Once you're comfortable, use the button below to turn on the dashed line (the world with an effect) and compare the two worlds side by side.</p>
@@ -1364,6 +1371,7 @@ print(t, p)</pre>
     <p class="lede" style="font-size:14px">The bottom row shows why t is used. If we assume σ is known, the interval narrows to 8.79, but that is the result of pretending to know what we don't, so it amounts to reporting <b>with more confidence than is warranted</b>. The gap between 1.96 and 2.262 is that price.</p>
 
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv3a.webp" width="1200" height="675" loading="lazy" alt="The ruler bends, so the clips are set a little wider. There are ten samples."><figcaption>The ruler bends, so the clips are set a little wider. There are ten samples.</figcaption></figure>
     <section class="panel">
       <h3>Wobbling ruler model — the smaller the sample, the larger the critical value</h3>
       <div class="cwrap"><canvas id="c9" height="250" aria-label="A figure overlaying the t distribution and the normal distribution. As the sample gets smaller, the t distribution's tails thicken and the critical value moves outward."></canvas></div>
@@ -1434,6 +1442,7 @@ print(t, p)</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv3b.webp" width="1200" height="675" loading="lazy" alt="Most rings land on the peg; now and then one misses."><figcaption>Most rings land on the peg; now and then one misses.</figcaption></figure>
     <section class="panel">
       <h3>Ring-toss model — estimate 100 times the same way</h3>
       <div class="cwrap"><canvas id="c3" height="300" aria-label="A figure drawing 100 confidence intervals built by the same method as vertical bars. Intervals that fail to contain the true mean line are marked in red."></canvas></div>
@@ -1590,6 +1599,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4a.webp" width="1200" height="675" loading="lazy" alt="AbaBot paints a target around a dart already thrown; the Fruit Fly Researcher drew the target first."><figcaption>AbaBot paints a target around a dart already thrown; the Fruit Fly Researcher drew the target first.</figcaption></figure>
     <section class="panel">
       <h3>Dart model — the 'discoveries' that appear with no effect</h3>
       <div class="cwrap"><canvas id="c4" height="250" aria-label="A figure plotting the p-value of each subgroup as a point. Points falling below the threshold line are significant."></canvas></div>
@@ -1671,6 +1681,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </div>
 
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4b.webp" width="1200" height="675" loading="lazy" alt="On the tray of positives, false positives (purple) far outnumber real patients (red)."><figcaption>On the tray of positives, false positives (purple) far outnumber real patients (red).</figcaption></figure>
     <section class="panel">
       <h3>1,000-person model — how many of the positives are actual patients?</h3>
       <div class="cwrap"><canvas id="c10" height="270" aria-label="A grid of 1,000 dots representing 1,000 people. Actual patients who test positive, non-patients who test positive, and negatives are colored differently."></canvas></div>
@@ -1743,6 +1754,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </tbody>
     </table></div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv4c.webp" width="1200" height="675" loading="lazy" alt="Even without labels, a new cluster far away stands out. That is where the flag goes."><figcaption>Even without labels, a new cluster far away stands out. That is where the flag goes.</figcaption></figure>
     <section class="panel">
       <h3>Sequence map — new clusters appear without an answer key</h3>
       <div class="cwrap"><canvas id="c5" height="300" aria-label="A map of sequences spread across two axes. Existing clusters appear, along with new clusters that split off as variants accumulate."></canvas></div>
@@ -1873,6 +1885,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </details>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv5a.webp" width="1200" height="675" loading="lazy" alt="The answer is locked in the safe, and AbaBot ranks the cards without seeing it."><figcaption>The answer is locked in the safe, and AbaBot ranks the cards without seeing it.</figcaption></figure>
     <section class="panel">
       <h3>Sealed-scoring model — what do you multiply to raise the hit rate?</h3>
       <div class="cwrap"><canvas id="c6" height="280" aria-label="A figure showing the score distribution of 1,200 variants, and how many of the actual problematic variants fall within the top few percent."></canvas></div>
@@ -2025,6 +2038,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 <div class="rest"><img data-who="moa" data-mood="cheer" alt="">
   <p><b>Moa</b> — you've gone through all ten steps. Well done!</p></div>
 
+    <figure class="vz-scene"><img src="assets/img/scene_lv5b.webp" width="1200" height="675" loading="lazy" alt="The early sections speed up, but the long wait for results in people stays the same."><figcaption>The early sections speed up, but the long wait for results in people stays the same.</figcaption></figure>
     <section class="panel">
       <h3>Duration model — where do you cut to shorten the whole?</h3>
       <div class="cwrap"><canvas id="c11" height="270" aria-label="A horizontal-bar chart of duration per stage. The part saved by AI in each stage is marked separately."></canvas></div>
