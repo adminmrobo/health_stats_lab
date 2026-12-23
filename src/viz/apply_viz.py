@@ -19,6 +19,7 @@ FIX={ # 전임상 0.35가 2상 0.40보다 낮으므로 "어떤 단계보다"는 
 'ru':('чем любой другой этап','чем любой другой этап от фазы 1 до одобрения'),
 'uz':('boshqa bosqichdan koʻra umumiy raqamni koʻproq oʻzgartiradi','1-fazadan ruxsatgacha boʻlgan boshqa bosqichlardan koʻra umumiy raqamni koʻproq oʻzgartiradi'),
 'vi':('nhiều hơn bất kỳ giai đoạn nào khác','nhiều hơn bất kỳ giai đoạn nào khác từ pha 1 đến cấp phép')}
+HELP={'ko':('오른쪽 아래 도우미','왼쪽 아래 도우미'),'en':('helper at the lower right','helper at the lower left'),'ja':('右下のヘルパー','左下のヘルパー'),'zh':('右下角的小助手','左下角的小助手'),'ru':('в правом нижнем углу','в левом нижнем углу'),'uz':('Pastki oʻng yordamchida','Pastki chap yordamchida'),'vi':('góc dưới bên phải','góc dưới bên trái')}
 COMIC='''function initComics(){
   /* 만화 그림은 한 장(2x2)으로 받아 CSS로 잘라 쓴다. 가까워지면 먼저, 나머지는 페이지가 다 열린 뒤 받는다.
      못 받으면 두 번 더 시도한다. */
@@ -88,7 +89,7 @@ def run(path,lang):
         s,n=re.subn(r'(<div class="explain[^"]*">\s*)<h4>(.*?)</h4>\s*(<ol>.*?</ol>)',fold,s,flags=re.S); print('  접은 풀이',n)
         a=s.index('id="lv5b"'); b=s.index('<div class="tw">',a); e=s.index('</table></div>',b)+len('</table></div>')
         s=s[:b]+'<details class="more"><summary>표로 자세히 — 단계마다 무엇이 줄고 무엇이 남나</summary><div class="min">'+s[b:e]+'</div></details>'+s[e:]
-    s=one(s,*FIX[lang],'fix')
+    s=one(s,*FIX[lang],'fix'); s=one(s,*HELP[lang],'help')
     a=s.index('function initComics(){'); e=s.index('\n}\n',a)+2; s=s[:a]+COMIC+s[e:]
     s=one(s,'''    parts.forEach(function(q){
       var px=40+(W-80)*q.p''',BELT,'belt'); s=court(s)
