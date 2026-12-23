@@ -155,7 +155,7 @@
    "robot": "jupanbot-v2",
    "text_in_image": false,
    "bubbles": "HTML 오버레이 (.bub)",
-   "status": "대기 — 요청문 발행"
+   "status": "임시 그림 반영 — GPT 정식판 요청 중"
   },
   {
    "id": "comic_lv2a",
