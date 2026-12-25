@@ -576,8 +576,8 @@ footer ol li{margin:5px 0}
 </style>
 <!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix -->
 
-<link rel="alternate" hreflang="ko" href="01_clinical_stats_ai.html"><link rel="alternate" hreflang="en" href="01_clinical_stats_ai.en.html"><link rel="alternate" hreflang="zh-CN" href="01_clinical_stats_ai.zh.html"><link rel="alternate" hreflang="ja" href="01_clinical_stats_ai.ja.html"><link rel="alternate" hreflang="uz" href="01_clinical_stats_ai.uz.html"><link rel="alternate" hreflang="ru" href="01_clinical_stats_ai.ru.html"><link rel="alternate" hreflang="vi" href="01_clinical_stats_ai.vi.html"><link rel="alternate" hreflang="x-default" href="01_clinical_stats_ai.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans JP",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}h1,h2,h3{word-break:auto-phrase!important}</style>
-<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style><style id="viz-css">
+
+<style id="viz-css">
 /* ===== 본문 목차 대시보드 · 단계별 도식 (viz v1) ===== */
 #toc,section.level,.comic,section[id]{scroll-margin-top:18px!important}
 .vz-ic{width:1.5em;height:1.5em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -657,7 +657,8 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
 #toc nav.top .nl{display:inline}#toc nav.top a small{font-weight:400;color:var(--muted);font-size:12.5px}
 #toc nav.top .i18n-pick{grid-column:1/-1;margin:0}
 </style>
-</head>
+<link rel="alternate" hreflang="ko" href="01_clinical_stats_ai.html"><link rel="alternate" hreflang="en" href="01_clinical_stats_ai.en.html"><link rel="alternate" hreflang="zh-CN" href="01_clinical_stats_ai.zh.html"><link rel="alternate" hreflang="ja" href="01_clinical_stats_ai.ja.html"><link rel="alternate" hreflang="uz" href="01_clinical_stats_ai.uz.html"><link rel="alternate" hreflang="ru" href="01_clinical_stats_ai.ru.html"><link rel="alternate" hreflang="vi" href="01_clinical_stats_ai.vi.html"><link rel="alternate" hreflang="x-default" href="01_clinical_stats_ai.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans JP",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}h1,h2,h3{word-break:auto-phrase!important}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
 <body>
 <div id="prog" aria-hidden="true"></div>
 
@@ -734,37 +735,13 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
 </header>
 
 <!-- viz:v1 -->
-<section class="level" id="toc"><div class="wrap"><nav class="top" aria-label="ページ目次">
-  <div class="in">
-    <span class="logo">研究室解説 · 保健統計 01</span>
-    <a href="#first">はじめての方へ</a>
-    <a href="#why">なぜこのテーマ</a>
-    <a href="#map">全体像</a>
-    <a href="#lv1">①<span class="nl"> 関門</span></a>
-    <a href="#lv2a">②-1<span class="nl"> 仮説検定</span></a>
-    <a href="#lv2b">②-2<span class="nl"> 検出力</span></a>
-    <a href="#lv3a">③-1<span class="nl"> 例題の計算</span></a>
-    <a href="#lv3b">③-2<span class="nl"> 区間の読み方</span></a>
-    <a href="#lv4a">④-1<span class="nl"> 分けて見る</span></a>
-    <a href="#lv4b">④-2<span class="nl"> 基準の割合</span></a>
-    <a href="#lv4c">④-3<span class="nl"> ラベルなし</span></a>
-    <a href="#lv5a">⑤-1<span class="nl"> 封印採点</span></a>
-    <a href="#lv5b">⑤-2<span class="nl"> AI分析</span></a>
-    <a href="#duel">対決</a>
-    <a href="#sum">まとめ</a>
-    <a href="#kg">知識索引</a>
-    <a href="#export">まとめ配布</a>
-  </div>
-</nav>
-
-<div id="modebar">
+<section class="level" id="toc" aria-label="ページ目次"><div class="wrap"><h2>한눈에 보는 목차</h2><p class="lede">화살표를 따라 다섯 단계가 이어집니다. 궁금한 상자를 누르면 그 자리로 갑니다. 다 읽은 단계에는 ✓가 붙습니다.</p><nav class="vz-flow" aria-label="다섯 단계"><div class="vz-stage s1"><img class="pic" src="assets/img/stage_1.webp" width="560" height="560" loading="lazy" alt="점점 좁아지는 다섯 문과 작은 약병"><div class="hd"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5l8-3 8 3v16M9 21v-9h6v9M2 21h20"/></svg>① 과정</div><p class="qs">약은 몇 개의 문을 지나야 하나?</p><a href="#lv1"><b>① 관문</b><span>다섯 문을 지나는 후보</span></a></div><div class="vz-stage s2"><img class="pic" src="assets/img/stage_2.webp" width="560" height="560" loading="lazy" alt="돌과 구슬을 올린 저울"><div class="hd"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2.5 7h5zM20 7l-2.5 7h5z"/></svg>② 판정</div><p class="qs">차이가 진짜인지 어떻게 가르나?</p><a href="#lv2a"><b>②-1 가설검정</b><span>우연인지 가르는 규칙</span></a><a href="#lv2b"><b>②-2 검정력</b><span>몇 명이 필요한가</span></a></div><div class="vz-stage s3"><img class="pic" src="assets/img/stage_3.webp" width="560" height="560" loading="lazy" alt="말뚝에 걸린 고리와 벗어난 고리"><div class="hd"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16 16 2l6 6L8 22zM6 12l2 2M9 9l3 3M12 6l2 2"/></svg>③ 추정</div><p class="qs">그래서 얼마인가? 범위로 답하기</p><a href="#lv3a"><b>③-1 예시 풀이</b><span>10명의 평균을 구간으로</span></a><a href="#lv3b"><b>③-2 구간 읽기</b><span>95%는 무엇의 95%인가</span></a></div><div class="vz-stage s4"><img class="pic" src="assets/img/stage_4.webp" width="560" height="560" loading="lazy" alt="다트가 흩어진 과녁, 가운데 하나"><div class="hd"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>④ 탐색</div><p class="qs">여러 번 들여다보면 무엇이 틀어지나?</p><a href="#lv4a"><b>④-1 쪼개 보기</b><span>스무 번 보면 하나는 걸린다</span></a><a href="#lv4b"><b>④-2 바탕 비율</b><span>양성이면 정말 환자일까</span></a><a href="#lv4c"><b>④-3 라벨 없이</b><span>정답표 없이 무리 찾기</span></a></div><div class="vz-stage s5"><img class="pic" src="assets/img/stage_5.webp" width="560" height="560" loading="lazy" alt="봉인된 봉투와 컴퓨터, 모래시계"><div class="hd"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v13H3zM3 6l9 7 9-7"/><circle cx="12" cy="14" r="2.5"/></svg>⑤ AI 분석</div><p class="qs">AI는 어디를 줄이고 어디를 못 줄이나?</p><a href="#lv5a"><b>⑤-1 봉인 채점</b><span>답을 모르는 채로 채점</span></a><a href="#lv5b"><b>⑤-2 AI 분석</b><span>줄어드는 곳, 남는 곳</span></a></div></nav><nav class="vz-more" aria-label="그 밖의 자리"><a href="#first"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h13a3 3 0 0 1 3 3v15H7a3 3 0 0 1-3-3zM8 8h8M8 12h8"/></svg>처음 오신 분께</a><a href="#why"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg>왜 이 주제</a><a href="#map"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16M15 5v16"/></svg>큰 그림</a><a href="#duel"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2.5 7h5zM20 7l-2.5 7h5z"/></svg>대결</a><a href="#sum"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>정리</a><a href="#kg"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 15l6-6M10 6l2-2a5 5 0 0 1 7 7l-2 2M14 18l-2 2a5 5 0 0 1-7-7l2-2"/></svg>지식 색인</a><a href="#export"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg>꾸러미</a></nav><div id="modebar">
   <div class="in">
     <button id="modeBt" aria-pressed="false">まんが優先で見る</button>
-    <span class="lab" id="modeLab">今は全体読み — 説明をすべて表示しています</span>
+    <span class="lab" id="modeLab">지금은 전체 읽기 — 설명을 모두 보여 줍니다</span>
+    <span id="langSw"></span>
   </div>
-</div>
-
-</div></section>
+</div></div></section>
 
 <section class="level" id="cast" aria-label="登場人物">
   <div class="wrap">
@@ -781,7 +758,7 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
       <div><img data-who="sia" data-mood="guide" alt=""><div><b>インターンのシア</b><p>段階ごとに「ここまで何をし、次は何か」を一行で知らせます。静かで几帳面です。</p></div></div>
       <div><img data-who="moa" data-mood="tea" alt=""><div><b>インターンのモア</b><p>長く見ることになる場所で休憩を勧めます。クイズの前では一番大きな声で応援します。</p></div></div>
     </div>
-    <div class="calm">黄色い点線の下線が引かれた言葉は、押すかマウスを乗せると意味が出ます。左下のヘルパーで下線を<b>主要 → 全体 → オフ</b>に切り替えられます。このページは前の編がなくても単独で読めます。</div>
+    <div class="calm">노란 점선 밑줄이 그어진 말은 누르거나 마우스를 올리면 뜻이 뜹니다. 왼쪽 아래 도우미에서 밑줄을 <b>핵심 → 전체 → 끄기</b>로 바꿀 수 있습니다. 이 페이지는 앞선 편 없이 혼자 읽어도 됩니다.</div>
     <div class="say" data-who="doc">
       <img class="who" data-who="doc" data-mood="think" alt="" aria-hidden="true">
       <div><b class="name">博士</b><p>会社でこんなことが起きたら、どうしますか。新薬を10人に使ったところ平均が37.66と出ました。この数字一つを報告書にそのまま書いてよいでしょうか。</p></div>
@@ -837,6 +814,7 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>インターンのシア</b><span class="step">1 / 10</span> まず新薬が通る関門をざっと見ます。数字は次の段階から出てきます。</div></div>
+<div class="vz-glance s1"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>후보 물질 중 몇 개가 약이 될까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>문마다 통과율을 구해 차례로 곱한다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>1,000개 → 약 42개 (설명용 값)</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv1.webp">
   <div class="ch"><b>関門を通る間に</b><span>前だけ速くなっても、最後まで行く数はそのままだ</span></div>
   <div class="cuts">
@@ -860,6 +838,7 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
   <div class="cap">インターンのシア — 1 → 2 → 3 → 4 の順で見てください。狭い画面では四つの場面が縦に積まれます。</div>
 </div>
 <div class="threeline"><b class="t">この段階の3行</b><ol><li>新薬は前臨床 · 第1相 · 第2相 · 第3相、承認後の第4相という関門を順に通る。</li><li>最後まで行く確率は各関門の通過率の<b>積</b>なので、最も低い関門が全体を決める。</li><li>だから前の方だけ速くなっても期間は減るが、承認までの数はほとんど動かない。</li></ol></div>
+<div class="vz-fig s1"><h4>다섯 문을 지나는 후보 1,000개</h4><p class="ds">문 하나를 지날 때마다 남는 수가 줄어듭니다.</p><div class="vz-row"><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg><b>후보</b><em>1,000</em><span>출발</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2v6L4 19a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3L15 8V2M7 2h10M7 15h10"/></svg><b>전임상</b><em>350</em><span>35% 통과 · 세포와 동물</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22c0-5 3.500-8 8-8s8 3 8 8"/></svg><b>임상 1상</b><em>193</em><span>55% · 안전한가</span></div><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><b>임상 2상</b><em>77</em><span>40% · 듣는 신호가 있나</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.500"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M15 14.500c4-.5 7 1.500 7 5.500"/></svg><b>임상 3상</b><em>46</em><span>60% · 많은 환자에서도 듣나</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l-2 8h4v5H6v-5h4zM5 20h14"/></svg><b>허가</b><em>42</em><span>90% · 심사</span></div></div><h5 class="vz-sub">어느 문을 똑같이 10%포인트 넓히면 가장 많이 늘까</h5><svg class="ch" viewBox="0 0 420 226" role="img" aria-label="문마다 통과율을 10%포인트 올렸을 때 허가까지 가는 후보 수. 전임상 53개, 2상 52개, 1상 49개, 3상 49개, 허가 46개"><text x="104.0" y="29.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">지금</text><rect x="112" y="13" width="165.0" height="22" rx="3" fill="#aab4c0"/><text x="284.0" y="29.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">42개</text><text x="104.0" y="65.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">전임상 +10</text><rect x="112" y="49" width="212.1" height="22" rx="3" fill="#4a6a96"/><text x="331.1" y="65.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">53개</text><text x="104.0" y="101.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">1상 +10</text><rect x="112" y="85" width="195.0" height="22" rx="3" fill="#4a6a96"/><text x="314.0" y="101.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">49개</text><text x="104.0" y="137.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">2상 +10</text><rect x="112" y="121" width="206.2" height="22" rx="3" fill="#c9302c"/><text x="325.2" y="137.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">52개</text><text x="104.0" y="173.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">3상 +10</text><rect x="112" y="157" width="192.5" height="22" rx="3" fill="#4a6a96"/><text x="311.5" y="173.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">49개</text><text x="104.0" y="209.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">허가 +10</text><rect x="112" y="193" width="183.3" height="22" rx="3" fill="#4a6a96"/><text x="302.3" y="209.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">46개</text></svg><p class="ft">통과율이 낮은 문일수록 넓혔을 때 효과가 큽니다. 사람을 대상으로 하는 단계 중에서는 2상이 그 자리입니다. 통과율은 설명용 값입니다.</p></div>
     <details class="more full"><summary>詳しく — 研究室の場面と業務への移し替え</summary><div class="min">
     <div class="pair">
       <div><div class="tag fly">研究室では</div><p>実験計画を立て、シャーレで確かめ、動物で確かめ、最後に人で確かめます。前の段階を飛ばすと後の結果を信じられません。各段階は試験用紙を一枚開けて採点する作業で、落ちれば次の場面は開きません。</p></div>
@@ -931,7 +910,7 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
       </div>
     </div>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv1.webp" width="1200" height="675" loading="lazy" alt="ビー玉は関門ごとにふるわれ、たくさん入れても最後の皿には数個しか残らない。"><figcaption>ビー玉は関門ごとにふるわれ、たくさん入れても最後の皿には数個しか残らない。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv1.webp" width="1200" height="675" loading="lazy" alt="구슬이 관문마다 걸러져, 가득 부어도 끝의 접시에는 몇 개만 남는다."><figcaption>구슬이 관문마다 걸러져, 가득 부어도 끝의 접시에는 몇 개만 남는다.</figcaption></figure>
     <section class="panel">
       <h3>関門通過モデル — 候補はどこで減るのか</h3>
       <div class="cwrap"><canvas id="c1" height="260" aria-label="段階ごとの候補数が減っていく漏斗の図。棒の高さが各段階に残っている候補数を表す。"></canvas></div>
@@ -959,13 +938,12 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
     </section>
 
     <div class="explain full">
-      <h4>解説 — このモデルで見えること</h4>
-      <ol>
+      <details class="vz-fold"><summary>解説 — このモデルで見えること</summary><ol>
         <li>棒の高さは各段階に<b>残っている</b>候補数です。前臨床で一度大きく減り、第2相でまた大きく減ります。</li>
         <li>「AI導入」を入れると前臨床と第1相の通過率と所要期間が良くなります。第1相の成功率を80~90%としたのは、文献で報告された値です <sup>[1]</sup>。</li>
         <li>しかし<b>承認の期待数</b>は思ったほど動きません。第2相の通過率がそのままだからです。報告データでも、AIで見つけた薬の第2相の失敗率は、そうでない薬とほぼ同じ水準です <sup>[2]</sup>。</li>
-        <li>「第2相の通過率」を直接上げてみてください。同じ幅で上げたとき、第1相から承認までのどの段階よりも全体の数字を大きく変えます。これが<b>ボトルネック</b>という言葉の意味です。</li>
-      </ol>
+        <li>‘2상 통과율’ 조작을 직접 올려 보세요. 같은 폭으로 올렸을 때 사람을 대상으로 하는 단계(1상~허가) 가운데 전체 숫자를 가장 많이 바꿉니다. 이것이 <b>병목</b>이라는 말의 뜻입니다.</li>
+      </ol></details>
       <div class="lim"><b>この段階の限界</b> — 通過した・落ちたという判定がどこから来るのかは、まだ説明していません。その判定規則が次の段階です。また、このモデルの通過率は第2相・第1相を除いた残りが説明用の値です。</div>
     </div>
 
@@ -989,7 +967,7 @@ print(1000 * math.prod(rates))</pre>
     </details>
 
     <div class="quiz" data-quiz="lv1"></div>
-<nav class="vz-step"><a href="#toc">☰ 目次</a><a href="#lv2a">②-1 仮説検定 →</a></nav>
+<nav class="vz-step"><a href="#toc">☰ 목차</a><a href="#lv2a">②-1 가설검정 →</a></nav>
   </div>
 </section>
 
@@ -1003,6 +981,7 @@ print(1000 * math.prod(rates))</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>インターンのシア</b><span class="step">2 / 10</span> 関門ごとに通過・脱落がありました。その分け方の規則をここで見ます。</div></div>
+<div class="vz-glance s2"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>두 집단의 차이, 진짜일까 우연일까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>‘차이 없다’에서 출발해 얼마나 드문 일인지 센다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>기준 0.05 = 스무 번에 한 번</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv2a.webp">
   <div class="ch"><b>再判定から始める</b><span>差がないという側が初期値だ</span></div>
   <div class="cuts">
@@ -1026,6 +1005,7 @@ print(1000 * math.prod(rates))</pre>
   <div class="cap">インターンのシア — 1 → 2 → 3 → 4 の順で見てください。狭い画面では四つの場面が縦に積まれます。</div>
 </div>
 <div class="threeline"><b class="t">この段階の3行</b><ol><li>差が<b>ない</b>という側(帰無仮説)を先に事実として置いて始める。</li><li>その仮定のもとで今のデータがどれほど珍しいかを測った値がp値。</li><li>p値は<b>仮定が正しい確率ではない</b> — 仮定を前提に計算したデータの確率である。</li></ol></div>
+<div class="vz-fig s2"><h4>판정은 네 걸음입니다</h4><p class="ds">재판과 순서가 같습니다. 무죄(차이 없음)에서 출발해 증거를 봅니다.</p><div class="vz-row"><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2.5 7h5zM20 7l-2.5 7h5z"/></svg><b>‘차이 없다’고 놓기</b><span>출발점</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.700 3.600 3 8 3s8-1.300 8-3V5M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg><b>자료 모으기</b><span>두 집단을 잰다</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><b>얼마나 드문가</b><span>이 드문 정도가 p값</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16 16 2l6 6L8 22zM6 12l2 2M9 9l3 3M12 6l2 2"/></svg><b>0.05와 비교</b><span>미리 정한 기준</span></div></div><div class="vz-two"><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><b>0.05보다 작다</b><span>‘차이 없다’를 버린다</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><b>0.05보다 크다</b><span>판단을 미룬다. ‘차이가 없다’는 증명은 아니다</span></div></div><h5 class="vz-sub" style="margin-top:18px">평균에서 멀어질수록 p값은 빠르게 작아진다</h5><svg class="ch" viewBox="0 0 420 210" role="img" aria-label="표준오차의 몇 배 떨어졌는지에 따른 양쪽 p값"><text x="62.0" y="49.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">1.0배</text><rect x="70" y="33" width="268.8" height="22" rx="3" fill="#aab4c0"/><text x="345.8" y="49.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">0.317</text><text x="62.0" y="85.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">1.5배</text><rect x="70" y="69" width="113.2" height="22" rx="3" fill="#aab4c0"/><text x="190.2" y="85.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">0.134</text><text x="62.0" y="121.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">1.96배</text><rect x="70" y="105" width="42.4" height="22" rx="3" fill="#1e55c8"/><text x="122.4" y="121.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">0.050</text><text x="62.0" y="157.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">2.2배</text><rect x="70" y="141" width="23.5" height="22" rx="3" fill="#1e55c8"/><text x="122.4" y="157.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">0.028</text><text x="62.0" y="193.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">3.0배</text><rect x="70" y="177" width="2.3" height="22" rx="3" fill="#1e55c8"/><text x="122.4" y="193.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">0.003</text><line x1="112.4" y1="22.0" x2="112.4" y2="208.0" stroke="#c9302c" stroke-width="2" stroke-dasharray="5 4"/><text x="112.4" y="15.0" fill="#c9302c" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">기준 0.05</text></svg><p class="ft">왼쪽 숫자는 관측값이 ‘차이 없음’에서 표준오차의 몇 배만큼 떨어졌는지입니다. 정규분포, 양쪽 꼬리 기준으로 계산했습니다.</p></div>
     <div class="recap full">
       <h4>30秒の復習</h4>
       <p>前の段階で、関門ごとに通過・脱落があることを見ました。その判定を人の感覚ではなく規則で下すために使う仕掛けが仮説検定です。必要な基礎概念は「平均」と「ばらつき」の二つだけです。</p>
@@ -1077,7 +1057,7 @@ print(1000 * math.prod(rates))</pre>
       </div>
     </div>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv2a.webp" width="1200" height="675" loading="lazy" alt="ハルは二つの群を測り、ショウジョウバエ研究員はもともとの差ではないかと疑う。"><figcaption>ハルは二つの群を測り、ショウジョウバエ研究員はもともとの差ではないかと疑う。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv2a.webp" width="1200" height="675" loading="lazy" alt="하루는 두 무리를 재고, 초파리 연구원은 원래 있던 차이가 아닌지 의심한다."><figcaption>하루는 두 무리를 재고, 초파리 연구원은 원래 있던 차이가 아닌지 의심한다.</figcaption></figure>
     <section class="panel">
       <h3>判定モデル — 「差がない世界」でこの結果はどれほど珍しいか</h3>
       <div class="cwrap"><canvas id="c8" height="250" aria-label="差がないと仮定したとき出うる値の分布曲線。観測値より外側の裾が塗られており、その面積がp値です。"></canvas></div>
@@ -1099,7 +1079,7 @@ print(1000 * math.prod(rates))</pre>
     </section>
 
     <div class="quiz" data-quiz="lv2a"></div>
-<nav class="vz-step"><a href="#lv1">← ① 関門</a><a href="#toc">☰ 目次</a><a href="#lv2b">②-2 検出力 →</a></nav>
+<nav class="vz-step"><a href="#lv1">← ① 관문</a><a href="#toc">☰ 목차</a><a href="#lv2b">②-2 검정력 →</a></nav>
   </div>
 </section>
 
@@ -1113,6 +1093,7 @@ print(1000 * math.prod(rates))</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>インターンのシア</b><span class="step">3 / 10</span> 前で判定規則を見ました。ここではその判定をするのに何人必要かを数えます。</div></div>
+<div class="vz-glance s2"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>몇 명을 봐야 효과를 놓치지 않을까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>효과의 크기에 맞춰 필요한 수를 먼저 계산한다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>보통 크기의 효과라면 집단마다 약 63명</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv2b.webp">
   <div class="ch"><b>暗い部屋の懐中電灯</b><span>見つけられなかったことと、ないことは違う</span></div>
   <div class="cuts">
@@ -1136,6 +1117,7 @@ print(1000 * math.prod(rates))</pre>
   <div class="cap">インターンのシア — 1 → 2 → 3 → 4 の順で見てください。狭い画面では四つの場面が縦に積まれます。</div>
 </div>
 <div class="threeline"><b class="t">この段階の3行</b><ol><li>検出力は、<b>本当に効果があるときにそれを捉えられる確率</b>である。</li><li>臨床の標本サイズは人数ではなく、必要な<b>事象数</b>が先に決める。</li><li>「有意でなかった」は効果がないという証明ではなく、このデータでは確認できなかったという意味だ。</li></ol></div>
+<div class="vz-fig s2"><h4>판정이 틀리는 두 가지 길</h4><p class="ds">없는 것을 있다고 하거나, 있는 것을 놓칩니다. 아래는 흔히 쓰는 설계값입니다.</p><div class="vz-mx"><div class="h"></div><div class="h">실제로 효과 없음</div><div class="h">실제로 효과 있음</div><div class="h">‘있다’고<br>판정</div><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg><b>헛발견</b><em>5%</em><span>제1종 오류</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><b>제대로 찾음</b><em>80%</em><span>이것이 검정력</span></div><div class="h">‘모르겠다’<br>고 판정</div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><b>제대로 지나감</b><em>95%</em></div><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg><b>놓침</b><em>20%</em><span>제2종 오류</span></div></div><div style="height:18px"></div><div class="vz-two"><div><h5>사람이 많을수록 덜 놓친다</h5><svg class="ch" viewBox="0 0 420 250" role="img" aria-label="집단별 인원에 따른 검정력 곡선. 63명에서 80%에 닿는다"><line x1="46.0" y1="206.0" x2="406.0" y2="206.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="211.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">0%</text><line x1="46.0" y1="167.6" x2="406.0" y2="167.6" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="172.6" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">20%</text><line x1="46.0" y1="129.2" x2="406.0" y2="129.2" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="134.2" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">40%</text><line x1="46.0" y1="90.8" x2="406.0" y2="90.8" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="95.8" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">60%</text><line x1="46.0" y1="52.4" x2="406.0" y2="52.4" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="57.4" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">80%</text><line x1="46.0" y1="14.0" x2="406.0" y2="14.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="19.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">100%</text><text x="46.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">10</text><text x="136.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">40</text><text x="226.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">70</text><text x="316.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">100</text><text x="406.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">130</text><text x="226.0" y="245.0" fill="#5b6874" font-size="13.5" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">집단마다 인원 (효과 크기 0.5)</text><line x1="46.0" y1="52.4" x2="406.0" y2="52.4" stroke="#13733a" stroke-width="1.6" stroke-dasharray="5 4"/><polyline fill="none" stroke="#1e55c8" stroke-width="3" points="46.0,167.6 58.0,155.7 70.0,144.0 82.0,132.8 94.0,122.0 106.0,111.8 118.0,102.2 130.0,93.3 142.0,85.1 154.0,77.5 166.0,70.6 178.0,64.2 190.0,58.5 202.0,53.4 214.0,48.7 226.0,44.6 238.0,40.8 250.0,37.5 262.0,34.6 274.0,32.0 286.0,29.7 298.0,27.6 310.0,25.9 322.0,24.3 334.0,22.9 346.0,21.7 358.0,20.7 370.0,19.8 382.0,19.0 394.0,18.3 406.0,17.7"/><circle cx="76.0" cy="138.3" r="5.5" fill="#c9302c" stroke="#fff" stroke-width="2"/><text x="86.0" y="156.3" fill="#c9302c" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">20명 35%</text><circle cx="205.0" cy="52.1" r="5.5" fill="#13733a" stroke="#fff" stroke-width="2"/><text x="213.0" y="74.1" fill="#13733a" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">63명 80%</text></svg></div><div><h5>효과가 작을수록 훨씬 많이 필요하다</h5><svg class="ch" viewBox="0 0 420 166" role="img" aria-label="검정력 80%에 필요한 집단별 인원. 큰 효과 25명, 보통 63명, 작은 효과 393명"><text x="92.0" y="37.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">큰 효과 0.8</text><rect x="100" y="13" width="16.1" height="38" rx="3" fill="#1e55c8"/><text x="123.1" y="37.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">25명</text><text x="92.0" y="89.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">보통 0.5</text><rect x="100" y="65" width="40.6" height="38" rx="3" fill="#1e55c8"/><text x="147.6" y="89.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">63명</text><text x="92.0" y="141.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">작은 0.2</text><rect x="100" y="117" width="253.5" height="38" rx="3" fill="#c9302c"/><text x="360.5" y="141.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">393명</text></svg></div></div><p class="ft">유의수준 0.05(양쪽), 정규근사로 계산했습니다. 효과가 절반 아래로 작아지면 필요한 인원은 여섯 배 넘게 늘어납니다.</p></div>
     <h3>臨床の標本サイズは人数ではなく「事象数」で決まる</h3>
     <div class="recap" style="border-left:3px solid var(--eye);background:var(--eye-soft);border-color:#f0c6c6">
       <h4 style="color:var(--eye)">現場で最もよく抜ける順序</h4>
@@ -1154,7 +1136,7 @@ print(1000 * math.prod(rates))</pre>
   <p><b>モア</b> — お茶でも飲みますか？ ここが一番長く見ることになるところです。一度止まって戻ってきても大丈夫ですよ。</p></div>
 <div class="calm full">ここで一度止まっても構いません。最初は皆「帰無仮説」という言葉で長く止まります。覚えることは一つだけです — <b>差がないという側が初期値</b>で、それを捨てるだけの証拠があるかを問うのです。</div>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv2b.webp" width="1200" height="675" loading="lazy" alt="左の小さな懐中電灯では見えない瓶が、右の大きなライトでは見える。"><figcaption>左の小さな懐中電灯では見えない瓶が、右の大きなライトでは見える。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv2b.webp" width="1200" height="675" loading="lazy" alt="왼쪽의 작은 손전등으로는 안 보이던 병이, 오른쪽의 큰 등에는 보인다."><figcaption>왼쪽의 작은 손전등으로는 안 보이던 병이, 오른쪽의 큰 등에는 보인다.</figcaption></figure>
     <section class="panel">
       <h3>判定モデル — 効果量と標本数を変えてみる</h3>
       <p class="note" style="font-size:13px;color:var(--muted);margin:0 0 10px">最初は<b>実線ひとつ</b>だけが見えます — 差がない世界です。慣れてきたら下のボタンで点線（効果がある世界）を出し、二つの世界を重ねて見てください。</p>
@@ -1189,14 +1171,13 @@ print(1000 * math.prod(rates))</pre>
 
 
     <div class="explain full">
-      <h4>解説 — 四つの結果と二種類の誤り</h4>
-      <ol>
+      <details class="vz-fold"><summary>解説 — 四つの結果と二種類の誤り</summary><ol>
         <li>참 효과가 <b>0</b>인데 유의하다고 판정하면 <b>제1종 오류</b>입니다. 효과 크기를 0으로 두고 ‘한 번 더 실험’을 여러 번 눌러 보세요. 대략 α의 비율로 ‘유의’가 나옵니다. α = 0.05면 스무 번에 한 번입니다.</li>
         <li>真の効果があるのに捉えられないと<b>第2種の誤り</b>です。群ごとの人数を8人に減らすと、効果を大きく入れても何度も見逃します。</li>
         <li><b>検出力</b>は、真の効果があるときにそれを捉える確率です。両側α = 0.05で効果量0.5なら、群ごと約64人で検出力が0.8前後になります <sup>[3]</sup>。</li>
         <li>重要な落とし穴 — <b>有意でなかった</b>という結果は効果がないことの証明ではありません。人数が少なくて捉えられなかったのかもしれません。そのため結果を読むときは検出力もあわせて見ます。</li>
         <li>もう一つ — p値は<b>帰無仮説が正しい確率ではありません</b>。帰無仮説が正しいと仮定したとき、これ以上に極端な結果が出る確率です。両者は別の値です。</li>
-      </ol>
+      </ol></details>
       <div class="lim"><b>この段階の限界</b> — 検定は「差があるかないか」にしか答えません。実務の報告書が本当に問うのは「それでどれくらいか」です。その答えは区間による推定であり、次の段階の例がそれです。</div>
     </div>
 
@@ -1252,7 +1233,7 @@ print(t, p)</pre>
     <div class="rest"><img data-who="moa" data-mood="cheer" alt="">
   <p><b>モア</b> — 二段階越えましたね。ここまで来たなら残りは同じルールの変形です。がんばってください！</p></div>
 <div class="quiz" data-quiz="lv2b"></div>
-<nav class="vz-step"><a href="#lv2a">← ②-1 仮説検定</a><a href="#toc">☰ 目次</a><a href="#lv3a">③-1 例題の計算 →</a></nav>
+<nav class="vz-step"><a href="#lv2a">← ②-1 가설검정</a><a href="#toc">☰ 목차</a><a href="#lv3a">③-1 예시 풀이 →</a></nav>
   </div>
 </section>
 
@@ -1267,6 +1248,7 @@ print(t, p)</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>インターンのシア</b><span class="step">4 / 10</span> ルールと人数を見ました。次は数字一つを最後まで自分で計算します。</div></div>
+<div class="vz-glance s3"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>10명만 재고 전체 평균을 말할 수 있을까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>숫자 하나 대신 범위로 답한다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>32.59 ~ 42.73 µg/L</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv3a.webp">
   <div class="ch"><b>目盛りが揺れる物差し</b><span>物差しまで揺れるなら余裕を多めに取る</span></div>
   <div class="cuts">
@@ -1290,6 +1272,7 @@ print(t, p)</pre>
   <div class="cap">インターンのシア — 1 → 2 → 3 → 4 の順で見てください。狭い画面では四つの場面が縦に積まれます。</div>
 </div>
 <div class="threeline"><b class="t">この段階の3行</b><ol><li>分散が分からないと、標準偏差も標本から推定した値なので一緒に揺れる。</li><li>その揺れを埋めるために、正規分布（1.96）より裾の厚い t 分布（2.262）を使う。</li><li>標本が小さいほど二つの差は大きくなり、大きくなるほどほぼ同じになる。</li></ol></div>
+<div class="vz-fig s3"><h4>계산은 네 번이면 끝납니다</h4><p class="ds">10명, 평균 37.66, 표준편차 7.09에서 출발합니다.</p><div class="vz-row"><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16 16 2l6 6L8 22zM6 12l2 2M9 9l3 3M12 6l2 2"/></svg><b>흔들림 재기</b><em>2.24</em><span>7.09 ÷ √10</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h13a3 3 0 0 1 3 3v15H7a3 3 0 0 1-3-3zM8 8h8M8 12h8"/></svg><b>t 분포표에서 찾기</b><em>2.262</em><span>10명일 때의 기준값</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><b>둘을 곱하기</b><em>5.07</em><span>2.262 × 2.24</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><b>빼고 더하기</b><em>32.59~42.73</em><span>37.66 ∓ 5.07</span></div></div><div class="vz-two"><div><h5>눈금 위에 올려 보면</h5><svg class="ch" viewBox="0 0 420 165" role="img" aria-label="눈금 위의 신뢰구간 32.59에서 42.73. 제산제를 받지 않은 집단의 평균 4.13은 구간 밖 왼쪽 멀리에 있다"><line x1="20.0" y1="120.0" x2="400.0" y2="120.0" stroke="#5b6874" stroke-width="1.5" /><line x1="20.0" y1="115.0" x2="20.0" y2="125.0" stroke="#5b6874" stroke-width="1.2" /><text x="20.0" y="143.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">0</text><line x1="96.0" y1="115.0" x2="96.0" y2="125.0" stroke="#5b6874" stroke-width="1.2" /><text x="96.0" y="143.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">10</text><line x1="172.0" y1="115.0" x2="172.0" y2="125.0" stroke="#5b6874" stroke-width="1.2" /><text x="172.0" y="143.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">20</text><line x1="248.0" y1="115.0" x2="248.0" y2="125.0" stroke="#5b6874" stroke-width="1.2" /><text x="248.0" y="143.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">30</text><line x1="324.0" y1="115.0" x2="324.0" y2="125.0" stroke="#5b6874" stroke-width="1.2" /><text x="324.0" y="143.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">40</text><line x1="400.0" y1="115.0" x2="400.0" y2="125.0" stroke="#5b6874" stroke-width="1.2" /><text x="400.0" y="143.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">50</text><rect x="267.7" y="70" width="77.1" height="26" rx="5" fill="#13733a" opacity=".25"/><line x1="306.2" y1="62.0" x2="306.2" y2="104.0" stroke="#13733a" stroke-width="3" /><text x="306.2" y="50.0" fill="#13733a" font-size="14.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">평균 37.66</text><text x="263.7" y="89.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">32.59</text><text x="348.7" y="89.0" fill="#16212b" font-size="13.5" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">42.73</text><circle cx="51.4" cy="120" r="7" fill="#c9302c"/><text x="39.4" y="92.0" fill="#c9302c" font-size="13.5" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">제산제를 안 받은</text><text x="39.4" y="108.0" fill="#c9302c" font-size="13.5" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">집단 4.13</text><text x="210.0" y="161.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">혈장 알루미늄 (µg/L)</text></svg></div><div><h5>더 확실하게 말하려면 더 넓어진다</h5><svg class="ch" viewBox="0 0 420 180" role="img" aria-label="신뢰수준별 구간의 폭. 90% 8.22, 95% 10.14, 99% 14.57, 정규분포를 쓴 95%는 8.79"><line x1="248.9" y1="8.0" x2="248.9" y2="172.0" stroke="#aab4c0" stroke-width="1.2" stroke-dasharray="4 4"/><text x="94.0" y="29.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">90% (t)</text><line x1="187.2" y1="24.0" x2="310.6" y2="24.0" stroke="#4a6a96" stroke-width="9" stroke-linecap="round"/><text x="248.9" y="47.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">폭 8.22</text><text x="94.0" y="71.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">95% (t)</text><line x1="172.9" y1="66.0" x2="324.9" y2="66.0" stroke="#13733a" stroke-width="9" stroke-linecap="round"/><text x="248.9" y="89.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">폭 10.14</text><text x="94.0" y="113.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">99% (t)</text><line x1="139.6" y1="108.0" x2="358.3" y2="108.0" stroke="#4a6a96" stroke-width="9" stroke-linecap="round"/><text x="248.9" y="131.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">폭 14.57</text><text x="94.0" y="155.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">95% (z)</text><line x1="183.1" y1="150.0" x2="314.7" y2="150.0" stroke="#8a95a1" stroke-width="9" stroke-linecap="round"/><text x="248.9" y="173.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">폭 8.79</text></svg></div></div><p class="ft">맨 아래 회색 막대는 표준편차를 이미 안다고 가정했을 때(z)입니다. 모르는 것을 안다고 둔 만큼 좁게 나옵니다.</p></div>
     <div class="recap full">
       <h4>30秒の復習</h4>
       <p>前の段階の検定は「差があるか」に「はい・いいえ」で答えました。今回は「それでどれくらいか」に答えます。答えは一つの数字ではなく<b>範囲</b>で報告します。</p>
@@ -1371,7 +1354,7 @@ print(t, p)</pre>
     <p class="lede" style="font-size:14px">一番下の行が、tを使う理由を示しています。σが分かっていると仮定すると区間は8.79に狭まりますが、分からないものを分かっていると置いた結果なので、<b>実際より自信があるように報告する</b>ことになります。1.96と2.262の差がその代償です。</p>
 
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv3a.webp" width="1200" height="675" loading="lazy" alt="定規がたわむので、両側のクリップを少し広めにとる。試料は十個。"><figcaption>定規がたわむので、両側のクリップを少し広めにとる。試料は十個。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv3a.webp" width="1200" height="675" loading="lazy" alt="자가 휘어지니, 양쪽 집게를 조금 넉넉하게 벌려 둔다. 재는 시료는 열 개다."><figcaption>자가 휘어지니, 양쪽 집게를 조금 넉넉하게 벌려 둔다. 재는 시료는 열 개다.</figcaption></figure>
     <section class="panel">
       <h3>揺れる物差しモデル — 標本が小さいほど基準値が大きくなる</h3>
       <div class="cwrap"><canvas id="c9" height="250" aria-label="t 分布と正規分布を重ねて描いた図。標本が小さいほど t 分布の裾が厚くなり、基準値が外側へ押し出される。"></canvas></div>
@@ -1390,7 +1373,7 @@ print(t, p)</pre>
     </section>
 
     <div class="quiz" data-quiz="lv3a"></div>
-<nav class="vz-step"><a href="#lv2b">← ②-2 検出力</a><a href="#toc">☰ 目次</a><a href="#lv3b">③-2 区間の読み方 →</a></nav>
+<nav class="vz-step"><a href="#lv2b">← ②-2 검정력</a><a href="#toc">☰ 목차</a><a href="#lv3b">③-2 구간 읽기 →</a></nav>
   </div>
 </section>
 
@@ -1404,6 +1387,7 @@ print(t, p)</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>インターンのシア</b><span class="step">5 / 10</span> 区間は求めました。その区間をどう読むべきかで、ここから分かれ道になります。</div></div>
+<div class="vz-glance s3"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>‘95%’는 무엇이 95%라는 뜻일까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>같은 방법을 100번 되풀이한다고 상상한다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>100번 중 약 95번이 참값을 품는다</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv3b.webp">
   <div class="ch"><b>輪投げ</b><span>動くのは輪、杭はそのままだ</span></div>
   <div class="cuts">
@@ -1427,6 +1411,7 @@ print(t, p)</pre>
   <div class="cap">インターンのシア — 1 → 2 → 3 → 4 の順で見てください。狭い画面では四つの場面が縦に積まれます。</div>
 </div>
 <div class="threeline"><b class="t">この段階の3行</b><ol><li>信頼区間は真の値ではなく、<b>区間を作る方法</b>に付く性質である。</li><li>「この区間に真の値がある確率は95%」は典型的な誤読です。真の値は固定で、区間が標本ごとに変わります。</li><li>95%とは、同じ方法で100回推定したとき95回が真の値を含む、という意味である。</li></ol></div>
+<div class="vz-fig s3"><h4>같은 95%, 다르게 읽는 두 사람</h4><p class="ds">움직이는 것은 참값이 아니라 구간입니다.</p><div class="vz-two"><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg><b>“참값이 이 구간에 있을 확률이 95%”</b><span>참값은 이미 정해져 있어 움직이지 않는다</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><b>“이 방법을 100번 쓰면 약 95번은 참값을 품는다”</b><span>구간을 만드는 방법에 붙은 숫자다</span></div></div><div style="height:18px"></div><div class="vz-two"><div><h5>사람을 네 배로 늘리면 폭은 절반쯤</h5><svg class="ch" viewBox="0 0 420 250" role="img" aria-label="표본 수에 따른 95% 구간의 폭. 10명 10.14, 40명 4.53"><line x1="46.0" y1="206.0" x2="406.0" y2="206.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="211.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">0</text><line x1="46.0" y1="158.0" x2="406.0" y2="158.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="163.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">5</text><line x1="46.0" y1="110.0" x2="406.0" y2="110.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="115.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">10</text><line x1="46.0" y1="62.0" x2="406.0" y2="62.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="67.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">15</text><line x1="46.0" y1="14.0" x2="406.0" y2="14.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="19.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">20</text><text x="46.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">5</text><text x="118.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">20</text><text x="214.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">40</text><text x="310.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">60</text><text x="406.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">80</text><text x="226.0" y="245.0" fill="#5b6874" font-size="13.5" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">표본 수 (명)</text><polyline fill="none" stroke="#13733a" stroke-width="3" points="46.0,36.9 50.8,63.2 60.4,92.2 70.0,108.7 94.0,130.6 118.0,142.3 166.0,155.2 214.0,162.5 310.0,170.9 406.0,175.7"/><circle cx="70.0" cy="108.7" r="5.5" fill="#13733a" stroke="#fff" stroke-width="2"/><text x="80.0" y="102.7" fill="#13733a" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">10명 10.14</text><circle cx="214.0" cy="162.5" r="5.5" fill="#13733a" stroke="#fff" stroke-width="2"/><text x="214.0" y="148.5" fill="#13733a" font-size="14" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">40명 4.53</text></svg></div><div><h5>좁히는 방법은 세 가지</h5><div class="vz-row na"><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.500"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M15 14.500c4-.5 7 1.500 7 5.500"/></svg><b>사람을 더 모은다</b><span>폭은 √n에 반비례</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16 16 2l6 6L8 22zM6 12l2 2M9 9l3 3M12 6l2 2"/></svg><b>더 정밀하게 잰다</b><span>흔들림이 줄어든다</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2.5 7h5zM20 7l-2.5 7h5z"/></svg><b>덜 확실하게 말한다</b><span>99% → 90%</span></div></div></div></div><p class="ft">표준편차 7.09를 그대로 두고 t 분포로 계산한 95% 구간의 폭입니다.</p></div>
     <div class="talk">
       <div class="say" data-who="robo">
         <img class="who" data-who="robo" data-mood="coin" alt="" aria-hidden="true">
@@ -1442,7 +1427,7 @@ print(t, p)</pre>
       </div>
     </div>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv3b.webp" width="1200" height="675" loading="lazy" alt="輪のほとんどは杭にかかり、ときどき一つ外れる。"><figcaption>輪のほとんどは杭にかかり、ときどき一つ外れる。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv3b.webp" width="1200" height="675" loading="lazy" alt="고리는 대부분 말뚝에 걸리고, 가끔 하나가 벗어난다."><figcaption>고리는 대부분 말뚝에 걸리고, 가끔 하나가 벗어난다.</figcaption></figure>
     <section class="panel">
       <h3>輪投げモデル — 同じ方法で100回推定してみる</h3>
       <div class="cwrap"><canvas id="c3" height="300" aria-label="同じ方法で作った信頼区間100本を縦の棒で描いた図。真の平均の線を含まなかった区間は赤で示される。"></canvas></div>
@@ -1471,13 +1456,12 @@ print(t, p)</pre>
     </section>
 
     <div class="explain full">
-      <h4>解説 — このモデルが示す四つのこと</h4>
-      <ol>
+      <details class="vz-fold"><summary>解説 — このモデルが示す四つのこと</summary><ol>
         <li><b>的中した区間の数</b>を見てください。95%にすると、100本のうちおおむね90〜99本が真の平均を含みます。ちょうど95本ではなく、その近くで揺れます — 的中かどうかも標本によって変わる値だからです。</li>
         <li>信頼水準を99%に上げると的中は増えますが、<b>区間は広くなります</b>。より安全に言うには、より具体的でない言い方をしなければなりません。両方を同時に良くすることはできません。</li>
         <li>nを10から40に上げてみてください。幅はおおむね半分になります。幅は√nに反比例するので、幅を半分にするには標本を<b>四倍</b>にする必要があります。</li>
         <li>σを大きくすると、幅もそのまま大きくなります。測定が精密になれば（σが小さくなれば）、同じ人数でもより狭く言えます — 人を増やす以外の道もあるということです。</li>
-      </ol>
+      </ol></details>
       <div class="lim"><b>この段階の限界</b> — ここまでは集団が一つでした。実際の報告書は年齢別・用量別・変異別に分けて見ることになり、分けた瞬間にこの明快な95%が崩れます。次の段階がその話です。</div>
     </div>
 
@@ -1512,7 +1496,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     <div class="rest"><img data-who="moa" data-mood="cheer" alt="">
   <p><b>モア</b> — 半分まで来ましたね。一番手間のかかる計算は越えました。</p></div>
 <div class="quiz" data-quiz="lv3b"></div>
-<nav class="vz-step"><a href="#lv3a">← ③-1 例題の計算</a><a href="#toc">☰ 目次</a><a href="#lv4a">④-1 分けて見る →</a></nav>
+<nav class="vz-step"><a href="#lv3a">← ③-1 예시 풀이</a><a href="#toc">☰ 목차</a><a href="#lv4a">④-1 쪼개 보기 →</a></nav>
   </div>
 </section>
 
@@ -1527,6 +1511,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>インターンのシア</b><span class="step">6 / 10</span> 一回の判定は学びました。同じ判定を何度も繰り返すと、何が壊れるかを見ます。</div></div>
+<div class="vz-glance s4"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>집단을 잘게 나눠 보면 왜 위험할까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>몇 번 들여다봤는지 세고 기준을 좁힌다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>20번 보면 64%는 우연한 ‘발견’</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv4a.webp">
   <div class="ch"><b>二十回投げたダーツ</b><span>的を後から描けば、それは実力ではない</span></div>
   <div class="cuts">
@@ -1550,6 +1535,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
   <div class="cap">インターンのシア — 1 → 2 → 3 → 4 の順で見てください。狭い画面では四つの場面が縦に積まれます。</div>
 </div>
 <div class="threeline"><b class="t">この段階の3行</b><ol><li>同じデータを何度も細分して見ると、効果がなくても偶然の「発見」が生まれる。</li><li>20の群を見ると、一つ以上有意になる確率は<b>約64%</b>まで上がる。</li><li>だから細分して見る集団はデータを開く前に決め、基準を厳しく補正する。</li></ol></div>
+<div class="vz-fig s4"><h4>들여다볼수록 헛발견이 늘어난다</h4><p class="ds">효과가 하나도 없는 자료를 여러 집단으로 쪼개 본 경우입니다.</p><div class="vz-two"><div><h5>집단 수에 따른 ‘하나 이상 걸릴’ 확률</h5><svg class="ch" viewBox="0 0 420 250" role="img" aria-label="들여다본 집단 수에 따라 하나 이상 유의할 확률. 5개 23%, 20개 64%, 40개 87%. 보정하면 5% 아래로 유지된다"><line x1="46.0" y1="206.0" x2="406.0" y2="206.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="211.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">0%</text><line x1="46.0" y1="158.0" x2="406.0" y2="158.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="163.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">25%</text><line x1="46.0" y1="110.0" x2="406.0" y2="110.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="115.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">50%</text><line x1="46.0" y1="62.0" x2="406.0" y2="62.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="67.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">75%</text><line x1="46.0" y1="14.0" x2="406.0" y2="14.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="19.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">100%</text><text x="46.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">1</text><text x="129.1" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">10</text><text x="221.4" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">20</text><text x="313.7" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">30</text><text x="406.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">40</text><text x="226.0" y="245.0" fill="#5b6874" font-size="13.5" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">들여다본 집단 수</text><line x1="46.0" y1="196.6" x2="406.0" y2="196.6" stroke="#13733a" stroke-width="3" /><text x="406.0" y="187.6" fill="#13733a" font-size="14" text-anchor="end" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">보정하면 5% 아래</text><polyline fill="none" stroke="#c9302c" stroke-width="3" points="46.0,196.4 55.2,187.3 64.5,178.6 73.7,170.4 82.9,162.6 92.2,155.1 101.4,148.1 110.6,141.4 119.8,135.0 129.1,129.0 138.3,123.2 147.5,117.7 156.8,112.6 166.0,107.6 175.2,103.0 184.5,98.5 193.7,94.3 202.9,90.3 212.2,86.5 221.4,82.8 230.6,79.4 239.8,76.1 249.1,73.0 258.3,70.1 267.5,67.3 276.8,64.6 286.0,62.1 295.2,59.7 304.5,57.4 313.7,55.2 322.9,53.2 332.2,51.2 341.4,49.3 350.6,47.6 359.8,45.9 369.1,44.3 378.3,42.8 387.5,41.3 396.8,40.0 406.0,38.7"/><circle cx="82.9" cy="162.6" r="5.5" fill="#c9302c" stroke="#fff" stroke-width="2"/><text x="94.9" y="170.6" fill="#c9302c" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">5개 23%</text><circle cx="221.4" cy="82.8" r="5.5" fill="#c9302c" stroke="#fff" stroke-width="2"/><text x="233.4" y="98.8" fill="#c9302c" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">20개 64%</text></svg></div><div><h5>20개를 보면 벌어지는 일</h5><svg class="ch" viewBox="0 0 420 130" role="img" aria-label="하위집단 20개를 나타내는 점 중 하나가 빨갛다"><circle cx="40.0" cy="36" r="14" fill="#dbe2ea"/><circle cx="77.5" cy="36" r="14" fill="#dbe2ea"/><circle cx="115.0" cy="36" r="14" fill="#dbe2ea"/><circle cx="152.5" cy="36" r="14" fill="#dbe2ea"/><circle cx="190.0" cy="36" r="14" fill="#dbe2ea"/><circle cx="227.5" cy="36" r="14" fill="#dbe2ea"/><circle cx="265.0" cy="36" r="14" fill="#dbe2ea"/><circle cx="302.5" cy="36" r="14" fill="#dbe2ea"/><circle cx="340.0" cy="36" r="14" fill="#dbe2ea"/><circle cx="377.5" cy="36" r="14" fill="#dbe2ea"/><circle cx="40.0" cy="82" r="14" fill="#dbe2ea"/><circle cx="77.5" cy="82" r="14" fill="#dbe2ea"/><circle cx="115.0" cy="82" r="14" fill="#dbe2ea"/><circle cx="152.5" cy="82" r="14" fill="#c9302c"/><circle cx="190.0" cy="82" r="14" fill="#dbe2ea"/><circle cx="227.5" cy="82" r="14" fill="#dbe2ea"/><circle cx="265.0" cy="82" r="14" fill="#dbe2ea"/><circle cx="302.5" cy="82" r="14" fill="#dbe2ea"/><circle cx="340.0" cy="82" r="14" fill="#dbe2ea"/><circle cx="377.5" cy="82" r="14" fill="#dbe2ea"/><text x="210.0" y="122.0" fill="#5b6874" font-size="14" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">효과가 전혀 없어도 평균 하나는 빨갛게 뜬다</text></svg><div style="height:12px"></div><div class="vz-two"><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg><b>던지고 나서 과녁 그리기</b><span>결과를 보고 집단을 고름</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><b>과녁 먼저 그리기</b><span>볼 집단을 미리 정함</span></div></div></div></div><p class="ft">한 번에 헛발견할 확률을 0.05로 두고, 집단끼리 서로 무관하다고 가정해 계산했습니다. 보정은 기준을 집단 수로 나누는 본페로니 방법입니다.</p></div>
     <div class="recap full">
       <h4>30秒の復習</h4>
       <p>③段階では集団一つの平均を区間として報告しました。実際の報告書はそこで終わらず、年齢別・用量別・変異別に細分します。細分する回数が増えると、「偶然有意になった」結果が必ず混じってきます。</p>
@@ -1599,7 +1585,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </div>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv4a.webp" width="1200" height="675" loading="lazy" alt="刺さったダーツのまわりに的を描くアバボットと、先に的を描いておいたショウジョウバエ研究員。"><figcaption>刺さったダーツのまわりに的を描くアバボットと、先に的を描いておいたショウジョウバエ研究員。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv4a.webp" width="1200" height="675" loading="lazy" alt="꽂힌 다트 둘레에 과녁을 그리는 주판봇, 과녁을 먼저 그려 둔 초파리 연구원."><figcaption>꽂힌 다트 둘레에 과녁을 그리는 주판봇, 과녁을 먼저 그려 둔 초파리 연구원.</figcaption></figure>
     <section class="panel">
       <h3>ダーツモデル — 効果がないのに生まれる「発見」</h3>
       <div class="cwrap"><canvas id="c4" height="250" aria-label="下位集団ごとに出たp値を点で打った図。基準線の下に落ちた点が有意判定である。"></canvas></div>
@@ -1627,7 +1613,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </section>
 
     <div class="quiz" data-quiz="lv4a"></div>
-<nav class="vz-step"><a href="#lv3b">← ③-2 区間の読み方</a><a href="#toc">☰ 目次</a><a href="#lv4b">④-2 基準の割合 →</a></nav>
+<nav class="vz-step"><a href="#lv3b">← ③-2 구간 읽기</a><a href="#toc">☰ 목차</a><a href="#lv4b">④-2 바탕 비율 →</a></nav>
   </div>
 </section>
 
@@ -1641,6 +1627,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>インターンのシア</b><span class="step">7 / 10</span> 細分して見ることと対になる落とし穴です。ここでも数字を人数に置き換えて見ます。</div></div>
+<div class="vz-glance s4"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>검사가 양성이면 정말 환자일까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>1,000명을 줄 세워 사람 수로 센다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>양성 100명 중 실제 환자는 약 17명</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv4b.webp">
   <div class="ch"><b>1,000人を並べてみる</b><span>まれな病気では、陽性の大半は偽陽性である</span></div>
   <div class="cuts">
@@ -1664,6 +1651,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
   <div class="cap">インターンのシア — 1 → 2 → 3 → 4 の順で見てください。狭い画面では四つの場面が縦に積まれます。</div>
 </div>
 <div class="threeline"><b class="t">この段階の3行</b><ol><li>検査の性能が良くても、病気がまれだと陽性の大半は偽陽性になる。</li><li>同じ検査でも<b>土台の割合</b>（有病率）が低いと、陽性の意味は弱くなる。</li><li>割合で聞いて混乱したら、1,000人を実際の人数で数えてみると一目でわかる。</li></ol></div>
+<div class="vz-fig s4"><h4>1,000명을 줄 세워 보면</h4><p class="ds">병이 100명 중 1명꼴이고, 검사는 꽤 정확한 경우입니다.</p><div class="vz-row"><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.500"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M15 14.500c4-.5 7 1.500 7 5.500"/></svg><b>검사받은 사람</b><em>1,000명</em></div></div><div class="vz-two"><div><div class="vz-row"><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C5 16 2 12 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 4-3 8-10 13z"/></svg><b>실제 환자</b><em>10명</em><span>유병률 1%</span></div></div><div class="vz-two"><div class="vz-box ok"><b>양성</b><em>9.9명</em><span>제대로 잡음</span></div><div class="vz-box pl"><b>음성</b><em>0.1명</em><span>놓침</span></div></div></div><div><div class="vz-row"><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22c0-5 3.500-8 8-8s8 3 8 8"/></svg><b>환자가 아닌 사람</b><em>990명</em></div></div><div class="vz-two"><div class="vz-box no"><b>양성</b><em>49.5명</em><span>거짓 양성</span></div><div class="vz-box pl"><b>음성</b><em>940.5명</em><span>제대로 통과</span></div></div></div></div><div style="height:18px"></div><h5 class="vz-sub">같은 검사라도 병이 흔할수록 양성을 믿을 수 있다</h5><svg class="ch" viewBox="0 0 420 154" role="img" aria-label="병이 얼마나 흔한지에 따른, 양성일 때 실제 환자일 확률. 2%, 17%, 69%, 89%"><text x="104.0" y="29.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">1,000명 중 1명</text><rect x="112" y="13" width="4.8" height="22" rx="3" fill="#c9302c"/><text x="123.8" y="29.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">2%</text><text x="104.0" y="65.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">100명 중 1명</text><rect x="112" y="49" width="41.0" height="22" rx="3" fill="#c9302c"/><text x="160.0" y="65.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">17%</text><text x="104.0" y="101.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">10명 중 1명</text><rect x="112" y="85" width="169.1" height="22" rx="3" fill="#9b3fb5"/><text x="288.1" y="101.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">69%</text><text x="104.0" y="137.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">10명 중 3명</text><rect x="112" y="121" width="220.1" height="22" rx="3" fill="#9b3fb5"/><text x="339.1" y="137.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">89%</text></svg><p class="ft">막대는 양성이 나온 사람 가운데 실제 환자의 비율입니다. 민감도 99%, 특이도 95%로 두고 계산했습니다.</p></div>
     <h3>おまけ — 陽性が出たとき、実際に患者である確率</h3>
     <p class="lede" style="font-size:14.5px">下位集団の罠と対になる罠がもう一つあります。検査の性能が良くても、まれな病気では陽性の大半が偽りのことがあります。区切って見る場合と同じく、<b>土台の割合</b>を抜いて数字を読むと結論がひっくり返ります。</p>
     <div class="tw"><table class="tb">
@@ -1681,7 +1669,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </div>
 
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv4b.webp" width="1200" height="675" loading="lazy" alt="陽性として集めた皿には、本当の患者（赤）より偽陽性（紫）がずっと多い。"><figcaption>陽性として集めた皿には、本当の患者（赤）より偽陽性（紫）がずっと多い。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv4b.webp" width="1200" height="675" loading="lazy" alt="양성으로 골라낸 접시에는 진짜 환자(빨강)보다 거짓 양성(보라)이 훨씬 많다."><figcaption>양성으로 골라낸 접시에는 진짜 환자(빨강)보다 거짓 양성(보라)이 훨씬 많다.</figcaption></figure>
     <section class="panel">
       <h3>1,000人モデル — 陽性のうち実際の患者は何人か</h3>
       <div class="cwrap"><canvas id="c10" height="270" aria-label="1,000人を点1,000個で並べた図。実際の患者で陽性、患者でないのに陽性、陰性が異なる色で塗られている。"></canvas></div>
@@ -1704,7 +1692,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </section>
 
     <div class="quiz" data-quiz="lv4b"></div>
-<nav class="vz-step"><a href="#lv4a">← ④-1 分けて見る</a><a href="#toc">☰ 目次</a><a href="#lv4c">④-3 ラベルなし →</a></nav>
+<nav class="vz-step"><a href="#lv4a">← ④-1 쪼개 보기</a><a href="#toc">☰ 목차</a><a href="#lv4c">④-3 라벨 없이 →</a></nav>
   </div>
 </section>
 
@@ -1718,6 +1706,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>インターンのシア</b><span class="step">8 / 10</span> ここからAIが担う場面です。人が一覧を作れない場所です。</div></div>
+<div class="vz-glance s4"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>정답표가 없는데 새 변이를 어떻게 찾을까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>비슷한 것끼리 묶고, 멀리 떨어진 무리를 본다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>두 자리만 바뀌어도 7,256,100가지</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv4c.webp">
   <div class="ch"><b>ラベルなしで探す</b><span>正解表がなくても、離れていった群れは見える</span></div>
   <div class="cuts">
@@ -1741,6 +1730,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
   <div class="cap">インターンのシア — 1 → 2 → 3 → 4 の順で見てください。狭い画面では四つの場面が縦に積まれます。</div>
 </div>
 <div class="threeline"><b class="t">この段階の3行</b><ol><li>変異は数が多すぎて、正解表を前もって作れません。</li><li>そこでラベルなしで、データの構造だけから<b>離れていった群れ</b>を見つけます（教師なし学習）。</li><li>この方法が言えるのは「違う」までです。危険かどうかは実験で別に確かめます。</li></ol></div>
+<div class="vz-fig s4"><h4>배우는 방식 세 가지</h4><p class="ds">이름표가 있느냐 없느냐가 다릅니다.</p><div class="vz-row" style="align-items:start"><div><h5>이름표를 보고 배운다 (지도)</h5><svg class="ch" viewBox="0 0 420 155" role="img" aria-label="이름표를 보고 배운다 (지도) 그림"><circle cx="70" cy="45" r="9" fill="#1e55c8" /><circle cx="95" cy="62" r="9" fill="#1e55c8" /><circle cx="60" cy="75" r="9" fill="#1e55c8" /><circle cx="100" cy="35" r="9" fill="#1e55c8" /><circle cx="80" cy="85" r="9" fill="#1e55c8" /><circle cx="250" cy="95" r="9" fill="#13733a" /><circle cx="280" cy="110" r="9" fill="#13733a" /><circle cx="265" cy="75" r="9" fill="#13733a" /><circle cx="300" cy="85" r="9" fill="#13733a" /><circle cx="240" cy="115" r="9" fill="#13733a" /><circle cx="350" cy="30" r="9" fill="#c9302c" /><circle cx="370" cy="42" r="9" fill="#c9302c" /><text x="85.0" y="125.0" fill="#1e55c8" font-size="16" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">이름표 A</text><text x="270.0" y="148.0" fill="#13733a" font-size="16" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">이름표 B</text><text x="355.0" y="72.0" fill="#c9302c" font-size="16" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">이름표 C</text></svg><p class="ft" style="margin-top:4px;font-size:13.5px">사람이 정답을 달아 줘야 한다. 실험으로 잰 것만 쓸 수 있어 양이 적다.</p></div><div><h5>가까운 것끼리 묶는다 (비지도)</h5><svg class="ch" viewBox="0 0 420 155" role="img" aria-label="가까운 것끼리 묶는다 (비지도) 그림"><circle cx="70" cy="45" r="9" fill="#9aa6b3" /><circle cx="95" cy="62" r="9" fill="#9aa6b3" /><circle cx="60" cy="75" r="9" fill="#9aa6b3" /><circle cx="100" cy="35" r="9" fill="#9aa6b3" /><circle cx="80" cy="85" r="9" fill="#9aa6b3" /><circle cx="250" cy="95" r="9" fill="#9aa6b3" /><circle cx="280" cy="110" r="9" fill="#9aa6b3" /><circle cx="265" cy="75" r="9" fill="#9aa6b3" /><circle cx="300" cy="85" r="9" fill="#9aa6b3" /><circle cx="240" cy="115" r="9" fill="#9aa6b3" /><circle cx="350" cy="30" r="9" fill="#c9302c" /><circle cx="370" cy="42" r="9" fill="#c9302c" /><ellipse cx="82" cy="60" rx="46" ry="46" fill="none" stroke="#5b6874" stroke-width="2" stroke-dasharray="6 5"/><ellipse cx="268" cy="96" rx="52" ry="42" fill="none" stroke="#5b6874" stroke-width="2" stroke-dasharray="6 5"/><text x="340.0" y="16.0" fill="#c9302c" font-size="16" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">멀리 떨어진 무리</text></svg><p class="ft" style="margin-top:4px;font-size:13.5px">정답 없이도 따로 떨어진 무리가 눈에 띈다.</p></div><div><h5>가리고 맞힌다 (자기지도)</h5><svg class="ch" viewBox="0 0 420 155" role="img" aria-label="가리고 맞힌다 (자기지도) 그림"><rect x="12" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="30.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">M</text><rect x="52" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="70.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">K</text><rect x="92" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="110.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">V</text><rect x="132" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="150.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">L</text><rect x="172" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="190.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">A</text><rect x="212" y="55" width="36" height="42" rx="5" fill="#fdf3e1" stroke="#a35c00" stroke-width="2"/><text x="230.0" y="83.0" fill="#a35c00" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">?</text><rect x="252" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="270.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">T</text><rect x="292" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="310.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">S</text><rect x="332" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="350.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">R</text><rect x="372" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="390.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">E</text><text x="210.0" y="130.0" fill="#a35c00" font-size="16" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">가린 글자를 앞뒤로 맞힌다</text></svg><p class="ft" style="margin-top:4px;font-size:13.5px">가려진 글자가 곧 정답이라 사람이 달 필요가 없다.</p></div></div><h5 class="vz-sub">정답표를 미리 만들 수 없는 이유</h5><div class="vz-row"><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16 16 2l6 6L8 22zM6 12l2 2M9 9l3 3M12 6l2 2"/></svg><b>바뀔 수 있는 자리</b><em>201곳</em></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="1.500"/><circle cx="9" cy="10" r="1.500"/><circle cx="5" cy="11" r="1.500"/><circle cx="17" cy="16" r="1.500"/><circle cx="20" cy="18" r="1.500"/><circle cx="16" cy="19.500" r="1.500"/><circle cx="19" cy="4" r="1.500"/></svg><b>한 자리만 바뀌면</b><em>3,819가지</em><span>201 × 19</span></div><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="1.500"/><circle cx="9" cy="10" r="1.500"/><circle cx="5" cy="11" r="1.500"/><circle cx="17" cy="16" r="1.500"/><circle cx="20" cy="18" r="1.500"/><circle cx="16" cy="19.500" r="1.500"/><circle cx="19" cy="4" r="1.500"/></svg><b>두 자리가 함께 바뀌면</b><em>7,256,100가지</em><span>약 1,900배</span></div></div><p class="ft">무리를 찾았다는 것은 “다르다”까지입니다. 위험한지는 실험으로 따로 확인합니다.</p></div>
     <h3>ラベルのないデータから新しい群れを探す <span class="lvtag">ここからAI補助</span></h3>
     <p class="lede">分けて見るには、分ける一覧がなければなりません。しかしウイルスの変異には一覧が前もってありません。アミノ酸の201か所で1か所だけ変わる場合も201 × 19 = 3,819通り、同時に2か所変わると7,256,100通りです <sup>[計算]</sup>。正解表を作っておいて学ぶ方式は使えません。そこで<b>ラベルなしで</b>、データの構造だけから群れを見つける方法を使います。</p>
 
@@ -1754,7 +1744,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </tbody>
     </table></div>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv4c.webp" width="1200" height="675" loading="lazy" alt="ラベルがなくても、遠く離れた新しい群は目につく。そこに旗を立てる。"><figcaption>ラベルがなくても、遠く離れた新しい群は目につく。そこに旗を立てる。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv4c.webp" width="1200" height="675" loading="lazy" alt="이름표가 없어도 멀리 떨어진 새 무리는 눈에 띈다. 거기에 깃발을 꽂는다."><figcaption>이름표가 없어도 멀리 떨어진 새 무리는 눈에 띈다. 거기에 깃발을 꽂는다.</figcaption></figure>
     <section class="panel">
       <h3>配列の地図モデル — 正解表なしで新しい群れが見える</h3>
       <div class="cwrap"><canvas id="c5" height="300" aria-label="配列を二軸に広げた地図。既存の群れと、変異が積もって離れていく新しい群れが見える。"></canvas></div>
@@ -1801,13 +1791,12 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </section>
 
     <div class="explain full">
-      <h4>解説 — ラベルがなくても見えるものと、見えないもの</h4>
-      <ol>
+      <details class="vz-fold"><summary>解説 — ラベルがなくても見えるものと、見えないもの</summary><ol>
         <li>「積もった変異の数」を上げると、一つの点が既存の群れから遠ざかり、距離基準を超えると<b>新しい群れ</b>として表示されます。この判定に正解表は一度も使われていません — 教師なし学習の典型的な姿です。</li>
         <li>距離基準を1.2に下げてみてください。群れが細かく割れて「新しい系統」が乱発されます。逆に4.0に上げると、本当の新しい群れも一つにまとまってしまいます。<b>基準値を決めること自体が人の判断</b>です。</li>
         <li>ここで見つかったのは「既存と違う群れができた」です。「この群れが免疫を逃れる」は全く別の主張で、この図だけでは言えません。</li>
         <li>実際の監視体制も同じ構造で動いています。公開された配列を系統に分類し、新しい変異体を浮かべるツールが常時動いていました <sup>[6][7]</sup>。</li>
-      </ol>
+      </ol></details>
       <div class="lim"><b>この段階の限界</b> — 新しい群れを見つけることと、<b>次に何が来るかを当てること</b>は別の問題です。当てたと主張するには採点方法が必要で、それが最後の段階です。</div>
     </div>
 
@@ -1821,7 +1810,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
         </div></details>
 
 <div class="quiz" data-quiz="lv4c"></div>
-<nav class="vz-step"><a href="#lv4b">← ④-2 基準の割合</a><a href="#toc">☰ 目次</a><a href="#lv5a">⑤-1 封印採点 →</a></nav>
+<nav class="vz-step"><a href="#lv4b">← ④-2 바탕 비율</a><a href="#toc">☰ 목차</a><a href="#lv5a">⑤-1 봉인 채점 →</a></nav>
   </div>
 </section>
 
@@ -1835,6 +1824,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>インターンのシア</b><span class="step">9 / 10</span> AIが見つけたものを、どう採点すれば信じられるかを見ます。</div></div>
+<div class="vz-glance s5"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>AI가 ‘미리 맞혔다’는 말, 믿어도 될까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>그때까지의 자료만 주고 뒤의 답은 봉인한다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>무작위로 골라도 10%는 맞는다</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv5a.webp">
   <div class="ch"><b>封印された答案</b><span>答えを見た後の点数は点数ではない</span></div>
   <div class="cuts">
@@ -1858,6 +1848,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
   <div class="cap">インターンのシア — 1 → 2 → 3 → 4 の順で見てください。狭い画面では四つの場面が縦に積まれます。</div>
 </div>
 <div class="threeline"><b class="t">この段階の3行</b><ol><li>学習に使ったデータで採点すると点数が上がる — 答案を先に見たのと同じです。</li><li>だから<b>ある時点まで</b>のデータだけを使い、その後に起きたことは封印して採点します。</li><li>封印した採点で残った点数だけが「前もって分かりえた」という根拠になります。</li></ol></div>
+<div class="vz-fig s5"><h4>봉인 채점은 이렇게 합니다</h4><p class="ds">시계를 과거로 돌려, 그때 알 수 있던 것만 AI에게 줍니다.</p><div class="vz-row"><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.700 3.600 3 8 3s8-1.300 8-3V5M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg><b>그때까지의 자료</b><span>예: 2020년 2월까지</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><b>AI가 예측</b><span>위험해 보이는 순서로 줄 세우기</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></svg><b>답은 봉인</b><span>그 뒤에 실제로 퍼진 변이</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 7.500-2M12 15v2"/></svg><b>봉인 열고 채점</b><span>상위 10%에 몇 개가 들었나</span></div></div><div class="vz-two"><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg><b>답을 보고 채점</b><span>학습한 자료로 다시 시험 → 점수가 부풀려진다</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><b>봉인하고 채점</b><span>처음 보는 자료로 시험 → 진짜 실력이 남는다</span></div></div><h5 class="vz-sub" style="margin-top:20px">무엇을 보고 줄을 세우나 — 세 가지를 곱한 점수</h5><div class="vz-row op"><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C5 16 2 12 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 4-3 8-10 13z"/></svg><b>제 기능을 하나</b><span>서열 적합도</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.500 9 8 11 4.500-2 8-6 8-11V5z"/></svg><b>항체가 닿는 자리인가</b><span>항체 접근 자리</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 15l6-6M10 6l2-2a5 5 0 0 1 7 7l-2 2M14 18l-2 2a5 5 0 0 1-7-7l2-2"/></svg><b>붙는 힘을 깨나</b><span>결합 교란</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><b>위험 점수</b><span>셋 다 높아야 높다</span></div></div><h5 class="vz-sub">기준을 더할수록 적중률이 오른다</h5><svg class="ch" viewBox="0 0 420 138" role="img" aria-label="상위 10퍼센트 적중률. 하나만 쓰면 18퍼센트, 둘 35퍼센트, 셋 55퍼센트. 무작위 기준선은 10퍼센트"><text x="104.0" y="49.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">① 하나만</text><rect x="112" y="33" width="61.5" height="22" rx="3" fill="#d9a35c"/><line x1="146.2" y1="44.0" x2="197.4" y2="44.0" stroke="#16212b" stroke-width="1.6" /><line x1="146.2" y1="39.0" x2="146.2" y2="49.0" stroke="#16212b" stroke-width="1.6" /><line x1="197.4" y1="39.0" x2="197.4" y2="49.0" stroke="#16212b" stroke-width="1.6" /><text x="204.4" y="49.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">18%</text><text x="104.0" y="85.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">① × ②</text><rect x="112" y="69" width="119.6" height="22" rx="3" fill="#c17d20"/><line x1="197.4" y1="80.0" x2="262.3" y2="80.0" stroke="#16212b" stroke-width="1.6" /><line x1="197.4" y1="75.0" x2="197.4" y2="85.0" stroke="#16212b" stroke-width="1.6" /><line x1="262.3" y1="75.0" x2="262.3" y2="85.0" stroke="#16212b" stroke-width="1.6" /><text x="269.3" y="85.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">35%</text><text x="104.0" y="121.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">① × ② × ③</text><rect x="112" y="105" width="187.9" height="22" rx="3" fill="#a35c00"/><line x1="269.2" y1="116.0" x2="334.1" y2="116.0" stroke="#16212b" stroke-width="1.6" /><line x1="269.2" y1="111.0" x2="269.2" y2="121.0" stroke="#16212b" stroke-width="1.6" /><line x1="334.1" y1="111.0" x2="334.1" y2="121.0" stroke="#16212b" stroke-width="1.6" /><text x="341.1" y="121.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">55%</text><line x1="146.2" y1="22.0" x2="146.2" y2="136.0" stroke="#c9302c" stroke-width="2" stroke-dasharray="5 4"/><text x="146.2" y="15.0" fill="#c9302c" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">무작위 10%</text></svg><p class="ft">막대의 가는 선은 95% 구간입니다. 아래 모형의 처음 자료에서 나온 값이며, 어떤 연구의 성적도 아닙니다.</p></div>
 
     <details class="more full"><summary>詳しく — 30秒の復習と研究室の場面</summary><div class="min">
     <div class="recap">
@@ -1885,7 +1876,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </details>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv5a.webp" width="1200" height="675" loading="lazy" alt="答えは金庫にしまい、アバボットは答えを見ないままカードを並べる。"><figcaption>答えは金庫にしまい、アバボットは答えを見ないままカードを並べる。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv5a.webp" width="1200" height="675" loading="lazy" alt="답은 금고에 잠그고, 주판봇은 답을 못 본 채 카드를 줄 세운다."><figcaption>답은 금고에 잠그고, 주판봇은 답을 못 본 채 카드를 줄 세운다.</figcaption></figure>
     <section class="panel">
       <h3>封印採点モデル — 何を掛け合わせると的中率が上がるか</h3>
       <div class="cwrap"><canvas id="c6" height="280" aria-label="変異1,200個の点数分布と、上位何パーセントの中に実際の問題変異が何個入ったかを示す図。"></canvas></div>
@@ -1907,19 +1898,18 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </section>
 
     <div class="explain">
-      <h4>解説 — 三つの要素を掛け合わせるとはどういうことか</h4>
-      <ol>
+      <details class="vz-fold"><summary>解説 — 三つの要素を掛け合わせるとはどういうことか</summary><ol>
         <li>上位10%をランダムに選べば平均10%が当たります。その線が<b>基準線</b>です。要素を一つだけオンにすると的中率は基準線より少し高いところにとどまり、二つでその中間、三つすべてをオンにすると大きく上がります。</li>
         <li>三つの要素をすべてオンにすると、的中率は基準線の上へはっきり上がります。報告された研究の構造がこれで、変異が①機能を保つ確率 × ②抗体が届く場所である確率 × ③結合を壊す確率の組み合わせで点数を作ります <sup>[4]</sup>。</li>
         <li>的中率についた区間を見てください。問題変異の数が少ないと区間が広くなり、二つの条件の差を断定しにくくなります — ③の段階で見たのと同じ話です。</li>
         <li>反対の根拠も一緒に見ます。配列の「意味の変化」一つだけで回避を指摘するという方法は、複数の方法で再評価した研究で、有用だと言える説得力のある根拠が見つからなかったと報告されています <sup>[8]</sup>。概念が広く引用されたことと、再現が確かめられたことは別です。</li>
       <li><b>このモデルが示すことと、示せないこと</b> — このモデルの隠れた正解は、三つの性質の組み合わせで作りました。したがって<b>三つの要素を掛けた点数が有利なのは設計上当然で、この的中率はどの研究の性能の数値でもありません。</b>モデルが示すのは「複数の条件を一緒にかけると、一つだけかけるより絞り込める」という構造一つで、実際の研究がどれだけ当てたかは原文を見る必要があります <sup>[4]</sup>。点数に使われない四つ目の隠れた性質を入れてあるのもそのためです — 測れていないものがあると的中率に天井ができ、実際の研究も同じ事情に置かれます。</li>
-      </ol>
+      </ol></details>
       <div class="lim"><b>この段階の限界</b> — 採点に使う「実際の問題変異」の一覧自体が監視データから来ています。配列の提出が少ない地域で生じた変異は遅れて見えるので、モデルの性能とは別に、遅れて採点されます。</div>
     </div>
 
     <div class="quiz" data-quiz="lv5a"></div>
-<nav class="vz-step"><a href="#lv4c">← ④-3 ラベルなし</a><a href="#toc">☰ 目次</a><a href="#lv5b">⑤-2 AI分析 →</a></nav>
+<nav class="vz-step"><a href="#lv4c">← ④-3 라벨 없이</a><a href="#toc">☰ 목차</a><a href="#lv5b">⑤-2 AI 분석 →</a></nav>
   </div>
 </section>
 
@@ -1933,6 +1923,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>インターンのシア</b><span class="step">10 / 10</span> 最後です。ここまで見た規則で、AIの話の誇張と事実を分けます。</div></div>
+<div class="vz-glance s5"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>AI를 넣으면 개발 기간이 얼마나 줄까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>단계마다 줄어드는 몫을 따로 센다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>128개월 → 106개월 (설명용 값)</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv5b.webp">
   <div class="ch"><b>減る場所と残る場所</b><span>人にイベントを数える時間は減らない</span></div>
   <div class="cuts">
@@ -1956,8 +1947,9 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
   <div class="cap">インターンのシア — 1 → 2 → 3 → 4 の順で見てください。狭い画面では四つの場面が縦に積まれます。</div>
 </div>
 <div class="threeline"><b class="t">この段階の3行</b><ol><li>AIは候補探し・データ整理・書類作成のような<b>計算で終わる場所</b>を大きく減らす。</li><li>人でイベントが積もるのを待つ時間（特に第3相）は、ほとんど減らない。</li><li>全体の期間は一番長い場所が決めるので、前のほうだけ減ると全体は少ししか減らない。</li></ol></div>
+<div class="vz-fig s5"><h4>AI가 줄이는 자리 현황판</h4><p class="ds">초록 막대가 많을수록 많이 줄어드는 단계입니다.</p><div class="vz-grid4"><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><b>候補探し</b><div class="vz-lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div><span>크게 줄어듦</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><b>構造の確保</b><div class="vz-lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div><span>크게 줄어듦</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><b>設計・最適化</b><div class="vz-lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div><span>크게 줄어듦</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.700 3.600 3 8 3s8-1.300 8-3V5M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg><b>データ整理・監視</b><div class="vz-lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div><span>사람이 못 하던 일이 가능</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16M15 5v16"/></svg><b>臨床設計</b><div class="vz-lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i></div><span>일부 줄어듦</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22c0-5 3.500-8 8-8s8 3 8 8"/></svg><b>臨床第1相</b><div class="vz-lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i></div><span>통과율이 높게 보고됨</span></div><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.500"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M15 14.500c4-.5 7 1.500 7 5.500"/></svg><b>臨床第2・3相</b><div class="vz-lv" aria-hidden="true"><i class=""></i><i class=""></i><i class=""></i></div><span>거의 그대로</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg><b>製造・品質</b><div class="vz-lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div><span>크게 줄어듦</span></div></div><h5 class="vz-sub" style="margin-top:20px">앞쪽이 줄어도 2상·3상은 그대로다</h5><svg class="ch" viewBox="0 0 420 168" role="img" aria-label="개발 기간 막대. 지금 128개월에서 AI 도입 뒤 106개월. 2상 24개월과 3상 36개월은 그대로다"><text x="10.0" y="16.0" fill="#16212b" font-size="14.5" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">지금 128개월</text><rect x="10.0" y="24" width="54.8" height="34" fill="#7f9cc4"/><text x="38.1" y="46.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">18</text><rect x="66.2" y="24" width="73.5" height="34" fill="#5f82b0"/><text x="103.8" y="46.0" fill="#fff" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="0" paint-order="stroke">24</text><rect x="141.2" y="24" width="42.2" height="34" fill="#7fbf9a"/><text x="163.1" y="46.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">14</text><rect x="185.0" y="24" width="73.5" height="34" fill="#d9a35c"/><text x="222.5" y="46.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">24</text><rect x="260.0" y="24" width="111.0" height="34" fill="#c9302c"/><text x="316.2" y="46.0" fill="#fff" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="0" paint-order="stroke">36</text><rect x="372.5" y="24" width="36.0" height="34" fill="#9aa6b3"/><text x="391.2" y="46.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">12</text><text x="10.0" y="88.0" fill="#16212b" font-size="14.5" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">AI 도입 106개월</text><rect x="10.0" y="96" width="17.2" height="34" fill="#7f9cc4"/><text x="19.4" y="118.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">6</text><rect x="28.8" y="96" width="48.5" height="34" fill="#5f82b0"/><text x="53.8" y="118.0" fill="#fff" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="0" paint-order="stroke">16</text><rect x="78.8" y="96" width="36.0" height="34" fill="#7fbf9a"/><text x="97.5" y="118.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">12</text><rect x="116.2" y="96" width="73.5" height="34" fill="#d9a35c"/><text x="153.8" y="118.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">24</text><rect x="191.2" y="96" width="111.0" height="34" fill="#c9302c"/><text x="247.5" y="118.0" fill="#fff" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="0" paint-order="stroke">36</text><rect x="303.8" y="96" width="36.0" height="34" fill="#9aa6b3"/><text x="322.5" y="118.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">12</text><rect x="10" y="148" width="12" height="12" fill="#7f9cc4"/><text x="26.0" y="159.0" fill="#16212b" font-size="13" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">발굴</text><rect x="72" y="148" width="12" height="12" fill="#5f82b0"/><text x="88.0" y="159.0" fill="#16212b" font-size="13" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">前臨床</text><rect x="147" y="148" width="12" height="12" fill="#7fbf9a"/><text x="163.0" y="159.0" fill="#16212b" font-size="13" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">1상</text><rect x="209" y="148" width="12" height="12" fill="#d9a35c"/><text x="225.0" y="159.0" fill="#16212b" font-size="13" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">2상</text><rect x="271" y="148" width="12" height="12" fill="#c9302c"/><text x="287.0" y="159.0" fill="#16212b" font-size="13" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">3상</text><rect x="333" y="148" width="12" height="12" fill="#9aa6b3"/><text x="349.0" y="159.0" fill="#16212b" font-size="13" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">承認</text></svg><p class="ft">숫자는 개월입니다. 22개월(약 17%)이 줄고, 가장 긴 3상 36개월은 남습니다. 아래 기간 모형과 같은 설명용 값입니다. 초록 막대는 아래 표의 내용을 세 등급으로 옮긴 것이고 측정값이 아닙니다.</p></div>
     <h3>段階別の分析 — AIが減らす場所と残る場所</h3>
-    <div class="tw"><table class="tb">
+    <details class="more"><summary>표로 자세히 — 단계마다 무엇이 줄고 무엇이 남나</summary><div class="min"><div class="tw"><table class="tb">
       <thead><tr><th style="width:13%">段階</th><th style="width:25%">今時間をかけていること</th><th style="width:27%">AIを入れると</th><th>それでも残るもの</th></tr></thead>
       <tbody>
         <tr>
@@ -2009,7 +2001,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
           <td>規制要件は、そのまま満たさなければならない</td>
         </tr>
       </tbody>
-    </table></div>
+    </table></div></div></details>
 
     <div class="talk">
       <div class="say" data-who="robo">
@@ -2038,7 +2030,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 <div class="rest"><img data-who="moa" data-mood="cheer" alt="">
   <p><b>モア</b> — 十の段階をすべて過ぎました。お疲れさまでした！</p></div>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv5b.webp" width="1200" height="675" loading="lazy" alt="前の区間は速くなっても、人での結果を待つ長い区間は変わらない。"><figcaption>前の区間は速くなっても、人での結果を待つ長い区間は変わらない。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv5b.webp" width="1200" height="675" loading="lazy" alt="앞 구간은 빨라져도, 사람에게서 결과를 기다리는 긴 구간은 그대로다."><figcaption>앞 구간은 빨라져도, 사람에게서 결과를 기다리는 긴 구간은 그대로다.</figcaption></figure>
     <section class="panel">
       <h3>期間モデル — どこを減らせば全体が減るか</h3>
       <div class="cwrap"><canvas id="c11" height="270" aria-label="段階ごとの所要期間を横棒で描いた図。AIを適用した段階は、減った分が別に示される。"></canvas></div>
@@ -2056,7 +2048,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </section>
 
 <div class="quiz" data-quiz="lv5b"></div>
-<nav class="vz-step"><a href="#lv5a">← ⑤-1 封印採点</a><a href="#toc">☰ 目次</a><a href="#duel">対決 →</a></nav>
+<nav class="vz-step"><a href="#lv5a">← ⑤-1 봉인 채점</a><a href="#toc">☰ 목차</a><a href="#duel">대결 →</a></nav>
   </div>
 </section>
 
@@ -2709,9 +2701,9 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 
 <div id="tip" role="tooltip"></div>
 <div id="study" aria-live="polite">
-  <span id="stRead">読んだ所 0%</span>
-  <span id="stQuiz">クイズ 0/12</span>
-  <a class="gb toc" href="#toc">☰ 目次</a>
+  <span id="stRead">읽은 곳 0%</span>
+  <span id="stQuiz">퀴즈 0/12</span>
+  <a class="gb toc" href="#toc">☰ 목차</a>
   <button class="gb" id="stGloss">下線: 重要</button>
 </div>
 
@@ -3556,7 +3548,7 @@ var P4=(function(){
     if(d===0&&sig>0&&!bon)h+='<p class="r">真の効果が0なのに '+sig+'個が「有意」と出ました。この中から一つだけ選んで報告すると、存在しない効果を発見に変えてしまいます。</p>';
     if(d===0&&bon)h+='<p class="g">補正をオンにすると基準が '+t.toExponential(1)+'に狭まりました。偽の発見は減りますが、真の効果があるときに取り逃す危険（第2種の過誤）は大きくなります。</p>';
     if(k>=20)h+='<p class="a">下位集団を '+k+'個見ると、効果が一つもなくても「発見」が生じる確率は '+(any*100).toFixed(0)+'%です。</p>';
-    h+='<p class="m">이 모형은 하위집단을 서로 <b>독립</b>으로 만들었습니다. 실제 하위집단은 같은 참가자를 나눈 것이어서 상관이 있고, 그러면 1 − 0.95<sup>k</sup>는 상한에 가까운 값이 됩니다.</p>';
+    h+='<p class="m">このモデルは下位集団を互いに<b>独立</b>として作っています。実際の下位集団は同じ参加者を分けたものなので相関があり、その場合 1 − 0.95<sup>k</sup> は上限に近い値になります。</p>';
     if(d>0&&bon)h+='<p class="m">真の効果がある状態で補正をオンにしました。基準が狭まるため、実際の効果も一緒に取りこぼされうることが、補正の代償です。</p>';
     ins.innerHTML=h;
   }

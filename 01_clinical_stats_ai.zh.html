@@ -576,8 +576,8 @@ footer ol li{margin:5px 0}
 </style>
 <!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix -->
 
-<link rel="alternate" hreflang="ko" href="01_clinical_stats_ai.html"><link rel="alternate" hreflang="en" href="01_clinical_stats_ai.en.html"><link rel="alternate" hreflang="zh-CN" href="01_clinical_stats_ai.zh.html"><link rel="alternate" hreflang="ja" href="01_clinical_stats_ai.ja.html"><link rel="alternate" hreflang="uz" href="01_clinical_stats_ai.uz.html"><link rel="alternate" hreflang="ru" href="01_clinical_stats_ai.ru.html"><link rel="alternate" hreflang="vi" href="01_clinical_stats_ai.vi.html"><link rel="alternate" hreflang="x-default" href="01_clinical_stats_ai.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans SC",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}</style>
-<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style><style id="viz-css">
+
+<style id="viz-css">
 /* ===== 본문 목차 대시보드 · 단계별 도식 (viz v1) ===== */
 #toc,section.level,.comic,section[id]{scroll-margin-top:18px!important}
 .vz-ic{width:1.5em;height:1.5em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -657,7 +657,8 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
 #toc nav.top .nl{display:inline}#toc nav.top a small{font-weight:400;color:var(--muted);font-size:12.5px}
 #toc nav.top .i18n-pick{grid-column:1/-1;margin:0}
 </style>
-</head>
+<link rel="alternate" hreflang="ko" href="01_clinical_stats_ai.html"><link rel="alternate" hreflang="en" href="01_clinical_stats_ai.en.html"><link rel="alternate" hreflang="zh-CN" href="01_clinical_stats_ai.zh.html"><link rel="alternate" hreflang="ja" href="01_clinical_stats_ai.ja.html"><link rel="alternate" hreflang="uz" href="01_clinical_stats_ai.uz.html"><link rel="alternate" hreflang="ru" href="01_clinical_stats_ai.ru.html"><link rel="alternate" hreflang="vi" href="01_clinical_stats_ai.vi.html"><link rel="alternate" hreflang="x-default" href="01_clinical_stats_ai.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans SC",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
 <body>
 <div id="prog" aria-hidden="true"></div>
 
@@ -734,37 +735,13 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
 </header>
 
 <!-- viz:v1 -->
-<section class="level" id="toc"><div class="wrap"><nav class="top" aria-label="页面目录">
-  <div class="in">
-    <span class="logo">实验室解说 · 卫生统计 01</span>
-    <a href="#first">初次阅读</a>
-    <a href="#why">为何是这个主题</a>
-    <a href="#map">全景图</a>
-    <a href="#lv1">①<span class="nl"> 关卡</span></a>
-    <a href="#lv2a">②-1<span class="nl"> 假设检验</span></a>
-    <a href="#lv2b">②-2<span class="nl"> 检验力</span></a>
-    <a href="#lv3a">③-1<span class="nl"> 示例演算</span></a>
-    <a href="#lv3b">③-2<span class="nl"> 区间解读</span></a>
-    <a href="#lv4a">④-1<span class="nl"> 拆开看</span></a>
-    <a href="#lv4b">④-2<span class="nl"> 基准比例</span></a>
-    <a href="#lv4c">④-3<span class="nl"> 无标签</span></a>
-    <a href="#lv5a">⑤-1<span class="nl"> 密封评分</span></a>
-    <a href="#lv5b">⑤-2<span class="nl"> AI分析</span></a>
-    <a href="#duel">对决</a>
-    <a href="#sum">总结</a>
-    <a href="#kg">知识索引</a>
-    <a href="#export">资料包</a>
-  </div>
-</nav>
-
-<div id="modebar">
+<section class="level" id="toc" aria-label="页面目录"><div class="wrap"><h2>한눈에 보는 목차</h2><p class="lede">화살표를 따라 다섯 단계가 이어집니다. 궁금한 상자를 누르면 그 자리로 갑니다. 다 읽은 단계에는 ✓가 붙습니다.</p><nav class="vz-flow" aria-label="다섯 단계"><div class="vz-stage s1"><img class="pic" src="assets/img/stage_1.webp" width="560" height="560" loading="lazy" alt="점점 좁아지는 다섯 문과 작은 약병"><div class="hd"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5l8-3 8 3v16M9 21v-9h6v9M2 21h20"/></svg>① 과정</div><p class="qs">약은 몇 개의 문을 지나야 하나?</p><a href="#lv1"><b>① 관문</b><span>다섯 문을 지나는 후보</span></a></div><div class="vz-stage s2"><img class="pic" src="assets/img/stage_2.webp" width="560" height="560" loading="lazy" alt="돌과 구슬을 올린 저울"><div class="hd"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2.5 7h5zM20 7l-2.5 7h5z"/></svg>② 판정</div><p class="qs">차이가 진짜인지 어떻게 가르나?</p><a href="#lv2a"><b>②-1 가설검정</b><span>우연인지 가르는 규칙</span></a><a href="#lv2b"><b>②-2 검정력</b><span>몇 명이 필요한가</span></a></div><div class="vz-stage s3"><img class="pic" src="assets/img/stage_3.webp" width="560" height="560" loading="lazy" alt="말뚝에 걸린 고리와 벗어난 고리"><div class="hd"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16 16 2l6 6L8 22zM6 12l2 2M9 9l3 3M12 6l2 2"/></svg>③ 추정</div><p class="qs">그래서 얼마인가? 범위로 답하기</p><a href="#lv3a"><b>③-1 예시 풀이</b><span>10명의 평균을 구간으로</span></a><a href="#lv3b"><b>③-2 구간 읽기</b><span>95%는 무엇의 95%인가</span></a></div><div class="vz-stage s4"><img class="pic" src="assets/img/stage_4.webp" width="560" height="560" loading="lazy" alt="다트가 흩어진 과녁, 가운데 하나"><div class="hd"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>④ 탐색</div><p class="qs">여러 번 들여다보면 무엇이 틀어지나?</p><a href="#lv4a"><b>④-1 쪼개 보기</b><span>스무 번 보면 하나는 걸린다</span></a><a href="#lv4b"><b>④-2 바탕 비율</b><span>양성이면 정말 환자일까</span></a><a href="#lv4c"><b>④-3 라벨 없이</b><span>정답표 없이 무리 찾기</span></a></div><div class="vz-stage s5"><img class="pic" src="assets/img/stage_5.webp" width="560" height="560" loading="lazy" alt="봉인된 봉투와 컴퓨터, 모래시계"><div class="hd"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v13H3zM3 6l9 7 9-7"/><circle cx="12" cy="14" r="2.5"/></svg>⑤ AI 분석</div><p class="qs">AI는 어디를 줄이고 어디를 못 줄이나?</p><a href="#lv5a"><b>⑤-1 봉인 채점</b><span>답을 모르는 채로 채점</span></a><a href="#lv5b"><b>⑤-2 AI 분석</b><span>줄어드는 곳, 남는 곳</span></a></div></nav><nav class="vz-more" aria-label="그 밖의 자리"><a href="#first"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h13a3 3 0 0 1 3 3v15H7a3 3 0 0 1-3-3zM8 8h8M8 12h8"/></svg>처음 오신 분께</a><a href="#why"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg>왜 이 주제</a><a href="#map"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16M15 5v16"/></svg>큰 그림</a><a href="#duel"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2.5 7h5zM20 7l-2.5 7h5z"/></svg>대결</a><a href="#sum"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>정리</a><a href="#kg"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 15l6-6M10 6l2-2a5 5 0 0 1 7 7l-2 2M14 18l-2 2a5 5 0 0 1-7-7l2-2"/></svg>지식 색인</a><a href="#export"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg>꾸러미</a></nav><div id="modebar">
   <div class="in">
     <button id="modeBt" aria-pressed="false">先看漫画</button>
-    <span class="lab" id="modeLab">当前为完整阅读——显示全部说明</span>
+    <span class="lab" id="modeLab">지금은 전체 읽기 — 설명을 모두 보여 줍니다</span>
+    <span id="langSw"></span>
   </div>
-</div>
-
-</div></section>
+</div></div></section>
 
 <section class="level" id="cast" aria-label="登场人物">
   <div class="wrap">
@@ -781,7 +758,7 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
       <div><img data-who="sia" data-mood="guide" alt=""><div><b>实习生 西娅</b><p>每个阶段用一行话告诉你“到这里做了什么，下一步是什么”。安静又细致。</p></div></div>
       <div><img data-who="moa" data-mood="tea" alt=""><div><b>实习生 茉雅</b><p>在长时间阅读的地方建议休息一下。在小测验前最大声地为你加油。</p></div></div>
     </div>
-    <div class="calm">带黄色虚线下划线的词，点击或悬停即可看到释义。左下角的小助手可将下划线切换为<b>核心 → 全部 → 关闭</b>。本页即使不读前篇也可单独阅读。</div>
+    <div class="calm">노란 점선 밑줄이 그어진 말은 누르거나 마우스를 올리면 뜻이 뜹니다. 왼쪽 아래 도우미에서 밑줄을 <b>핵심 → 전체 → 끄기</b>로 바꿀 수 있습니다. 이 페이지는 앞선 편 없이 혼자 읽어도 됩니다.</div>
     <div class="say" data-who="doc">
       <img class="who" data-who="doc" data-mood="think" alt="" aria-hidden="true">
       <div><b class="name">博士</b><p>如果公司里发生这样的事，您会怎么做？新药在 10 人身上试用，平均值得到 37.66。能否直接把这个数字写进报告？</p></div>
@@ -837,6 +814,7 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>实习生 西娅</b><span class="step">1 / 10</span> 先快速浏览新药要经过的关卡。数字从下一步开始出现。</div></div>
+<div class="vz-glance s1"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>후보 물질 중 몇 개가 약이 될까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>문마다 통과율을 구해 차례로 곱한다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>1,000개 → 약 42개 (설명용 값)</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv1.webp">
   <div class="ch"><b>经过关卡的过程</b><span>只让前面变快，最终能走到底的数量依然不变</span></div>
   <div class="cuts">
@@ -860,6 +838,7 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
   <div class="cap">实习生西娅——按 1 → 2 → 3 → 4 的顺序阅读即可。在窄屏幕上四个场景会竖向排列。</div>
 </div>
 <div class="threeline"><b class="t">本阶段三句话</b><ol><li>新药依次经过临床前 · 1 期 · 2 期 · 3 期，获批后还有 4 期这些关卡。</li><li>整体成功概率是各关卡通过率的<b>乘积</b>，因此最低的那一关决定整体。</li><li>所以只让前面变快，周期会缩短，但到获批为止的数量几乎不动。</li></ol></div>
+<div class="vz-fig s1"><h4>다섯 문을 지나는 후보 1,000개</h4><p class="ds">문 하나를 지날 때마다 남는 수가 줄어듭니다.</p><div class="vz-row"><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg><b>후보</b><em>1,000</em><span>출발</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2v6L4 19a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3L15 8V2M7 2h10M7 15h10"/></svg><b>전임상</b><em>350</em><span>35% 통과 · 세포와 동물</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22c0-5 3.500-8 8-8s8 3 8 8"/></svg><b>임상 1상</b><em>193</em><span>55% · 안전한가</span></div><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><b>임상 2상</b><em>77</em><span>40% · 듣는 신호가 있나</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.500"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M15 14.500c4-.5 7 1.500 7 5.500"/></svg><b>임상 3상</b><em>46</em><span>60% · 많은 환자에서도 듣나</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l-2 8h4v5H6v-5h4zM5 20h14"/></svg><b>허가</b><em>42</em><span>90% · 심사</span></div></div><h5 class="vz-sub">어느 문을 똑같이 10%포인트 넓히면 가장 많이 늘까</h5><svg class="ch" viewBox="0 0 420 226" role="img" aria-label="문마다 통과율을 10%포인트 올렸을 때 허가까지 가는 후보 수. 전임상 53개, 2상 52개, 1상 49개, 3상 49개, 허가 46개"><text x="104.0" y="29.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">지금</text><rect x="112" y="13" width="165.0" height="22" rx="3" fill="#aab4c0"/><text x="284.0" y="29.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">42개</text><text x="104.0" y="65.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">전임상 +10</text><rect x="112" y="49" width="212.1" height="22" rx="3" fill="#4a6a96"/><text x="331.1" y="65.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">53개</text><text x="104.0" y="101.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">1상 +10</text><rect x="112" y="85" width="195.0" height="22" rx="3" fill="#4a6a96"/><text x="314.0" y="101.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">49개</text><text x="104.0" y="137.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">2상 +10</text><rect x="112" y="121" width="206.2" height="22" rx="3" fill="#c9302c"/><text x="325.2" y="137.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">52개</text><text x="104.0" y="173.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">3상 +10</text><rect x="112" y="157" width="192.5" height="22" rx="3" fill="#4a6a96"/><text x="311.5" y="173.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">49개</text><text x="104.0" y="209.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">허가 +10</text><rect x="112" y="193" width="183.3" height="22" rx="3" fill="#4a6a96"/><text x="302.3" y="209.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">46개</text></svg><p class="ft">통과율이 낮은 문일수록 넓혔을 때 효과가 큽니다. 사람을 대상으로 하는 단계 중에서는 2상이 그 자리입니다. 통과율은 설명용 값입니다.</p></div>
     <details class="more full"><summary>详细说明——把实验室场景与工作类比对照</summary><div class="min">
     <div class="pair">
       <div><div class="tag fly">在实验室中</div><p>制定实验方案，在培养皿中确认，在动物身上确认，最后在人身上确认。跳过前面的阶段，就无法相信后面的结果。每一阶段都是抽出一张试卷评分，不及格则下一张不会打开。</p></div>
@@ -931,7 +910,7 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
       </div>
     </div>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv1.webp" width="1200" height="675" loading="lazy" alt="弹珠在每道关口被筛掉，倒入再多，最后托盘里也只剩几颗。"><figcaption>弹珠在每道关口被筛掉，倒入再多，最后托盘里也只剩几颗。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv1.webp" width="1200" height="675" loading="lazy" alt="구슬이 관문마다 걸러져, 가득 부어도 끝의 접시에는 몇 개만 남는다."><figcaption>구슬이 관문마다 걸러져, 가득 부어도 끝의 접시에는 몇 개만 남는다.</figcaption></figure>
     <section class="panel">
       <h3>关卡通过模型 — 候选在哪里减少</h3>
       <div class="cwrap"><canvas id="c1" height="260" aria-label="按阶段逐步减少候选数的漏斗图。柱子的高度表示各阶段剩余的候选数。"></canvas></div>
@@ -959,13 +938,12 @@ details.vz-fold{margin:0}details.vz-fold>summary{cursor:pointer;font-weight:700;
     </section>
 
     <div class="explain full">
-      <h4>说明——本模型中能看到什么</h4>
-      <ol>
+      <details class="vz-fold"><summary>说明——本模型中能看到什么</summary><ol>
         <li>柱子高度是各阶段<b>仍然剩下</b>的候选数。在临床前一次大幅减少，在 2 期又一次大幅减少。</li>
         <li>打开“AI 引入”后，临床前与 1 期的通过率和所需时间会改善。将 1 期成功率设为 80~90%，是文献报告的数值 <sup>[1]</sup>。</li>
         <li>但是 <b>获批期望数</b>的变化比想象的小。因为 2 期通过率没有改变。在已报告的资料中，AI 发现的药物其 2 期失败率也与非 AI 药物相近 <sup>[2]</sup>。</li>
-        <li>直接调高“2 期通过率”试试。以同样幅度提高时，在 1 期到获批的各阶段中，它最能改变整体数字。这就是<b>瓶颈</b>一词的含义。</li>
-      </ol>
+        <li>‘2상 통과율’ 조작을 직접 올려 보세요. 같은 폭으로 올렸을 때 사람을 대상으로 하는 단계(1상~허가) 가운데 전체 숫자를 가장 많이 바꿉니다. 이것이 <b>병목</b>이라는 말의 뜻입니다.</li>
+      </ol></details>
       <div class="lim"><b>本阶段的局限</b>——通过或淘汰的判定从哪里来，目前还没有说明。判定规则就是下一阶段。另外本模型中除 2 期、1 期以外的通过率都是说明用的值。</div>
     </div>
 
@@ -989,7 +967,7 @@ print(1000 * math.prod(rates))</pre>
     </details>
 
     <div class="quiz" data-quiz="lv1"></div>
-<nav class="vz-step"><a href="#toc">☰ 目录</a><a href="#lv2a">②-1 假设检验 →</a></nav>
+<nav class="vz-step"><a href="#toc">☰ 목차</a><a href="#lv2a">②-1 가설검정 →</a></nav>
   </div>
 </section>
 
@@ -1003,6 +981,7 @@ print(1000 * math.prod(rates))</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>实习生 西娅</b><span class="step">2 / 10</span> 每个关卡都有通过与淘汰。这里来看划分它们的规则。</div></div>
+<div class="vz-glance s2"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>두 집단의 차이, 진짜일까 우연일까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>‘차이 없다’에서 출발해 얼마나 드문 일인지 센다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>기준 0.05 = 스무 번에 한 번</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv2a.webp">
   <div class="ch"><b>从复审开始</b><span>默认是“没有差异”</span></div>
   <div class="cuts">
@@ -1026,6 +1005,7 @@ print(1000 * math.prod(rates))</pre>
   <div class="cap">实习生西娅——按 1 → 2 → 3 → 4 的顺序阅读即可。在窄屏幕上四个场景会竖向排列。</div>
 </div>
 <div class="threeline"><b class="t">本阶段三句话</b><ol><li>先把<b>没有</b>差异这一方（零假设）当作事实来出发。</li><li>在该假设下，当前数据有多罕见，就是 p 值。</li><li>p 值<b>不是假设成立的概率</b>——是以假设为前提算出的数据概率。</li></ol></div>
+<div class="vz-fig s2"><h4>판정은 네 걸음입니다</h4><p class="ds">재판과 순서가 같습니다. 무죄(차이 없음)에서 출발해 증거를 봅니다.</p><div class="vz-row"><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2.5 7h5zM20 7l-2.5 7h5z"/></svg><b>‘차이 없다’고 놓기</b><span>출발점</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.700 3.600 3 8 3s8-1.300 8-3V5M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg><b>자료 모으기</b><span>두 집단을 잰다</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><b>얼마나 드문가</b><span>이 드문 정도가 p값</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16 16 2l6 6L8 22zM6 12l2 2M9 9l3 3M12 6l2 2"/></svg><b>0.05와 비교</b><span>미리 정한 기준</span></div></div><div class="vz-two"><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><b>0.05보다 작다</b><span>‘차이 없다’를 버린다</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><b>0.05보다 크다</b><span>판단을 미룬다. ‘차이가 없다’는 증명은 아니다</span></div></div><h5 class="vz-sub" style="margin-top:18px">평균에서 멀어질수록 p값은 빠르게 작아진다</h5><svg class="ch" viewBox="0 0 420 210" role="img" aria-label="표준오차의 몇 배 떨어졌는지에 따른 양쪽 p값"><text x="62.0" y="49.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">1.0배</text><rect x="70" y="33" width="268.8" height="22" rx="3" fill="#aab4c0"/><text x="345.8" y="49.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">0.317</text><text x="62.0" y="85.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">1.5배</text><rect x="70" y="69" width="113.2" height="22" rx="3" fill="#aab4c0"/><text x="190.2" y="85.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">0.134</text><text x="62.0" y="121.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">1.96배</text><rect x="70" y="105" width="42.4" height="22" rx="3" fill="#1e55c8"/><text x="122.4" y="121.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">0.050</text><text x="62.0" y="157.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">2.2배</text><rect x="70" y="141" width="23.5" height="22" rx="3" fill="#1e55c8"/><text x="122.4" y="157.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">0.028</text><text x="62.0" y="193.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">3.0배</text><rect x="70" y="177" width="2.3" height="22" rx="3" fill="#1e55c8"/><text x="122.4" y="193.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">0.003</text><line x1="112.4" y1="22.0" x2="112.4" y2="208.0" stroke="#c9302c" stroke-width="2" stroke-dasharray="5 4"/><text x="112.4" y="15.0" fill="#c9302c" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">기준 0.05</text></svg><p class="ft">왼쪽 숫자는 관측값이 ‘차이 없음’에서 표준오차의 몇 배만큼 떨어졌는지입니다. 정규분포, 양쪽 꼬리 기준으로 계산했습니다.</p></div>
     <div class="recap full">
       <h4>30 秒复习</h4>
       <p>前面的关卡中看到，每关都有通过与淘汰。为了不凭感觉而按规则判定，所用的装置就是假设检验。所需的前置概念只有“均值”和“离散程度”两个。</p>
@@ -1077,7 +1057,7 @@ print(1000 * math.prod(rates))</pre>
       </div>
     </div>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv2a.webp" width="1200" height="675" loading="lazy" alt="Haru 测量两组，果蝇研究员怀疑它们是不是本来就不同。"><figcaption>Haru 测量两组，果蝇研究员怀疑它们是不是本来就不同。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv2a.webp" width="1200" height="675" loading="lazy" alt="하루는 두 무리를 재고, 초파리 연구원은 원래 있던 차이가 아닌지 의심한다."><figcaption>하루는 두 무리를 재고, 초파리 연구원은 원래 있던 차이가 아닌지 의심한다.</figcaption></figure>
     <section class="panel">
       <h3>判定模型——在“没有差异的世界”里，这个结果有多罕见</h3>
       <div class="cwrap"><canvas id="c8" height="250" aria-label="假设没有差异时可能出现的值的分布曲线。观测值外侧的尾部被涂色，其面积即为 p 值。"></canvas></div>
@@ -1099,7 +1079,7 @@ print(1000 * math.prod(rates))</pre>
     </section>
 
     <div class="quiz" data-quiz="lv2a"></div>
-<nav class="vz-step"><a href="#lv1">← ① 关卡</a><a href="#toc">☰ 目录</a><a href="#lv2b">②-2 检验力 →</a></nav>
+<nav class="vz-step"><a href="#lv1">← ① 관문</a><a href="#toc">☰ 목차</a><a href="#lv2b">②-2 검정력 →</a></nav>
   </div>
 </section>
 
@@ -1113,6 +1093,7 @@ print(1000 * math.prod(rates))</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>实习生 西娅</b><span class="step">3 / 10</span> 前面看了判定规则。这里数一数要做出那个判定需要多少人。</div></div>
+<div class="vz-glance s2"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>몇 명을 봐야 효과를 놓치지 않을까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>효과의 크기에 맞춰 필요한 수를 먼저 계산한다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>보통 크기의 효과라면 집단마다 약 63명</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv2b.webp">
   <div class="ch"><b>黑暗房间里的手电筒</b><span>没找到和不存在是两回事</span></div>
   <div class="cuts">
@@ -1136,6 +1117,7 @@ print(1000 * math.prod(rates))</pre>
   <div class="cap">实习生西娅——按 1 → 2 → 3 → 4 的顺序阅读即可。在窄屏幕上四个场景会竖向排列。</div>
 </div>
 <div class="threeline"><b class="t">本阶段三句话</b><ol><li>检验力是<b>当效应真实存在时，能把它检出的概率</b>。</li><li>临床试验的样本量不是由人数先决定的，而是由所需的<b>事件数</b>先决定。</li><li>“没有显著差异”并不是效果不存在的证明，而是指用这份数据没能确认。</li></ol></div>
+<div class="vz-fig s2"><h4>판정이 틀리는 두 가지 길</h4><p class="ds">없는 것을 있다고 하거나, 있는 것을 놓칩니다. 아래는 흔히 쓰는 설계값입니다.</p><div class="vz-mx"><div class="h"></div><div class="h">실제로 효과 없음</div><div class="h">실제로 효과 있음</div><div class="h">‘있다’고<br>판정</div><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg><b>헛발견</b><em>5%</em><span>제1종 오류</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><b>제대로 찾음</b><em>80%</em><span>이것이 검정력</span></div><div class="h">‘모르겠다’<br>고 판정</div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><b>제대로 지나감</b><em>95%</em></div><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg><b>놓침</b><em>20%</em><span>제2종 오류</span></div></div><div style="height:18px"></div><div class="vz-two"><div><h5>사람이 많을수록 덜 놓친다</h5><svg class="ch" viewBox="0 0 420 250" role="img" aria-label="집단별 인원에 따른 검정력 곡선. 63명에서 80%에 닿는다"><line x1="46.0" y1="206.0" x2="406.0" y2="206.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="211.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">0%</text><line x1="46.0" y1="167.6" x2="406.0" y2="167.6" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="172.6" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">20%</text><line x1="46.0" y1="129.2" x2="406.0" y2="129.2" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="134.2" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">40%</text><line x1="46.0" y1="90.8" x2="406.0" y2="90.8" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="95.8" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">60%</text><line x1="46.0" y1="52.4" x2="406.0" y2="52.4" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="57.4" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">80%</text><line x1="46.0" y1="14.0" x2="406.0" y2="14.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="19.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">100%</text><text x="46.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">10</text><text x="136.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">40</text><text x="226.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">70</text><text x="316.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">100</text><text x="406.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">130</text><text x="226.0" y="245.0" fill="#5b6874" font-size="13.5" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">집단마다 인원 (효과 크기 0.5)</text><line x1="46.0" y1="52.4" x2="406.0" y2="52.4" stroke="#13733a" stroke-width="1.6" stroke-dasharray="5 4"/><polyline fill="none" stroke="#1e55c8" stroke-width="3" points="46.0,167.6 58.0,155.7 70.0,144.0 82.0,132.8 94.0,122.0 106.0,111.8 118.0,102.2 130.0,93.3 142.0,85.1 154.0,77.5 166.0,70.6 178.0,64.2 190.0,58.5 202.0,53.4 214.0,48.7 226.0,44.6 238.0,40.8 250.0,37.5 262.0,34.6 274.0,32.0 286.0,29.7 298.0,27.6 310.0,25.9 322.0,24.3 334.0,22.9 346.0,21.7 358.0,20.7 370.0,19.8 382.0,19.0 394.0,18.3 406.0,17.7"/><circle cx="76.0" cy="138.3" r="5.5" fill="#c9302c" stroke="#fff" stroke-width="2"/><text x="86.0" y="156.3" fill="#c9302c" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">20명 35%</text><circle cx="205.0" cy="52.1" r="5.5" fill="#13733a" stroke="#fff" stroke-width="2"/><text x="213.0" y="74.1" fill="#13733a" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">63명 80%</text></svg></div><div><h5>효과가 작을수록 훨씬 많이 필요하다</h5><svg class="ch" viewBox="0 0 420 166" role="img" aria-label="검정력 80%에 필요한 집단별 인원. 큰 효과 25명, 보통 63명, 작은 효과 393명"><text x="92.0" y="37.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">큰 효과 0.8</text><rect x="100" y="13" width="16.1" height="38" rx="3" fill="#1e55c8"/><text x="123.1" y="37.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">25명</text><text x="92.0" y="89.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">보통 0.5</text><rect x="100" y="65" width="40.6" height="38" rx="3" fill="#1e55c8"/><text x="147.6" y="89.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">63명</text><text x="92.0" y="141.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">작은 0.2</text><rect x="100" y="117" width="253.5" height="38" rx="3" fill="#c9302c"/><text x="360.5" y="141.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">393명</text></svg></div></div><p class="ft">유의수준 0.05(양쪽), 정규근사로 계산했습니다. 효과가 절반 아래로 작아지면 필요한 인원은 여섯 배 넘게 늘어납니다.</p></div>
     <h3>临床试验的样本量并不是由人数决定，而是由“事件数”决定</h3>
     <div class="recap" style="border-left:3px solid var(--eye);background:var(--eye-soft);border-color:#f0c6c6">
       <h4 style="color:var(--eye)">现场最常犯的顺序错误</h4>
@@ -1154,7 +1136,7 @@ print(1000 * math.prod(rates))</pre>
   <p><b>茉雅</b>——要喝杯茶吗？这里是大家最容易停下来慢慢看的地方。中途休息一下也没关系。</p></div>
 <div class="calm full">在这里停一下也没关系。刚开始大家都会在“零假设”这个词上耗很久。只需记住一点——<b>“没有差异”是默认值</b>，我们问的是有没有足够证据推翻它。</div>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv2b.webp" width="1200" height="675" loading="lazy" alt="左边小手电照不到的瓶子，在右边的大灯下就看得见。"><figcaption>左边小手电照不到的瓶子，在右边的大灯下就看得见。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv2b.webp" width="1200" height="675" loading="lazy" alt="왼쪽의 작은 손전등으로는 안 보이던 병이, 오른쪽의 큰 등에는 보인다."><figcaption>왼쪽의 작은 손전등으로는 안 보이던 병이, 오른쪽의 큰 등에는 보인다.</figcaption></figure>
     <section class="panel">
       <h3>判定模型——改变效应大小和样本数来看看</h3>
       <p class="note" style="font-size:13px;color:var(--muted);margin:0 0 10px">一开始只会看到<b>一条实线</b>——这是“没有差异”的世界。熟悉后，可以用下面的按钮打开虚线（有效果的世界），把两个世界叠在一起看。</p>
@@ -1189,14 +1171,13 @@ print(1000 * math.prod(rates))</pre>
 
 
     <div class="explain full">
-      <h4>说明——四种结果与两类错误</h4>
-      <ol>
+      <details class="vz-fold"><summary>说明——四种结果与两类错误</summary><ol>
         <li>如果真实效应为<b>0</b>，却判定为显著，这就是<b>第一类错误</b>。把效应大小设为0，多次按“再做一次实验”，会大约以α的比例出现“显著”。α = 0.05时，大约二十次中会有一次。</li>
         <li>如果真实存在效应却没有检测出来，这就是<b>第二类错误</b>。把每组人数减到8人，即使放入较大的效应，也常常会漏掉。</li>
         <li><b>检验力</b>是真实存在效应时将其检测出来的概率。在双侧 α = 0.05、效应大小 0.5 时，每组约64人可使检验力接近0.8 <sup>[3]</sup>。</li>
         <li>重要的陷阱——<b>“不显著”并不能证明没有效应</b>。可能只是人数太少没能检测出来。因此解读结果时要同时看检验力。</li>
         <li>还有一点——p值<b>不是零假设为真的概率</b>。它是假设零假设为真时，得到这么极端或更极端结果的概率。两者是不同的值。</li>
-      </ol>
+      </ol></details>
       <div class="lim"><b>本步骤的局限</b>——检验只回答“有没有差异”。实际报告真正想知道的是“到底有多大”。这个答案需要用区间估计来回答，下一步的例子就是这个。</div>
     </div>
 
@@ -1252,7 +1233,7 @@ print(t, p)</pre>
     <div class="rest"><img data-who="moa" data-mood="cheer" alt="">
   <p><b>茉雅</b>——已经过了两步。走到这里，剩下的都是同一规则的变形。加油！</p></div>
 <div class="quiz" data-quiz="lv2b"></div>
-<nav class="vz-step"><a href="#lv2a">← ②-1 假设检验</a><a href="#toc">☰ 目录</a><a href="#lv3a">③-1 示例演算 →</a></nav>
+<nav class="vz-step"><a href="#lv2a">← ②-1 가설검정</a><a href="#toc">☰ 목차</a><a href="#lv3a">③-1 예시 풀이 →</a></nav>
   </div>
 </section>
 
@@ -1267,6 +1248,7 @@ print(t, p)</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>实习生西娅</b><span class="step">4 / 10</span> 规则和人数已经看过了。现在要亲手把其中一个数字算到底。</div></div>
+<div class="vz-glance s3"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>10명만 재고 전체 평균을 말할 수 있을까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>숫자 하나 대신 범위로 답한다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>32.59 ~ 42.73 µg/L</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv3a.webp">
   <div class="ch"><b>刻度会晃动的尺</b><span>连尺都在晃，就要多留余量</span></div>
   <div class="cuts">
@@ -1290,6 +1272,7 @@ print(t, p)</pre>
   <div class="cap">实习生西娅——按 1 → 2 → 3 → 4 的顺序阅读即可。在窄屏幕上四个场景会竖向排列。</div>
 </div>
 <div class="threeline"><b class="t">本阶段三句话</b><ol><li>如果不知道方差，标准差也是由样本估计出来的，所以会一起晃动。</li><li>为了填补这种晃动，使用尾部比正态分布（1.96）更厚的 t 分布（2.262）。</li><li>样本越小，两者的差距越大；样本越大，两者就越接近。</li></ol></div>
+<div class="vz-fig s3"><h4>계산은 네 번이면 끝납니다</h4><p class="ds">10명, 평균 37.66, 표준편차 7.09에서 출발합니다.</p><div class="vz-row"><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16 16 2l6 6L8 22zM6 12l2 2M9 9l3 3M12 6l2 2"/></svg><b>흔들림 재기</b><em>2.24</em><span>7.09 ÷ √10</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h13a3 3 0 0 1 3 3v15H7a3 3 0 0 1-3-3zM8 8h8M8 12h8"/></svg><b>t 분포표에서 찾기</b><em>2.262</em><span>10명일 때의 기준값</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><b>둘을 곱하기</b><em>5.07</em><span>2.262 × 2.24</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><b>빼고 더하기</b><em>32.59~42.73</em><span>37.66 ∓ 5.07</span></div></div><div class="vz-two"><div><h5>눈금 위에 올려 보면</h5><svg class="ch" viewBox="0 0 420 165" role="img" aria-label="눈금 위의 신뢰구간 32.59에서 42.73. 제산제를 받지 않은 집단의 평균 4.13은 구간 밖 왼쪽 멀리에 있다"><line x1="20.0" y1="120.0" x2="400.0" y2="120.0" stroke="#5b6874" stroke-width="1.5" /><line x1="20.0" y1="115.0" x2="20.0" y2="125.0" stroke="#5b6874" stroke-width="1.2" /><text x="20.0" y="143.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">0</text><line x1="96.0" y1="115.0" x2="96.0" y2="125.0" stroke="#5b6874" stroke-width="1.2" /><text x="96.0" y="143.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">10</text><line x1="172.0" y1="115.0" x2="172.0" y2="125.0" stroke="#5b6874" stroke-width="1.2" /><text x="172.0" y="143.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">20</text><line x1="248.0" y1="115.0" x2="248.0" y2="125.0" stroke="#5b6874" stroke-width="1.2" /><text x="248.0" y="143.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">30</text><line x1="324.0" y1="115.0" x2="324.0" y2="125.0" stroke="#5b6874" stroke-width="1.2" /><text x="324.0" y="143.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">40</text><line x1="400.0" y1="115.0" x2="400.0" y2="125.0" stroke="#5b6874" stroke-width="1.2" /><text x="400.0" y="143.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">50</text><rect x="267.7" y="70" width="77.1" height="26" rx="5" fill="#13733a" opacity=".25"/><line x1="306.2" y1="62.0" x2="306.2" y2="104.0" stroke="#13733a" stroke-width="3" /><text x="306.2" y="50.0" fill="#13733a" font-size="14.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">평균 37.66</text><text x="263.7" y="89.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">32.59</text><text x="348.7" y="89.0" fill="#16212b" font-size="13.5" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">42.73</text><circle cx="51.4" cy="120" r="7" fill="#c9302c"/><text x="39.4" y="92.0" fill="#c9302c" font-size="13.5" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">제산제를 안 받은</text><text x="39.4" y="108.0" fill="#c9302c" font-size="13.5" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">집단 4.13</text><text x="210.0" y="161.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">혈장 알루미늄 (µg/L)</text></svg></div><div><h5>더 확실하게 말하려면 더 넓어진다</h5><svg class="ch" viewBox="0 0 420 180" role="img" aria-label="신뢰수준별 구간의 폭. 90% 8.22, 95% 10.14, 99% 14.57, 정규분포를 쓴 95%는 8.79"><line x1="248.9" y1="8.0" x2="248.9" y2="172.0" stroke="#aab4c0" stroke-width="1.2" stroke-dasharray="4 4"/><text x="94.0" y="29.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">90% (t)</text><line x1="187.2" y1="24.0" x2="310.6" y2="24.0" stroke="#4a6a96" stroke-width="9" stroke-linecap="round"/><text x="248.9" y="47.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">폭 8.22</text><text x="94.0" y="71.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">95% (t)</text><line x1="172.9" y1="66.0" x2="324.9" y2="66.0" stroke="#13733a" stroke-width="9" stroke-linecap="round"/><text x="248.9" y="89.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">폭 10.14</text><text x="94.0" y="113.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">99% (t)</text><line x1="139.6" y1="108.0" x2="358.3" y2="108.0" stroke="#4a6a96" stroke-width="9" stroke-linecap="round"/><text x="248.9" y="131.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">폭 14.57</text><text x="94.0" y="155.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">95% (z)</text><line x1="183.1" y1="150.0" x2="314.7" y2="150.0" stroke="#8a95a1" stroke-width="9" stroke-linecap="round"/><text x="248.9" y="173.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">폭 8.79</text></svg></div></div><p class="ft">맨 아래 회색 막대는 표준편차를 이미 안다고 가정했을 때(z)입니다. 모르는 것을 안다고 둔 만큼 좁게 나옵니다.</p></div>
     <div class="recap full">
       <h4>30 秒复习</h4>
       <p>前一步的检验回答的是“有没有差异”，只能用是或否作答。这一次回答的是“到底有多大”。答案不是一个数字，而是一个<b>范围</b>，要以范围的形式报告。</p>
@@ -1371,7 +1354,7 @@ print(t, p)</pre>
     <p class="lede" style="font-size:14px">最后一行说明了为什么要用 t。若假设已知 σ，区间会缩窄到 8.79，但这是把未知量当作已知，结果会<b>比实际更自信</b>。1.96 与 2.262 之间的差距，就是这份代价。</p>
 
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv3a.webp" width="1200" height="675" loading="lazy" alt="尺子会弯，所以两侧夹子留得宽一些。样本共十个。"><figcaption>尺子会弯，所以两侧夹子留得宽一些。样本共十个。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv3a.webp" width="1200" height="675" loading="lazy" alt="자가 휘어지니, 양쪽 집게를 조금 넉넉하게 벌려 둔다. 재는 시료는 열 개다."><figcaption>자가 휘어지니, 양쪽 집게를 조금 넉넉하게 벌려 둔다. 재는 시료는 열 개다.</figcaption></figure>
     <section class="panel">
       <h3>晃动的尺模型——样本越小，临界值越大</h3>
       <div class="cwrap"><canvas id="c9" height="250" aria-label="同时绘制 t 分布与正态分布的图。样本越小，t 分布的尾部越厚，临界值越向外推。"></canvas></div>
@@ -1390,7 +1373,7 @@ print(t, p)</pre>
     </section>
 
     <div class="quiz" data-quiz="lv3a"></div>
-<nav class="vz-step"><a href="#lv2b">← ②-2 检验力</a><a href="#toc">☰ 目录</a><a href="#lv3b">③-2 区间解读 →</a></nav>
+<nav class="vz-step"><a href="#lv2b">← ②-2 검정력</a><a href="#toc">☰ 목차</a><a href="#lv3b">③-2 구간 읽기 →</a></nav>
   </div>
 </section>
 
@@ -1404,6 +1387,7 @@ print(t, p)</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>实习生西娅</b><span class="step">5 / 10</span> 区间已经算出来了。接下来要怎么读这个区间，才是分水岭。</div></div>
+<div class="vz-glance s3"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>‘95%’는 무엇이 95%라는 뜻일까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>같은 방법을 100번 되풀이한다고 상상한다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>100번 중 약 95번이 참값을 품는다</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv3b.webp">
   <div class="ch"><b>投圆环</b><span>移动的是圆环，木桩不动</span></div>
   <div class="cuts">
@@ -1427,6 +1411,7 @@ print(t, p)</pre>
   <div class="cap">实习生西娅——按 1 → 2 → 3 → 4 的顺序阅读即可。在窄屏幕上四个场景会竖向排列。</div>
 </div>
 <div class="threeline"><b class="t">本阶段三句话</b><ol><li>置信区间附着的是<b>构造区间的方法</b>的性质，而不是真值本身。</li><li>“这个区间包含真值的概率是 95%”是常见的误读——真值是固定的，而区间会随样本变化。</li><li>95% 的意思是：用同一方法估计 100 次，其中 95 次会包含真值。</li></ol></div>
+<div class="vz-fig s3"><h4>같은 95%, 다르게 읽는 두 사람</h4><p class="ds">움직이는 것은 참값이 아니라 구간입니다.</p><div class="vz-two"><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg><b>“참값이 이 구간에 있을 확률이 95%”</b><span>참값은 이미 정해져 있어 움직이지 않는다</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><b>“이 방법을 100번 쓰면 약 95번은 참값을 품는다”</b><span>구간을 만드는 방법에 붙은 숫자다</span></div></div><div style="height:18px"></div><div class="vz-two"><div><h5>사람을 네 배로 늘리면 폭은 절반쯤</h5><svg class="ch" viewBox="0 0 420 250" role="img" aria-label="표본 수에 따른 95% 구간의 폭. 10명 10.14, 40명 4.53"><line x1="46.0" y1="206.0" x2="406.0" y2="206.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="211.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">0</text><line x1="46.0" y1="158.0" x2="406.0" y2="158.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="163.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">5</text><line x1="46.0" y1="110.0" x2="406.0" y2="110.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="115.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">10</text><line x1="46.0" y1="62.0" x2="406.0" y2="62.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="67.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">15</text><line x1="46.0" y1="14.0" x2="406.0" y2="14.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="19.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">20</text><text x="46.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">5</text><text x="118.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">20</text><text x="214.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">40</text><text x="310.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">60</text><text x="406.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">80</text><text x="226.0" y="245.0" fill="#5b6874" font-size="13.5" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">표본 수 (명)</text><polyline fill="none" stroke="#13733a" stroke-width="3" points="46.0,36.9 50.8,63.2 60.4,92.2 70.0,108.7 94.0,130.6 118.0,142.3 166.0,155.2 214.0,162.5 310.0,170.9 406.0,175.7"/><circle cx="70.0" cy="108.7" r="5.5" fill="#13733a" stroke="#fff" stroke-width="2"/><text x="80.0" y="102.7" fill="#13733a" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">10명 10.14</text><circle cx="214.0" cy="162.5" r="5.5" fill="#13733a" stroke="#fff" stroke-width="2"/><text x="214.0" y="148.5" fill="#13733a" font-size="14" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">40명 4.53</text></svg></div><div><h5>좁히는 방법은 세 가지</h5><div class="vz-row na"><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.500"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M15 14.500c4-.5 7 1.500 7 5.500"/></svg><b>사람을 더 모은다</b><span>폭은 √n에 반비례</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16 16 2l6 6L8 22zM6 12l2 2M9 9l3 3M12 6l2 2"/></svg><b>더 정밀하게 잰다</b><span>흔들림이 줄어든다</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2.5 7h5zM20 7l-2.5 7h5z"/></svg><b>덜 확실하게 말한다</b><span>99% → 90%</span></div></div></div></div><p class="ft">표준편차 7.09를 그대로 두고 t 분포로 계산한 95% 구간의 폭입니다.</p></div>
     <div class="talk">
       <div class="say" data-who="robo">
         <img class="who" data-who="robo" data-mood="coin" alt="" aria-hidden="true">
@@ -1442,7 +1427,7 @@ print(t, p)</pre>
       </div>
     </div>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv3b.webp" width="1200" height="675" loading="lazy" alt="大多数圈套在木桩上，偶尔有一个落在外面。"><figcaption>大多数圈套在木桩上，偶尔有一个落在外面。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv3b.webp" width="1200" height="675" loading="lazy" alt="고리는 대부분 말뚝에 걸리고, 가끔 하나가 벗어난다."><figcaption>고리는 대부분 말뚝에 걸리고, 가끔 하나가 벗어난다.</figcaption></figure>
     <section class="panel">
       <h3>圆环投掷模型——用同一方法估计 100 次</h3>
       <div class="cwrap"><canvas id="c3" height="300" aria-label="以竖条表示用同一方法构造的 100 个置信区间。未能包含真实均值线的区间用红色标示。"></canvas></div>
@@ -1471,13 +1456,12 @@ print(t, p)</pre>
     </section>
 
     <div class="explain full">
-      <h4>说明——这个模型告诉我们的四件事</h4>
-      <ol>
+      <details class="vz-fold"><summary>说明——这个模型告诉我们的四件事</summary><ol>
         <li>看一下<b>套住的区间数量</b>。设为 95% 时，100 个中大致有 90 到 99 个包含真实均值。不会正好是 95 个，而是在其附近波动——因为能否套住本身也取决于样本。</li>
         <li>把置信水平提高到 99%，套住的次数会增加，但<b>区间也会变宽</b>。想说得更有把握，就得说得更模糊。两者无法同时变得更好。</li>
         <li>把 n 从 10 增加到 40，宽度大约会缩小一半。宽度与 √n 成反比，所以要把宽度减半，样本需要增加<b>四倍</b>。</li>
         <li>增大 σ，宽度也会随之增大。测量越精确（σ 越小），即使人数不变，也能说得更精确——这意味着除了招募更多人以外，还有其他途径。</li>
-      </ol>
+      </ol></details>
       <div class="lim"><b>本步骤的局限</b>——目前只有一个群体。实际报告会按年龄、剂量、变异株等进行细分，而一旦细分，这个干净的 95% 就会瓦解。下一步就是这个话题。</div>
     </div>
 
@@ -1512,7 +1496,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     <div class="rest"><img data-who="moa" data-mood="cheer" alt="">
   <p><b>茉雅</b>——已经过了一半。最费功夫的计算已经过去了。</p></div>
 <div class="quiz" data-quiz="lv3b"></div>
-<nav class="vz-step"><a href="#lv3a">← ③-1 示例演算</a><a href="#toc">☰ 目录</a><a href="#lv4a">④-1 拆开看 →</a></nav>
+<nav class="vz-step"><a href="#lv3a">← ③-1 예시 풀이</a><a href="#toc">☰ 목차</a><a href="#lv4a">④-1 쪼개 보기 →</a></nav>
   </div>
 </section>
 
@@ -1527,6 +1511,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>实习生西娅</b><span class="step">6 / 10</span> 已经学过一次判定。这次来看，如果同一判定做很多次，会出什么问题。</div></div>
+<div class="vz-glance s4"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>집단을 잘게 나눠 보면 왜 위험할까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>몇 번 들여다봤는지 세고 기준을 좁힌다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>20번 보면 64%는 우연한 ‘발견’</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv4a.webp">
   <div class="ch"><b>投掷二十次的飞镖</b><span>靶子若是事后再画，就不是实力</span></div>
   <div class="cuts">
@@ -1550,6 +1535,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
   <div class="cap">实习生西娅——按 1 → 2 → 3 → 4 的顺序阅读即可。在窄屏幕上四个场景会竖向排列。</div>
 </div>
 <div class="threeline"><b class="t">本阶段三句话</b><ol><li>同一份数据若切分多次来看，即使没有效果，也会出现偶然的“发现”。</li><li>若看 20 个小组，至少有一个显著的概率会升高到<b>约 64%</b>。</li><li>因此要在看数据之前就确定要细分的小组，并严格进行校正。</li></ol></div>
+<div class="vz-fig s4"><h4>들여다볼수록 헛발견이 늘어난다</h4><p class="ds">효과가 하나도 없는 자료를 여러 집단으로 쪼개 본 경우입니다.</p><div class="vz-two"><div><h5>집단 수에 따른 ‘하나 이상 걸릴’ 확률</h5><svg class="ch" viewBox="0 0 420 250" role="img" aria-label="들여다본 집단 수에 따라 하나 이상 유의할 확률. 5개 23%, 20개 64%, 40개 87%. 보정하면 5% 아래로 유지된다"><line x1="46.0" y1="206.0" x2="406.0" y2="206.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="211.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">0%</text><line x1="46.0" y1="158.0" x2="406.0" y2="158.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="163.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">25%</text><line x1="46.0" y1="110.0" x2="406.0" y2="110.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="115.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">50%</text><line x1="46.0" y1="62.0" x2="406.0" y2="62.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="67.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">75%</text><line x1="46.0" y1="14.0" x2="406.0" y2="14.0" stroke="#d5dbe2" stroke-width="1.2" /><text x="39.0" y="19.0" fill="#5b6874" font-size="13" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">100%</text><text x="46.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">1</text><text x="129.1" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">10</text><text x="221.4" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">20</text><text x="313.7" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">30</text><text x="406.0" y="225.0" fill="#5b6874" font-size="13" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">40</text><text x="226.0" y="245.0" fill="#5b6874" font-size="13.5" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">들여다본 집단 수</text><line x1="46.0" y1="196.6" x2="406.0" y2="196.6" stroke="#13733a" stroke-width="3" /><text x="406.0" y="187.6" fill="#13733a" font-size="14" text-anchor="end" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">보정하면 5% 아래</text><polyline fill="none" stroke="#c9302c" stroke-width="3" points="46.0,196.4 55.2,187.3 64.5,178.6 73.7,170.4 82.9,162.6 92.2,155.1 101.4,148.1 110.6,141.4 119.8,135.0 129.1,129.0 138.3,123.2 147.5,117.7 156.8,112.6 166.0,107.6 175.2,103.0 184.5,98.5 193.7,94.3 202.9,90.3 212.2,86.5 221.4,82.8 230.6,79.4 239.8,76.1 249.1,73.0 258.3,70.1 267.5,67.3 276.8,64.6 286.0,62.1 295.2,59.7 304.5,57.4 313.7,55.2 322.9,53.2 332.2,51.2 341.4,49.3 350.6,47.6 359.8,45.9 369.1,44.3 378.3,42.8 387.5,41.3 396.8,40.0 406.0,38.7"/><circle cx="82.9" cy="162.6" r="5.5" fill="#c9302c" stroke="#fff" stroke-width="2"/><text x="94.9" y="170.6" fill="#c9302c" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">5개 23%</text><circle cx="221.4" cy="82.8" r="5.5" fill="#c9302c" stroke="#fff" stroke-width="2"/><text x="233.4" y="98.8" fill="#c9302c" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">20개 64%</text></svg></div><div><h5>20개를 보면 벌어지는 일</h5><svg class="ch" viewBox="0 0 420 130" role="img" aria-label="하위집단 20개를 나타내는 점 중 하나가 빨갛다"><circle cx="40.0" cy="36" r="14" fill="#dbe2ea"/><circle cx="77.5" cy="36" r="14" fill="#dbe2ea"/><circle cx="115.0" cy="36" r="14" fill="#dbe2ea"/><circle cx="152.5" cy="36" r="14" fill="#dbe2ea"/><circle cx="190.0" cy="36" r="14" fill="#dbe2ea"/><circle cx="227.5" cy="36" r="14" fill="#dbe2ea"/><circle cx="265.0" cy="36" r="14" fill="#dbe2ea"/><circle cx="302.5" cy="36" r="14" fill="#dbe2ea"/><circle cx="340.0" cy="36" r="14" fill="#dbe2ea"/><circle cx="377.5" cy="36" r="14" fill="#dbe2ea"/><circle cx="40.0" cy="82" r="14" fill="#dbe2ea"/><circle cx="77.5" cy="82" r="14" fill="#dbe2ea"/><circle cx="115.0" cy="82" r="14" fill="#dbe2ea"/><circle cx="152.5" cy="82" r="14" fill="#c9302c"/><circle cx="190.0" cy="82" r="14" fill="#dbe2ea"/><circle cx="227.5" cy="82" r="14" fill="#dbe2ea"/><circle cx="265.0" cy="82" r="14" fill="#dbe2ea"/><circle cx="302.5" cy="82" r="14" fill="#dbe2ea"/><circle cx="340.0" cy="82" r="14" fill="#dbe2ea"/><circle cx="377.5" cy="82" r="14" fill="#dbe2ea"/><text x="210.0" y="122.0" fill="#5b6874" font-size="14" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">효과가 전혀 없어도 평균 하나는 빨갛게 뜬다</text></svg><div style="height:12px"></div><div class="vz-two"><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg><b>던지고 나서 과녁 그리기</b><span>결과를 보고 집단을 고름</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><b>과녁 먼저 그리기</b><span>볼 집단을 미리 정함</span></div></div></div></div><p class="ft">한 번에 헛발견할 확률을 0.05로 두고, 집단끼리 서로 무관하다고 가정해 계산했습니다. 보정은 기준을 집단 수로 나누는 본페로니 방법입니다.</p></div>
     <div class="recap full">
       <h4>30 秒复习</h4>
       <p>第③步中我们把单个群体的平均值报告为区间。实际报告不会止步于此，还会按年龄、剂量、变异株等细分。细分的次数一增加，“偶然显著”的结果必然会混入其中。</p>
@@ -1599,7 +1585,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </div>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv4a.webp" width="1200" height="675" loading="lazy" alt="算盘宝围着已扎中的飞镖画靶，果蝇研究员则先画好了靶。"><figcaption>算盘宝围着已扎中的飞镖画靶，果蝇研究员则先画好了靶。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv4a.webp" width="1200" height="675" loading="lazy" alt="꽂힌 다트 둘레에 과녁을 그리는 주판봇, 과녁을 먼저 그려 둔 초파리 연구원."><figcaption>꽂힌 다트 둘레에 과녁을 그리는 주판봇, 과녁을 먼저 그려 둔 초파리 연구원.</figcaption></figure>
     <section class="panel">
       <h3>飞镖模型——没有效果却出现的“发现”</h3>
       <div class="cwrap"><canvas id="c4" height="250" aria-label="把每个亚组得到的 p 值画成点的图。落到基准线以下的点即为显著判定。"></canvas></div>
@@ -1627,7 +1613,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </section>
 
     <div class="quiz" data-quiz="lv4a"></div>
-<nav class="vz-step"><a href="#lv3b">← ③-2 区间解读</a><a href="#toc">☰ 目录</a><a href="#lv4b">④-2 基准比例 →</a></nav>
+<nav class="vz-step"><a href="#lv3b">← ③-2 구간 읽기</a><a href="#toc">☰ 목차</a><a href="#lv4b">④-2 바탕 비율 →</a></nav>
   </div>
 </section>
 
@@ -1641,6 +1627,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>实习生西娅</b><span class="step">7 / 10</span> 这是与细分陷阱成对的陷阱。这里同样把数字换算成人数来看。</div></div>
+<div class="vz-glance s4"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>검사가 양성이면 정말 환자일까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>1,000명을 줄 세워 사람 수로 센다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>양성 100명 중 실제 환자는 약 17명</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv4b.webp">
   <div class="ch"><b>把1,000人排出来看</b><span>在罕见病中，大多数阳性都是假阳性</span></div>
   <div class="cuts">
@@ -1664,6 +1651,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
   <div class="cap">实习生西娅——按 1 → 2 → 3 → 4 的顺序阅读即可。在窄屏幕上四个场景会竖向排列。</div>
 </div>
 <div class="threeline"><b class="t">本阶段三句话</b><ol><li>即使检测性能很好，若疾病罕见，阳性中的大多数也可能是假阳性。</li><li>用相同的检测，<b>基础比率</b>（患病率）低时，阳性的含义会变弱。</li><li>听到比例容易混淆时，就把1,000人按实际人数排出来，一眼就能看清。</li></ol></div>
+<div class="vz-fig s4"><h4>1,000명을 줄 세워 보면</h4><p class="ds">병이 100명 중 1명꼴이고, 검사는 꽤 정확한 경우입니다.</p><div class="vz-row"><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.500"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M15 14.500c4-.5 7 1.500 7 5.500"/></svg><b>검사받은 사람</b><em>1,000명</em></div></div><div class="vz-two"><div><div class="vz-row"><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C5 16 2 12 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 4-3 8-10 13z"/></svg><b>실제 환자</b><em>10명</em><span>유병률 1%</span></div></div><div class="vz-two"><div class="vz-box ok"><b>양성</b><em>9.9명</em><span>제대로 잡음</span></div><div class="vz-box pl"><b>음성</b><em>0.1명</em><span>놓침</span></div></div></div><div><div class="vz-row"><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22c0-5 3.500-8 8-8s8 3 8 8"/></svg><b>환자가 아닌 사람</b><em>990명</em></div></div><div class="vz-two"><div class="vz-box no"><b>양성</b><em>49.5명</em><span>거짓 양성</span></div><div class="vz-box pl"><b>음성</b><em>940.5명</em><span>제대로 통과</span></div></div></div></div><div style="height:18px"></div><h5 class="vz-sub">같은 검사라도 병이 흔할수록 양성을 믿을 수 있다</h5><svg class="ch" viewBox="0 0 420 154" role="img" aria-label="병이 얼마나 흔한지에 따른, 양성일 때 실제 환자일 확률. 2%, 17%, 69%, 89%"><text x="104.0" y="29.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">1,000명 중 1명</text><rect x="112" y="13" width="4.8" height="22" rx="3" fill="#c9302c"/><text x="123.8" y="29.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">2%</text><text x="104.0" y="65.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">100명 중 1명</text><rect x="112" y="49" width="41.0" height="22" rx="3" fill="#c9302c"/><text x="160.0" y="65.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">17%</text><text x="104.0" y="101.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">10명 중 1명</text><rect x="112" y="85" width="169.1" height="22" rx="3" fill="#9b3fb5"/><text x="288.1" y="101.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">69%</text><text x="104.0" y="137.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">10명 중 3명</text><rect x="112" y="121" width="220.1" height="22" rx="3" fill="#9b3fb5"/><text x="339.1" y="137.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">89%</text></svg><p class="ft">막대는 양성이 나온 사람 가운데 실제 환자의 비율입니다. 민감도 99%, 특이도 95%로 두고 계산했습니다.</p></div>
     <h3>附带——出现阳性时实际患病的概率</h3>
     <p class="lede" style="font-size:14.5px">与细分陷阱成对的还有另一个陷阱：即使检测性能良好，在罕见病中阳性中的大多数也可能是假的。和细分一样，若<b>忽略基础比率</b>来读数字，结论就会颠倒。</p>
     <div class="tw"><table class="tb">
@@ -1681,7 +1669,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </div>
 
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv4b.webp" width="1200" height="675" loading="lazy" alt="挑出的阳性托盘里，假阳性（紫）远多于真正的患者（红）。"><figcaption>挑出的阳性托盘里，假阳性（紫）远多于真正的患者（红）。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv4b.webp" width="1200" height="675" loading="lazy" alt="양성으로 골라낸 접시에는 진짜 환자(빨강)보다 거짓 양성(보라)이 훨씬 많다."><figcaption>양성으로 골라낸 접시에는 진짜 환자(빨강)보다 거짓 양성(보라)이 훨씬 많다.</figcaption></figure>
     <section class="panel">
       <h3>1,000人模型——阳性中实际患者有多少</h3>
       <div class="cwrap"><canvas id="c10" height="270" aria-label="用1,000个点排列的图。实际患者且阳性、非患者却阳性、阴性，分别用不同颜色标出。"></canvas></div>
@@ -1704,7 +1692,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </section>
 
     <div class="quiz" data-quiz="lv4b"></div>
-<nav class="vz-step"><a href="#lv4a">← ④-1 拆开看</a><a href="#toc">☰ 目录</a><a href="#lv4c">④-3 无标签 →</a></nav>
+<nav class="vz-step"><a href="#lv4a">← ④-1 쪼개 보기</a><a href="#toc">☰ 목차</a><a href="#lv4c">④-3 라벨 없이 →</a></nav>
   </div>
 </section>
 
@@ -1718,6 +1706,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>实习生西娅</b><span class="step">8 / 10</span> 从这里开始是 AI 负责的部分。这是人无法列出清单的地方。</div></div>
+<div class="vz-glance s4"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>정답표가 없는데 새 변이를 어떻게 찾을까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>비슷한 것끼리 묶고, 멀리 떨어진 무리를 본다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>두 자리만 바뀌어도 7,256,100가지</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv4c.webp">
   <div class="ch"><b>无标签查找</b><span>即使没有答案表，分离的群也能看出来</span></div>
   <div class="cuts">
@@ -1741,6 +1730,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
   <div class="cap">实习生西娅——按 1 → 2 → 3 → 4 的顺序阅读即可。在窄屏幕上四个场景会竖向排列。</div>
 </div>
 <div class="threeline"><b class="t">本阶段三句话</b><ol><li>变异种类太多，无法提前做好答案表。</li><li>因此在没有标签的情况下，只靠数据的结构去找<b>分离出去的群</b>（无监督学习）。</li><li>这个方法能说明的只是“不同”——是否危险，需要另外用实验确认。</li></ol></div>
+<div class="vz-fig s4"><h4>배우는 방식 세 가지</h4><p class="ds">이름표가 있느냐 없느냐가 다릅니다.</p><div class="vz-row" style="align-items:start"><div><h5>이름표를 보고 배운다 (지도)</h5><svg class="ch" viewBox="0 0 420 155" role="img" aria-label="이름표를 보고 배운다 (지도) 그림"><circle cx="70" cy="45" r="9" fill="#1e55c8" /><circle cx="95" cy="62" r="9" fill="#1e55c8" /><circle cx="60" cy="75" r="9" fill="#1e55c8" /><circle cx="100" cy="35" r="9" fill="#1e55c8" /><circle cx="80" cy="85" r="9" fill="#1e55c8" /><circle cx="250" cy="95" r="9" fill="#13733a" /><circle cx="280" cy="110" r="9" fill="#13733a" /><circle cx="265" cy="75" r="9" fill="#13733a" /><circle cx="300" cy="85" r="9" fill="#13733a" /><circle cx="240" cy="115" r="9" fill="#13733a" /><circle cx="350" cy="30" r="9" fill="#c9302c" /><circle cx="370" cy="42" r="9" fill="#c9302c" /><text x="85.0" y="125.0" fill="#1e55c8" font-size="16" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">이름표 A</text><text x="270.0" y="148.0" fill="#13733a" font-size="16" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">이름표 B</text><text x="355.0" y="72.0" fill="#c9302c" font-size="16" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">이름표 C</text></svg><p class="ft" style="margin-top:4px;font-size:13.5px">사람이 정답을 달아 줘야 한다. 실험으로 잰 것만 쓸 수 있어 양이 적다.</p></div><div><h5>가까운 것끼리 묶는다 (비지도)</h5><svg class="ch" viewBox="0 0 420 155" role="img" aria-label="가까운 것끼리 묶는다 (비지도) 그림"><circle cx="70" cy="45" r="9" fill="#9aa6b3" /><circle cx="95" cy="62" r="9" fill="#9aa6b3" /><circle cx="60" cy="75" r="9" fill="#9aa6b3" /><circle cx="100" cy="35" r="9" fill="#9aa6b3" /><circle cx="80" cy="85" r="9" fill="#9aa6b3" /><circle cx="250" cy="95" r="9" fill="#9aa6b3" /><circle cx="280" cy="110" r="9" fill="#9aa6b3" /><circle cx="265" cy="75" r="9" fill="#9aa6b3" /><circle cx="300" cy="85" r="9" fill="#9aa6b3" /><circle cx="240" cy="115" r="9" fill="#9aa6b3" /><circle cx="350" cy="30" r="9" fill="#c9302c" /><circle cx="370" cy="42" r="9" fill="#c9302c" /><ellipse cx="82" cy="60" rx="46" ry="46" fill="none" stroke="#5b6874" stroke-width="2" stroke-dasharray="6 5"/><ellipse cx="268" cy="96" rx="52" ry="42" fill="none" stroke="#5b6874" stroke-width="2" stroke-dasharray="6 5"/><text x="340.0" y="16.0" fill="#c9302c" font-size="16" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">멀리 떨어진 무리</text></svg><p class="ft" style="margin-top:4px;font-size:13.5px">정답 없이도 따로 떨어진 무리가 눈에 띈다.</p></div><div><h5>가리고 맞힌다 (자기지도)</h5><svg class="ch" viewBox="0 0 420 155" role="img" aria-label="가리고 맞힌다 (자기지도) 그림"><rect x="12" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="30.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">M</text><rect x="52" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="70.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">K</text><rect x="92" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="110.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">V</text><rect x="132" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="150.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">L</text><rect x="172" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="190.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">A</text><rect x="212" y="55" width="36" height="42" rx="5" fill="#fdf3e1" stroke="#a35c00" stroke-width="2"/><text x="230.0" y="83.0" fill="#a35c00" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">?</text><rect x="252" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="270.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">T</text><rect x="292" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="310.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">S</text><rect x="332" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="350.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">R</text><rect x="372" y="55" width="36" height="42" rx="5" fill="#eef2f6" stroke="#d5dbe2" stroke-width="2"/><text x="390.0" y="83.0" fill="#16212b" font-size="20" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">E</text><text x="210.0" y="130.0" fill="#a35c00" font-size="16" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">가린 글자를 앞뒤로 맞힌다</text></svg><p class="ft" style="margin-top:4px;font-size:13.5px">가려진 글자가 곧 정답이라 사람이 달 필요가 없다.</p></div></div><h5 class="vz-sub">정답표를 미리 만들 수 없는 이유</h5><div class="vz-row"><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16 16 2l6 6L8 22zM6 12l2 2M9 9l3 3M12 6l2 2"/></svg><b>바뀔 수 있는 자리</b><em>201곳</em></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="1.500"/><circle cx="9" cy="10" r="1.500"/><circle cx="5" cy="11" r="1.500"/><circle cx="17" cy="16" r="1.500"/><circle cx="20" cy="18" r="1.500"/><circle cx="16" cy="19.500" r="1.500"/><circle cx="19" cy="4" r="1.500"/></svg><b>한 자리만 바뀌면</b><em>3,819가지</em><span>201 × 19</span></div><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="1.500"/><circle cx="9" cy="10" r="1.500"/><circle cx="5" cy="11" r="1.500"/><circle cx="17" cy="16" r="1.500"/><circle cx="20" cy="18" r="1.500"/><circle cx="16" cy="19.500" r="1.500"/><circle cx="19" cy="4" r="1.500"/></svg><b>두 자리가 함께 바뀌면</b><em>7,256,100가지</em><span>약 1,900배</span></div></div><p class="ft">무리를 찾았다는 것은 “다르다”까지입니다. 위험한지는 실험으로 따로 확인합니다.</p></div>
     <h3>在无标签数据中找新的群 <span class="lvtag">从这里开始 AI 辅助</span></h3>
     <p class="lede">要拆分，就得有可以拆分的清单。但病毒变异事先并没有清单。仅第201个氨基酸位点单独变化就有201 × 19 = 3,819种，两个位点同时变化则有7,256,100种 <sup>[计算]</sup>。无法先准备标准答案表再学习。因此采用<b>无标签</b>、仅依据数据结构寻找聚类的方法。</p>
 
@@ -1754,7 +1744,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </tbody>
     </table></div>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv4c.webp" width="1200" height="675" loading="lazy" alt="没有标签，远处的新群体也很显眼，旗子就插在那里。"><figcaption>没有标签，远处的新群体也很显眼，旗子就插在那里。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv4c.webp" width="1200" height="675" loading="lazy" alt="이름표가 없어도 멀리 떨어진 새 무리는 눈에 띈다. 거기에 깃발을 꽂는다."><figcaption>이름표가 없어도 멀리 떨어진 새 무리는 눈에 띈다. 거기에 깃발을 꽂는다.</figcaption></figure>
     <section class="panel">
       <h3>序列图谱模型 — 无答案表也能看到新的群</h3>
       <div class="cwrap"><canvas id="c5" height="300" aria-label="把序列展开成两个轴的图。可以看到既有的群，以及变异不断累积、分离出去形成的新群。"></canvas></div>
@@ -1801,13 +1791,12 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </section>
 
     <div class="explain full">
-      <h4>解读 — 即使没有标签也能看到的，以及看不到的</h4>
-      <ol>
+      <details class="vz-fold"><summary>解读 — 即使没有标签也能看到的，以及看不到的</summary><ol>
         <li>提高“累积的变异数”，一个点会远离既有群，超过距离阈值就会被标为<b>新群</b>。这个判定完全没有用到答案表——典型的无监督学习。</li>
         <li>把距离阈值降到 1.2，群会被切得很碎，“新系统发育”泛滥。反之提高到 4.0，真正的新群也会被合并。<b>决定阈值本身就是人的判断</b>。</li>
         <li>这里找到的只是“出现了与既有不同的群”。“这个群会躲避免疫”是完全不同的主张，仅凭这张图无法断定。</li>
         <li>实际的监测系统也以同样结构运行。对公开序列进行系统发育分类并提示新变异体的工具一直在运行 <sup>[6][7]</sup>。</li>
-      </ol>
+      </ol></details>
       <div class="lim"><b>本步骤的局限</b> — 找到新群与<b>预测接下来会发生什么</b>是不同的问题。要声称预测成功，需要评分方法，那就是最后一步。</div>
     </div>
 
@@ -1821,7 +1810,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
         </div></details>
 
 <div class="quiz" data-quiz="lv4c"></div>
-<nav class="vz-step"><a href="#lv4b">← ④-2 基准比例</a><a href="#toc">☰ 目录</a><a href="#lv5a">⑤-1 密封评分 →</a></nav>
+<nav class="vz-step"><a href="#lv4b">← ④-2 바탕 비율</a><a href="#toc">☰ 목차</a><a href="#lv5a">⑤-1 봉인 채점 →</a></nav>
   </div>
 </section>
 
@@ -1835,6 +1824,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>实习生西娅</b><span class="step">9 / 10</span> 看看 AI 找到的东西，要怎样评分才值得相信。</div></div>
+<div class="vz-glance s5"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>AI가 ‘미리 맞혔다’는 말, 믿어도 될까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>그때까지의 자료만 주고 뒤의 답은 봉인한다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>무작위로 골라도 10%는 맞는다</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv5a.webp">
   <div class="ch"><b>密封的试卷</b><span>看过答案后的分数不算分数</span></div>
   <div class="cuts">
@@ -1858,6 +1848,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
   <div class="cap">实习生西娅——按 1 → 2 → 3 → 4 的顺序阅读即可。在窄屏幕上四个场景会竖向排列。</div>
 </div>
 <div class="threeline"><b class="t">本阶段三句话</b><ol><li>用学习时用过的数据评分，分数会上升——相当于事先看过考题。</li><li>因此只用<b>到某个时间点</b>的数据，之后发生的事情则封存起来再评分。</li><li>在封存评分中剩下的分数，才是“能够提前发现”的依据。</li></ol></div>
+<div class="vz-fig s5"><h4>봉인 채점은 이렇게 합니다</h4><p class="ds">시계를 과거로 돌려, 그때 알 수 있던 것만 AI에게 줍니다.</p><div class="vz-row"><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.700 3.600 3 8 3s8-1.300 8-3V5M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg><b>그때까지의 자료</b><span>예: 2020년 2월까지</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><b>AI가 예측</b><span>위험해 보이는 순서로 줄 세우기</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></svg><b>답은 봉인</b><span>그 뒤에 실제로 퍼진 변이</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 7.500-2M12 15v2"/></svg><b>봉인 열고 채점</b><span>상위 10%에 몇 개가 들었나</span></div></div><div class="vz-two"><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg><b>답을 보고 채점</b><span>학습한 자료로 다시 시험 → 점수가 부풀려진다</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><b>봉인하고 채점</b><span>처음 보는 자료로 시험 → 진짜 실력이 남는다</span></div></div><h5 class="vz-sub" style="margin-top:20px">무엇을 보고 줄을 세우나 — 세 가지를 곱한 점수</h5><div class="vz-row op"><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C5 16 2 12 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 4-3 8-10 13z"/></svg><b>제 기능을 하나</b><span>서열 적합도</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.500 9 8 11 4.500-2 8-6 8-11V5z"/></svg><b>항체가 닿는 자리인가</b><span>항체 접근 자리</span></div><div class="vz-box "><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 15l6-6M10 6l2-2a5 5 0 0 1 7 7l-2 2M14 18l-2 2a5 5 0 0 1-7-7l2-2"/></svg><b>붙는 힘을 깨나</b><span>결합 교란</span></div><div class="vz-box ok"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><b>위험 점수</b><span>셋 다 높아야 높다</span></div></div><h5 class="vz-sub">기준을 더할수록 적중률이 오른다</h5><svg class="ch" viewBox="0 0 420 138" role="img" aria-label="상위 10퍼센트 적중률. 하나만 쓰면 18퍼센트, 둘 35퍼센트, 셋 55퍼센트. 무작위 기준선은 10퍼센트"><text x="104.0" y="49.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">① 하나만</text><rect x="112" y="33" width="61.5" height="22" rx="3" fill="#d9a35c"/><line x1="146.2" y1="44.0" x2="197.4" y2="44.0" stroke="#16212b" stroke-width="1.6" /><line x1="146.2" y1="39.0" x2="146.2" y2="49.0" stroke="#16212b" stroke-width="1.6" /><line x1="197.4" y1="39.0" x2="197.4" y2="49.0" stroke="#16212b" stroke-width="1.6" /><text x="204.4" y="49.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">18%</text><text x="104.0" y="85.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">① × ②</text><rect x="112" y="69" width="119.6" height="22" rx="3" fill="#c17d20"/><line x1="197.4" y1="80.0" x2="262.3" y2="80.0" stroke="#16212b" stroke-width="1.6" /><line x1="197.4" y1="75.0" x2="197.4" y2="85.0" stroke="#16212b" stroke-width="1.6" /><line x1="262.3" y1="75.0" x2="262.3" y2="85.0" stroke="#16212b" stroke-width="1.6" /><text x="269.3" y="85.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">35%</text><text x="104.0" y="121.0" fill="#16212b" font-size="13.5" text-anchor="end" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">① × ② × ③</text><rect x="112" y="105" width="187.9" height="22" rx="3" fill="#a35c00"/><line x1="269.2" y1="116.0" x2="334.1" y2="116.0" stroke="#16212b" stroke-width="1.6" /><line x1="269.2" y1="111.0" x2="269.2" y2="121.0" stroke="#16212b" stroke-width="1.6" /><line x1="334.1" y1="111.0" x2="334.1" y2="121.0" stroke="#16212b" stroke-width="1.6" /><text x="341.1" y="121.0" fill="#16212b" font-size="14" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">55%</text><line x1="146.2" y1="22.0" x2="146.2" y2="136.0" stroke="#c9302c" stroke-width="2" stroke-dasharray="5 4"/><text x="146.2" y="15.0" fill="#c9302c" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">무작위 10%</text></svg><p class="ft">막대의 가는 선은 95% 구간입니다. 아래 모형의 처음 자료에서 나온 값이며, 어떤 연구의 성적도 아닙니다.</p></div>
 
     <details class="more full"><summary>详细 — 30 秒复习与实验室场景</summary><div class="min">
     <div class="recap">
@@ -1885,7 +1876,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
       </div>
     </details>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv5a.webp" width="1200" height="675" loading="lazy" alt="答案锁进保险柜，算盘宝在看不到答案的情况下给卡片排序。"><figcaption>答案锁进保险柜，算盘宝在看不到答案的情况下给卡片排序。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv5a.webp" width="1200" height="675" loading="lazy" alt="답은 금고에 잠그고, 주판봇은 답을 못 본 채 카드를 줄 세운다."><figcaption>답은 금고에 잠그고, 주판봇은 답을 못 본 채 카드를 줄 세운다.</figcaption></figure>
     <section class="panel">
       <h3>封存评分模型 — 乘上什么，命中率才会提高</h3>
       <div class="cwrap"><canvas id="c6" height="280" aria-label="1,200个变异的得分分布图，以及前百分之几之内包含了多少个真正的问题变异。"></canvas></div>
@@ -1907,19 +1898,18 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </section>
 
     <div class="explain">
-      <h4>解读 — 乘上三个要素是什么意思</h4>
-      <ol>
+      <details class="vz-fold"><summary>解读 — 乘上三个要素是什么意思</summary><ol>
         <li>随机选前 10%，平均会命中 10%。那条线就是<b>基准线</b>。只开一个要素，命中率只会略高于基准线；开两个则在中间；三个全开则大幅上升。</li>
         <li>三个要素全开时，命中率明显高于基准线。报告的研究结构正是如此：变异的分数由 ① 保持功能的概率 × ② 抗体可及位点的概率 × ③ 破坏结合的概率 组合而成 <sup>[4]</sup>。</li>
         <li>请看命中率旁边的区间。有问题的变异数量少时，区间很宽，难以断定两个条件的差异——与③步骤所讲的是同一回事。</li>
         <li>也要看相反的证据。仅凭序列的“意义变化”一个指标来指出躲避免疫，用多种方法重新评估的研究报告称，未找到有说服力的依据 <sup>[8]</sup>。概念被广泛引用与被重现确认是两回事。</li>
       <li><b>这个模型显示什么、不显示什么</b> — 这个模型的隐藏答案是由三个性质的组合制作的。因此<b>三个要素相乘的分数占优势是设计上的当然结果，这个命中率不是任何研究的性能数值。</b> 模型显示的只是“多个条件同时设置，比只设一个条件更能缩小范围”这一结构，实际研究命中多少需要看原文 <sup>[4]</sup>。之所以加入一个不参与评分的第四个隐藏性质，也是因为：没有测量到的因素会让命中率产生天花板，真实研究也处于同样的情况。</li>
-      </ol>
+      </ol></details>
       <div class="lim"><b>本步骤的局限</b> — 评分用的“实际有问题变异”清单本身来自监测数据。在序列提交较少的地区产生的变异会较晚被发现，因此与模型性能无关，评分也会较晚。</div>
     </div>
 
     <div class="quiz" data-quiz="lv5a"></div>
-<nav class="vz-step"><a href="#lv4c">← ④-3 无标签</a><a href="#toc">☰ 目录</a><a href="#lv5b">⑤-2 AI分析 →</a></nav>
+<nav class="vz-step"><a href="#lv4c">← ④-3 라벨 없이</a><a href="#toc">☰ 목차</a><a href="#lv5b">⑤-2 AI 분석 →</a></nav>
   </div>
 </section>
 
@@ -1933,6 +1923,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 
 <div class="guide"><img data-who="sia" data-mood="guide" alt="">
   <div class="g"><b>实习生西娅</b><span class="step">10 / 10</span> 最后一步。用目前为止看到的规则，区分 AI 故事中的夸大与事实。</div></div>
+<div class="vz-glance s5"><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7M12 17v.1"/></svg><div><small>질문</small><b>AI를 넣으면 개발 기간이 얼마나 줄까?</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><div><small>푸는 방법</small><b>단계마다 줄어드는 몫을 따로 센다</b></div></div><div><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><small>기억할 숫자</small><b>128개월 → 106개월 (설명용 값)</b></div></div></div>
 <div class="comic" data-src="assets/img/comic_lv5b.webp">
   <div class="ch"><b>减少的环节与保留的环节</b><span>在人身上计数事件所需的时间不会减少</span></div>
   <div class="cuts">
@@ -1956,8 +1947,9 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
   <div class="cap">实习生西娅——按 1 → 2 → 3 → 4 的顺序阅读即可。在窄屏幕上四个场景会竖向排列。</div>
 </div>
 <div class="threeline"><b class="t">本阶段三句话</b><ol><li>AI 大幅缩短的是像候选筛选、数据整理、文件撰写这类<b>靠计算就能完成</b>的环节。</li><li>在人身上等待事件累积的时间（尤其是 3 期）几乎不会缩短。</li><li>总时长由最长的环节决定，因此只缩短前面的部分，总体只会略为缩短。</li></ol></div>
+<div class="vz-fig s5"><h4>AI가 줄이는 자리 현황판</h4><p class="ds">초록 막대가 많을수록 많이 줄어드는 단계입니다.</p><div class="vz-grid4"><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><b>候选发现</b><div class="vz-lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div><span>크게 줄어듦</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><b>结构获取</b><div class="vz-lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div><span>크게 줄어듦</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14 10M13 5a4.5 4.5 0 0 0 6 6l2-2-4-1-1-4z"/></svg><b>设计·优化</b><div class="vz-lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div><span>크게 줄어듦</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.700 3.600 3 8 3s8-1.300 8-3V5M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg><b>数据整理·监测</b><div class="vz-lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div><span>사람이 못 하던 일이 가능</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16M15 5v16"/></svg><b>临床设计</b><div class="vz-lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i></div><span>일부 줄어듦</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22c0-5 3.500-8 8-8s8 3 8 8"/></svg><b>临床 1 期</b><div class="vz-lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i></div><span>통과율이 높게 보고됨</span></div><div class="vz-box no"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.500"/><path d="M2 20c0-4 2.500-6 6-6s6 2 6 6M15 14.500c4-.5 7 1.500 7 5.500"/></svg><b>临床 2·3 期</b><div class="vz-lv" aria-hidden="true"><i class=""></i><i class=""></i><i class=""></i></div><span>거의 그대로</span></div><div class="vz-box pl"><svg class="vz-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg><b>制造·质量</b><div class="vz-lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div><span>크게 줄어듦</span></div></div><h5 class="vz-sub" style="margin-top:20px">앞쪽이 줄어도 2상·3상은 그대로다</h5><svg class="ch" viewBox="0 0 420 168" role="img" aria-label="개발 기간 막대. 지금 128개월에서 AI 도입 뒤 106개월. 2상 24개월과 3상 36개월은 그대로다"><text x="10.0" y="16.0" fill="#16212b" font-size="14.5" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">지금 128개월</text><rect x="10.0" y="24" width="54.8" height="34" fill="#7f9cc4"/><text x="38.1" y="46.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">18</text><rect x="66.2" y="24" width="73.5" height="34" fill="#5f82b0"/><text x="103.8" y="46.0" fill="#fff" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="0" paint-order="stroke">24</text><rect x="141.2" y="24" width="42.2" height="34" fill="#7fbf9a"/><text x="163.1" y="46.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">14</text><rect x="185.0" y="24" width="73.5" height="34" fill="#d9a35c"/><text x="222.5" y="46.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">24</text><rect x="260.0" y="24" width="111.0" height="34" fill="#c9302c"/><text x="316.2" y="46.0" fill="#fff" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="0" paint-order="stroke">36</text><rect x="372.5" y="24" width="36.0" height="34" fill="#9aa6b3"/><text x="391.2" y="46.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">12</text><text x="10.0" y="88.0" fill="#16212b" font-size="14.5" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">AI 도입 106개월</text><rect x="10.0" y="96" width="17.2" height="34" fill="#7f9cc4"/><text x="19.4" y="118.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">6</text><rect x="28.8" y="96" width="48.5" height="34" fill="#5f82b0"/><text x="53.8" y="118.0" fill="#fff" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="0" paint-order="stroke">16</text><rect x="78.8" y="96" width="36.0" height="34" fill="#7fbf9a"/><text x="97.5" y="118.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">12</text><rect x="116.2" y="96" width="73.5" height="34" fill="#d9a35c"/><text x="153.8" y="118.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">24</text><rect x="191.2" y="96" width="111.0" height="34" fill="#c9302c"/><text x="247.5" y="118.0" fill="#fff" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="0" paint-order="stroke">36</text><rect x="303.8" y="96" width="36.0" height="34" fill="#9aa6b3"/><text x="322.5" y="118.0" fill="#16212b" font-size="13" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">12</text><rect x="10" y="148" width="12" height="12" fill="#7f9cc4"/><text x="26.0" y="159.0" fill="#16212b" font-size="13" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">발굴</text><rect x="72" y="148" width="12" height="12" fill="#5f82b0"/><text x="88.0" y="159.0" fill="#16212b" font-size="13" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">临床前</text><rect x="147" y="148" width="12" height="12" fill="#7fbf9a"/><text x="163.0" y="159.0" fill="#16212b" font-size="13" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">1상</text><rect x="209" y="148" width="12" height="12" fill="#d9a35c"/><text x="225.0" y="159.0" fill="#16212b" font-size="13" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">2상</text><rect x="271" y="148" width="12" height="12" fill="#c9302c"/><text x="287.0" y="159.0" fill="#16212b" font-size="13" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">3상</text><rect x="333" y="148" width="12" height="12" fill="#9aa6b3"/><text x="349.0" y="159.0" fill="#16212b" font-size="13" text-anchor="start" font-weight="400" stroke="#fff" stroke-width="3" paint-order="stroke">上市</text></svg><p class="ft">숫자는 개월입니다. 22개월(약 17%)이 줄고, 가장 긴 3상 36개월은 남습니다. 아래 기간 모형과 같은 설명용 값입니다. 초록 막대는 아래 표의 내용을 세 등급으로 옮긴 것이고 측정값이 아닙니다.</p></div>
     <h3>分阶段分析 — AI 缩短的环节与保留的环节</h3>
-    <div class="tw"><table class="tb">
+    <details class="more"><summary>표로 자세히 — 단계마다 무엇이 줄고 무엇이 남나</summary><div class="min"><div class="tw"><table class="tb">
       <thead><tr><th style="width:13%">步骤</th><th style="width:25%">现在花时间的工作</th><th style="width:27%">加入 AI 后</th><th>仍然留下的部分</th></tr></thead>
       <tbody>
         <tr>
@@ -2009,7 +2001,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
           <td>仍需满足监管要求</td>
         </tr>
       </tbody>
-    </table></div>
+    </table></div></div></details>
 
     <div class="talk">
       <div class="say" data-who="robo">
@@ -2038,7 +2030,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 <div class="rest"><img data-who="moa" data-mood="cheer" alt="">
   <p><b>茉雅</b> — 十个环节都走完了。辛苦了！</p></div>
 
-    <figure class="vz-scene"><img src="assets/img/scene_lv5b.webp" width="1200" height="675" loading="lazy" alt="前面的路段变快了，但等待人体结果的漫长路段没有变。"><figcaption>前面的路段变快了，但等待人体结果的漫长路段没有变。</figcaption></figure>
+    <figure class="vz-scene"><img src="assets/img/scene_lv5b.webp" width="1200" height="675" loading="lazy" alt="앞 구간은 빨라져도, 사람에게서 결과를 기다리는 긴 구간은 그대로다."><figcaption>앞 구간은 빨라져도, 사람에게서 결과를 기다리는 긴 구간은 그대로다.</figcaption></figure>
     <section class="panel">
       <h3>周期模型 — 要缩短哪里，整体才会缩短</h3>
       <div class="cwrap"><canvas id="c11" height="270" aria-label="用横条图画出各环节所需时间。应用了 AI 的环节会另外标出缩短的部分。"></canvas></div>
@@ -2056,7 +2048,7 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
     </section>
 
 <div class="quiz" data-quiz="lv5b"></div>
-<nav class="vz-step"><a href="#lv5a">← ⑤-1 密封评分</a><a href="#toc">☰ 目录</a><a href="#duel">对决 →</a></nav>
+<nav class="vz-step"><a href="#lv5a">← ⑤-1 봉인 채점</a><a href="#toc">☰ 목차</a><a href="#duel">대결 →</a></nav>
   </div>
 </section>
 
@@ -2709,9 +2701,9 @@ print(xbar - h, xbar + h)            # 32.59  42.73</pre>
 
 <div id="tip" role="tooltip"></div>
 <div id="study" aria-live="polite">
-  <span id="stRead">已读 0%</span>
-  <span id="stQuiz">测验 0/12</span>
-  <a class="gb toc" href="#toc">☰ 目录</a>
+  <span id="stRead">읽은 곳 0%</span>
+  <span id="stQuiz">퀴즈 0/12</span>
+  <a class="gb toc" href="#toc">☰ 목차</a>
   <button class="gb" id="stGloss">下划线：核心</button>
 </div>
 
@@ -3556,7 +3548,7 @@ var P4=(function(){
     if(d===0&&sig>0&&!bon)h+='<p class="r">真实效应为 0，却有 '+sig+'个被判为“显著”。若只挑其中一个报告，就会把不存在的效应变成发现。</p>';
     if(d===0&&bon)h+='<p class="g">开启校正后，标准收窄为 '+t.toExponential(1)+'。错误发现减少了，但真有效应时漏掉的风险（第二类错误）增大了。</p>';
     if(k>=20)h+='<p class="a">若查看 '+k+'个亚组，即使完全没有效应，出现“发现”的概率也达到 '+(any*100).toFixed(0)+'%。</p>';
-    h+='<p class="m">이 모형은 하위집단을 서로 <b>독립</b>으로 만들었습니다. 실제 하위집단은 같은 참가자를 나눈 것이어서 상관이 있고, 그러면 1 − 0.95<sup>k</sup>는 상한에 가까운 값이 됩니다.</p>';
+    h+='<p class="m">该模型将各子群体设为相互<b>独立</b>。实际的子群体是对同一批参与者的划分，彼此存在相关性，此时 1 − 0.95<sup>k</sup> 更接近上限值。</p>';
     if(d>0&&bon)h+='<p class="m">在存在真实效应的状态下开启了校正。标准收窄后，真实效应也可能被过滤掉，这正是校正的代价。</p>';
     ins.innerHTML=h;
   }
